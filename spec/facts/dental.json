@@ -1,0 +1,155 @@
+[
+ {
+  "id": "den_dpi146_individuals",
+  "category": "Data protection",
+  "question": "How many patients were affected by the Swindon recall list incident (DPI-146)?",
+  "sql": "SELECT individuals_affected FROM dp_incidents WHERE incident_ref='DPI-146'",
+  "format": "int",
+  "sources": [
+   "dp_incidents"
+  ]
+ },
+ {
+  "id": "den_dpi146_ico_date",
+  "category": "Data protection",
+  "question": "When was DPI-146 reported to the ICO?",
+  "sql": "SELECT ico_reported_date FROM dp_incidents WHERE incident_ref='DPI-146'",
+  "format": "date",
+  "sources": [
+   "dp_incidents"
+  ],
+  "notes": "Identified 18/11/2026; reported within 72 hours."
+ },
+ {
+  "id": "den_red_2026",
+  "category": "Dental",
+  "question": "How many 2026 dental compliance audits were rated Red?",
+  "sql": "SELECT COUNT(*) FROM dental_audits WHERE audit_date LIKE '2026%' AND overall_rag='Red'",
+  "format": "int",
+  "sources": [
+   "dental_audits"
+  ]
+ },
+ {
+  "id": "den_amber_2026",
+  "category": "Dental",
+  "question": "How many 2026 dental compliance audits were rated Amber?",
+  "sql": "SELECT COUNT(*) FROM dental_audits WHERE audit_date LIKE '2026%' AND overall_rag='Amber'",
+  "format": "int",
+  "sources": [
+   "dental_audits"
+  ]
+ },
+ {
+  "id": "den_green_2026",
+  "category": "Dental",
+  "question": "How many 2026 dental compliance audits were rated Green?",
+  "sql": "SELECT COUNT(*) FROM dental_audits WHERE audit_date LIKE '2026%' AND overall_rag='Green'",
+  "format": "int",
+  "sources": [
+   "dental_audits"
+  ]
+ },
+ {
+  "id": "den_audits_2026",
+  "category": "Dental",
+  "question": "How many practice compliance audits were completed in 2026?",
+  "sql": "SELECT COUNT(*) FROM dental_audits WHERE audit_date LIKE '2026%'",
+  "format": "int",
+  "sources": [
+   "dental_audits"
+  ]
+ },
+ {
+  "id": "den_swindon_records_2026",
+  "category": "Dental",
+  "question": "What did Tupa Dental Swindon score for records at its 2026 audit?",
+  "sql": "SELECT records_score_pct FROM dental_audits WHERE audit_id='DCA-2026-25'",
+  "format": "pct",
+  "sources": [
+   "dental_audits"
+  ]
+ },
+ {
+  "id": "den_centres",
+  "category": "Dental",
+  "question": "How many dental centres does Tupa Dental run?",
+  "sql": "SELECT COUNT(*) FROM sites WHERE business='Dental centre'",
+  "format": "int",
+  "sources": [
+   "sites"
+  ]
+ },
+ {
+  "id": "den_udas_contracted",
+  "category": "Dental",
+  "question": "How many NHS units of dental activity (UDAs) are contracted across Tupa Dental each year?",
+  "sql": "SELECT SUM(nhs_udas_contracted) FROM sites WHERE business='Dental centre'",
+  "format": "int",
+  "sources": [
+   "sites"
+  ]
+ },
+ {
+  "id": "den_audits_since_may",
+  "category": "Dental",
+  "question": "How many dental compliance audits have been carried out since 01/05/2026?",
+  "sql": "SELECT COUNT(*) FROM dental_audits WHERE audit_date>='2026-05-01'",
+  "format": "int",
+  "sources": [
+   "dental_audits"
+  ]
+ },
+ {
+  "id": "den_swindon_rag_trend",
+  "category": "Dental",
+  "question": "How did Tupa Dental Swindon's audit result change between 2025 and 2026?",
+  "sql": "SELECT GROUP_CONCAT(strftime('%d/%m/%Y', audit_date) || ': ' || overall_rag || ' (records ' || records_score_pct || '%)', '; ') FROM (SELECT * FROM dental_audits WHERE site_id='DC25' ORDER BY audit_date)",
+  "sources": [
+   "dental_audits",
+   "den-audit-reports",
+   "den-audit-summary-2026"
+  ],
+  "notes": "Green with 97.5% records in 2025 to Red with 72.3% in 2026; finding included recall data exported outside SmileTrack - an early warning of DPI-146."
+ },
+ {
+  "id": "den_recall_v2_changes",
+  "category": "Dental",
+  "question": "What changed between Recall Procedure v1 and v2?",
+  "answer": "v2 (27/11/2026, after DPI-146): recalls only in the SmileTrack recall module; no exports (export permission removed); no 'anyone with the link' sharing of patient data (external sharing off on dental OneDrives since 19/11/2026); locums booked via the agency portal and use their own SmileTrack login; bulk extracts only with Clinical Director request and DPO sign-off; no copies kept 'for evidence' - the DPO holds evidence. v1 (March 2025) allowed exporting recall lists to Excel for campaigns and sharing booked-patient lists with locums.",
+  "sources": [
+   "den-recall-procedure-v1",
+   "den-recall-procedure-v2"
+  ]
+ },
+ {
+  "id": "den_risk_r4",
+  "category": "Data protection",
+  "question": "What is the Swindon recall export risk (R4)?",
+  "answer": "den-swindon-recall-export: a copy of the DPI-146 recall export ({{fact:den_dpi146_individuals}} patients: names, DOB, mobile numbers, medical flags such as anticoagulants and pregnancy) saved 'for evidence' on 18/11/2026 in Tupa Dental > Practice Operations, a library open to all staff. It should be moved to the DPO's restricted breach case folder (or deleted once the DPO confirms evidence is held) and the library checked for other exports.",
+  "sources": [
+   "den-swindon-recall-export",
+   "den-recall-procedure-v2"
+  ],
+  "notes": "Planted risk R4; listed as found in the risk team's oversharing review but still in place."
+ },
+ {
+  "id": "den_harrogate_comments",
+  "category": "Dental",
+  "question": "What do the reviewers' comments on the Harrogate action plan ask for?",
+  "answer": "Rhys Morgan: don't say 'no immediate risk' - three missing Helix tests mean AC-2 can't be shown to have worked on those days. Dr Sian Llewellyn: add a January re-audit of 20 records for finding 7 and check nobody keeps recall spreadsheets. Priya Venkatesan: share the autoclave log fix with the other Yorkshire practices because nurses rotate to York.",
+  "sources": [
+   "den-harrogate-action-plan"
+  ]
+ },
+ {
+  "id": "den_harrogate_helix_missing",
+  "category": "Dental",
+  "question": "On which days was the Helix test not recorded for Harrogate's autoclave AC-2 in October 2026?",
+  "answer": "06/10, 13/10 and 21/10/2026 (21/10 had no record at all)",
+  "sources": [
+   "den-scan-autoclave-log",
+   "den-harrogate-action-plan"
+  ]
+ }
+]

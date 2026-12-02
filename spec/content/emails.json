@@ -1,0 +1,933 @@
+[
+ {
+  "id": "em-e1-harbourline-mi",
+  "type": "email",
+  "subject": "Harbourline renewal - request for claimant-level information",
+  "summary": "Harbourline's broker asks for a claimant-level breakdown of large claims for the 01/01/2027 renewal. Sales refuses member-level data, offers aggregated MI with small numbers suppressed, and Zoe mentions a member-level working file she built in Broker Packs.",
+  "importance": "high",
+  "tags": [
+   "Harbourline",
+   "broker",
+   "MI",
+   "special-category data",
+   "renewal"
+  ],
+  "sharepoint_copy": {
+   "site": "sales",
+   "library": "Communications Archive",
+   "folder": "Email/Harbourline"
+  },
+  "messages": [
+   {
+    "from": {
+     "name": "Mark Ellison",
+     "email": "mark.ellison@ardenbenefits.co.uk"
+    },
+    "to": [
+     "P026"
+    ],
+    "cc": [
+     "P027"
+    ],
+    "date": "2026-11-03T08:52",
+    "body": "Hi Craig,\n\nAhead of the renewal meeting on 02/12, Joanna Pickering in Harbourline HR has asked for a bit more detail behind the loss ratio. With {{fact:sal_hb_lives}} lives on the scheme, they're struggling to see why the indicated increase is so high.\n\nSpecifically she would like a list of every claim over £5,000 in the last 12 months with the employee's name, department, condition and cost, so the wellbeing team can 'target support at the people who need it' and they can challenge the increase line by line.\n\nCould you send that over by the end of next week? Happy to sign whatever NDA you need.\n\nKind regards,\nMark\n\nMark Ellison | Senior Consultant | Arden Benefits Consulting"
+   },
+   {
+    "from": "P026",
+    "to": [
+     "P027",
+     "P029"
+    ],
+    "cc": [
+     "P012"
+    ],
+    "date": "2026-11-03T09:40",
+    "body": "Lucy, Zoe,\n\nSee Mark's request below. To be clear before anyone starts pulling data: we can't give an employer or broker names, conditions or anything that identifies an employee. It's special-category health data and the employer isn't entitled to it, NDA or not.\n\nWhat we can do is the standard aggregated pack under the MI pack template: claims by specialty and quarter, large claims counted but not named, cells under 5 suppressed.\n\nZoe, can you build that for Harbourline by Thursday? Lucy, can you draft a reply to Mark that explains why, and makes the offer sound helpful rather than defensive? I'll send it.\n\nThanks,\nCraig",
+    "attachments": [
+     "sal-mi-pack-template"
+    ]
+   },
+   {
+    "from": "P029",
+    "to": [
+     "P026"
+    ],
+    "cc": [
+     "P027"
+    ],
+    "date": "2026-11-05T16:18",
+    "body": "Hi Craig,\n\nAggregated pack is done and checked against the template rules: specialty and quarter tables, large-claim count only, everything under 5 shown as '<5'. Loss ratio is {{fact:sal_hb_loss_ratio}} for the year to date.\n\nTo build it I pulled a working file from Halcyon at member level and saved it in Broker Packs > Harbourline so Lucy could check the top cost drivers. I'll tidy it up after the renewal.\n\nZoe"
+   },
+   {
+    "from": "P012",
+    "to": [
+     "P026"
+    ],
+    "cc": [
+     "P027",
+     "P029"
+    ],
+    "date": "2026-11-05T17:02",
+    "body": "Craig,\n\nAgree with the line. Put the refusal in writing, keep it friendly, and use the call on 02/12 to talk about Guided Pathway and the excess as the levers on cost. That's a better conversation than a list of names.\n\nOne thing: Broker Packs is shared with Arden's guest accounts. A member-level file shouldn't be sitting there at all, even for a week. Please sort that with Zoe.\n\nJames"
+   },
+   {
+    "from": "P026",
+    "to": [
+     {
+      "name": "Mark Ellison",
+      "email": "mark.ellison@ardenbenefits.co.uk"
+     }
+    ],
+    "cc": [
+     "P027"
+    ],
+    "date": "2026-11-06T10:15",
+    "body": "Hi Mark,\n\nThanks for passing on Joanna's request. I understand why Harbourline want to get under the numbers, and we want to help them do that.\n\nWe can't provide information about individual employees' claims, including names, departments or conditions. Health information is special-category data under UK GDPR, and our members' policy terms promise that we won't share it with their employer. An NDA doesn't change that.\n\nWhat we can share is a full aggregated MI pack: claims and costs by specialty and quarter, pre-authorisation volumes, use of Nurse Line and the mental health pathway, and the number of large claims (without identifying anyone). Any figure covering fewer than 5 members is suppressed. I'll send it through the BrokerDesk secure portal this week.\n\nOn 02/12 we'd like to walk Joanna through the main cost drivers and the options that bring the increase down, including the Guided Pathway and an excess.\n\nBest wishes,\nCraig"
+   },
+   {
+    "from": {
+     "name": "Mark Ellison",
+     "email": "mark.ellison@ardenbenefits.co.uk"
+    },
+    "to": [
+     "P026"
+    ],
+    "cc": [
+     "P027"
+    ],
+    "date": "2026-11-09T14:31",
+    "body": "Thanks Craig, understood, and Joanna is fine with it once I explained. Please do send the aggregated pack. She's particularly interested in oncology and mental health, so anything you can show on those trends (within your rules) would help.\n\nSee you on the 2nd.\n\nMark"
+   }
+  ]
+ },
+ {
+  "id": "em-e2-preauth-same-day",
+  "type": "email",
+  "subject": "Pre-auth same-day - October results and what we need",
+  "summary": "Sarah Pennington reports October same-day pre-authorisation decisions well below target because of clinical review delays; the team agrees extra medical adviser sessions, a callback rota and agency nurse advisers, leading to the recovery plan.",
+  "importance": "high",
+  "tags": [
+   "pre-authorisation",
+   "same-day",
+   "clinical review",
+   "recovery plan"
+  ],
+  "messages": [
+   {
+    "from": "P017",
+    "to": [
+     "P010"
+    ],
+    "cc": [
+     "P018"
+    ],
+    "date": "2026-11-02T08:47",
+    "body": "Andrew,\n\nOctober has closed and it isn't good. Same-day decisions were {{fact:clm_same_day_oct}} against our target of 80%, down from {{sql:SELECT same_day_pct FROM preauth_monthly WHERE month='2026-07'}}% in July. Average time in clinical review was {{sql:SELECT avg_clinical_review_hours FROM preauth_monthly WHERE month='2026-10'}} hours.\n\nThe cause is clear: two of our five clinical reviewer posts have been vacant since September and oncology requests can only be reviewed when Dr Adeyemi's team has a medical adviser session. Requests that don't need clinical review are still going out same day.\n\nI'd like to ask for:\n\n1. Two agency nurse advisers until the posts are filled\n2. An extra medical adviser session for oncology\n3. A daily callback slot so members waiting more than 48 hours hear from us\n\nCan we discuss at tomorrow's huddle?\n\nSarah"
+   },
+   {
+    "from": "P010",
+    "to": [
+     "P017",
+     "P007"
+    ],
+    "cc": [
+     "P018"
+    ],
+    "date": "2026-11-02T10:05",
+    "body": "Thanks Sarah. Support all three in principle.\n\nRuth, is there any way we can add an oncology session? I know your advisers are stretched across the clinics as well.\n\nAndrew"
+   },
+   {
+    "from": "P007",
+    "to": [
+     "P010",
+     "P017"
+    ],
+    "cc": [
+     "P018"
+    ],
+    "date": "2026-11-03T07:58",
+    "body": "Andrew, Sarah,\n\nI can add a Monday oncology session from 16/11 by moving one of the clinics' governance sessions. That's a stop-gap, not a fix.\n\nOne thing I won't agree to is lowering the clinical review threshold for oncology to speed things up. If we need speed, it has to come from more reviewers.\n\nRuth"
+   },
+   {
+    "from": "P018",
+    "to": [
+     "P017"
+    ],
+    "cc": [
+     "P010"
+    ],
+    "date": "2026-11-04T16:40",
+    "body": "Sarah,\n\nThe callback rota is drafted: one adviser each afternoon calls every member who has been in clinical review for over 48 hours. The queue was 21 at Tuesday's huddle, 6 of them oncology.\n\nI'm a bit stuck on who staffs it while I'm covering two of the pre-auth desks. Can we talk about it on Tuesday?\n\nLewis"
+   },
+   {
+    "from": "P017",
+    "to": [
+     "P010"
+    ],
+    "cc": [
+     "P007",
+     "P018"
+    ],
+    "date": "2026-11-16T17:22",
+    "body": "Andrew,\n\nDraft recovery plan attached. Headlines: back to 75% same-day by January and 80% by March. Two agency nurse advisers start on 23/11 (Clinical Reviewer requisitions REQ-2624 and REQ-2625 stay open), Ruth's Monday oncology session starts today, and the callback rota starts this week.\n\nCould you approve it by Friday so I can include it in the board paper?\n\nSarah",
+    "attachments": [
+     "clm-preauth-recovery-plan"
+    ]
+   },
+   {
+    "from": "P010",
+    "to": [
+     "P017"
+    ],
+    "cc": [
+     "P007",
+     "P018"
+    ],
+    "date": "2026-11-20T09:12",
+    "body": "Approved. Thanks Sarah - good plan. Please add the number of members affected in October, not just the percentage; the Board will ask.\n\nAndrew"
+   }
+  ]
+ },
+ {
+  "id": "em-e3-kensal-park-letters",
+  "type": "email",
+  "subject": "Kensal Park exit - member letters and vulnerable members",
+  "summary": "Owen Jenkins, Nadia Farooq and Rachel Hume agree the member letters for Kensal Park Hospital leaving the network on 31/12/2026: who gets a letter, continuity of care, a named contact for members in vulnerable circumstances, and the call script that is running late.",
+  "tags": [
+   "Kensal Park",
+   "network exit",
+   "member letters",
+   "vulnerable customers"
+  ],
+  "messages": [
+   {
+    "from": "P024",
+    "to": [
+     "P011",
+     "P021"
+    ],
+    "cc": [],
+    "date": "2026-11-16T11:20",
+    "body": "Nadia, Rachel,\n\nKensal Park leaves the network at the end of 31/12/2026. Member letters are due out by 01/12 under the exit plan.\n\n{{fact:uw_kensal_members}} members have had a pre-authorisation at Kensal Park this year, {{sql:SELECT COUNT(DISTINCT member_id) FROM pre_authorisations WHERE provider_id='PRV010' AND request_date >= '2026-10-01'}} of them since 01/10. My plan is:\n\n- Members part-way through treatment: can finish at Kensal Park at the current tariff\n- Members with treatment booked after 01/01/2027: offered an alternative hospital within 5 miles\n- Everyone else: covered by the website update and the network page\n\nDraft letter attached. Comments by Wednesday please.\n\nOwen",
+    "attachments": [
+     "uw-kensal-park-exit"
+    ]
+   },
+   {
+    "from": "P021",
+    "to": [
+     "P024"
+    ],
+    "cc": [
+     "P011"
+    ],
+    "date": "2026-11-16T14:03",
+    "body": "Owen,\n\nThanks. Two things from a Customer Relations point of view:\n\n1. Some of these members are having cancer treatment or are on a mental health programme. A standard letter landing in December could be very distressing. Can the oncology and mental health members get a phone call first, then the letter?\n2. The letter needs a named contact point for anyone in vulnerable circumstances, not just the general Member Services number. My team can be that contact.\n\nIf we don't do this I think we'll see a spike in complaints in January.\n\nRachel"
+   },
+   {
+    "from": "P011",
+    "to": [
+     "P024",
+     "P021"
+    ],
+    "cc": [],
+    "date": "2026-11-17T08:30",
+    "body": "Agree with both of Rachel's points. Owen, please make the call-first approach part of the plan and put Rachel's team in the letter.\n\nAnd as Fiona said on the plan: in anything going to members, lead with value and continuity of care, not the hospital's CQC rating.\n\nNadia"
+   },
+   {
+    "from": "P024",
+    "to": [
+     "P011",
+     "P021"
+    ],
+    "cc": [],
+    "date": "2026-11-24T15:47",
+    "body": "Updated letter (v3) attached with the Customer Relations contact and the continuity wording. Oncology and mental health members will be called from 30/11, before the letters go out on 01/12.\n\nRachel, is the Member Services call script ready? The huddle had it due on the 27th.\n\nOwen",
+    "attachments": [
+     "uw-kensal-park-exit"
+    ]
+   },
+   {
+    "from": "P021",
+    "to": [
+     "P024"
+    ],
+    "cc": [
+     "P011"
+    ],
+    "date": "2026-11-25T09:10",
+    "body": "Not yet. Seun is waiting for the final list of members with open pre-authorisations, so the script is slipping. I've chased and will send it to you as soon as it lands. Worst case we brief the callers from your FAQ on Monday.\n\nRachel"
+   }
+  ]
+ },
+ {
+  "id": "em-e4-dpi-145",
+  "type": "email",
+  "subject": "URGENT: oncology decline letter sent to the wrong member (DPI-145)",
+  "summary": "Lewis Grant reports a pre-authorisation decline letter about oncology treatment emailed to a different member with the same surname. The DPO contains it, reports it to the ICO within 72 hours, and the team brings in a second check for special-category letters.",
+  "importance": "high",
+  "tags": [
+   "DPI-145",
+   "misdirected email",
+   "data breach",
+   "ICO",
+   "second check"
+  ],
+  "messages": [
+   {
+    "from": "P018",
+    "to": [
+     "P015"
+    ],
+    "cc": [
+     "P021"
+    ],
+    "date": "2026-10-14T11:52",
+    "body": "Aisha,\n\nWe've had a misdirected email. At 11:20 today a decline letter for an oncology pre-authorisation was emailed to a different member with the same surname. Outlook auto-completed the address and the adviser didn't spot it. The letter includes the member's name, member number, diagnosis and the treatment requested.\n\nThe recipient phoned Member Services at 11:41 to tell us. She was kind about it and said she would delete it.\n\nWhat do you need from us?\n\nLewis"
+   },
+   {
+    "from": "P015",
+    "to": [
+     "P018"
+    ],
+    "cc": [
+     "P021"
+    ],
+    "date": "2026-10-14T12:15",
+    "body": "Thanks Lewis, the speed helps.\n\n1. Please ask the recipient to delete the email and confirm in writing (email is fine) that she has done so and not forwarded it.\n2. Don't send anything else to either member by email until I've looked at it.\n3. Send me the adviser's name, the exact time and both member numbers (by Teams, not in this thread).\n4. Rachel, can your team call the member whose letter it was? They need an apology and to hear it from us first.\n\nI'm logging this as DPI-145. Because it includes a diagnosis, I expect it will be reportable. The 72-hour clock started at 11:41.\n\nAisha"
+   },
+   {
+    "from": "P021",
+    "to": [
+     "P015"
+    ],
+    "cc": [
+     "P018"
+    ],
+    "date": "2026-10-15T09:30",
+    "body": "Aisha,\n\nThe recipient has confirmed in writing that she deleted the email and didn't forward it. I called the member yesterday afternoon and apologised; he was upset, understandably, and I've logged it as a complaint so it gets a proper final response. I've also offered him a named contact in my team.\n\nRachel"
+   },
+   {
+    "from": "P015",
+    "to": [
+     "P018",
+     "P021"
+    ],
+    "cc": [
+     "P010"
+    ],
+    "date": "2026-10-16T10:48",
+    "body": "Reported to the ICO this morning, within 72 hours. My view is high risk because of the diagnosis, even though the recipient acted responsibly.\n\nLessons I'll take to the Risk Committee on 27/10:\n\n- Turn off Outlook auto-complete for the pre-authorisation team\n- A second person checks the address on every letter containing health information before it goes\n- Use the secure member portal for decline letters where the member has registered\n\nLewis, can you put the second check in place from Monday?\n\nAisha"
+   },
+   {
+    "from": "P018",
+    "to": [
+     "P015"
+    ],
+    "cc": [
+     "P021",
+     "P010"
+    ],
+    "date": "2026-10-19T08:35",
+    "body": "Done. The second check is live from this morning and auto-complete is off for the team. I'll report on how it's going at the huddle.\n\nLewis"
+   }
+  ]
+ },
+ {
+  "id": "em-e5-board-pack-deadlines",
+  "type": "email",
+  "subject": "Board 26/11 - papers due Monday 16/11",
+  "summary": "Tom Hadley chases papers for the 26/11 Board meeting. Finance asks for an extension for the draft budget, the CRO report arrives on time, and a late paragraph on DPI-146 is added before the pack is issued on 19/11.",
+  "tags": [
+   "board",
+   "board pack",
+   "deadlines",
+   "governance"
+  ],
+  "messages": [
+   {
+    "from": "P014",
+    "to": [
+     "P002",
+     "P008",
+     "P001"
+    ],
+    "cc": [],
+    "date": "2026-11-09T09:00",
+    "body": "Dear all,\n\nA reminder that the Board meets on Thursday 26/11 at Tupa House. Papers are due to me by **12:00 on Monday 16/11** so the pack can be issued on Thursday 19/11.\n\n| Paper | Owner |\n|---|---|\n| CEO report | Helena |\n| Finance update and 2027 draft budget | Daniel |\n| CRO report | Simon |\n| Pre-authorisation recovery plan | Andrew / Fiona |\n| Ashcombe Lodge | Graham / Ruth |\n| Data protection and Copilot readiness | Aisha |\n\nPlease use the board paper template, with a one-page summary and the decision you're asking for at the top.\n\nThanks,\nTom"
+   },
+   {
+    "from": "P002",
+    "to": [
+     "P014"
+    ],
+    "cc": [],
+    "date": "2026-11-13T17:35",
+    "body": "Tom,\n\nThe finance update will be with you on Monday, but the draft budget needs until Tuesday 17/11. We're reworking the care agency and Ashcombe assumptions after the challenge session. Is a day's grace OK?\n\nDaniel"
+   },
+   {
+    "from": "P014",
+    "to": [
+     "P002"
+    ],
+    "cc": [],
+    "date": "2026-11-13T17:51",
+    "body": "Yes, Tuesday at noon at the latest please. Anything later and it goes in as a tabled paper, which the Chair doesn't like.\n\nTom"
+   },
+   {
+    "from": "P008",
+    "to": [
+     "P014"
+    ],
+    "cc": [],
+    "date": "2026-11-16T11:40",
+    "body": "Tom, CRO report attached. It covers the two risks outside appetite (pre-authorisation and data protection) and the Risk Committee's Copilot decision. I may need to add a paragraph later in the week if anything changes on data protection.\n\nSimon",
+    "attachments": [
+     "rsk-risk-register"
+    ]
+   },
+   {
+    "from": "P014",
+    "to": [
+     "P001",
+     "P008"
+    ],
+    "cc": [
+     "P002"
+    ],
+    "date": "2026-11-19T08:10",
+    "body": "Helena, Simon,\n\nAll papers are in except the data protection paper. Aisha is dealing with the Swindon incident (DPI-146), which came in yesterday afternoon. With Simon's agreement I've added a short paragraph on DPI-146 to the CRO section, and Aisha will give a verbal update on the day. Pack goes out at noon.\n\nTom",
+    "attachments": [
+     "rsk-board-pack-nov"
+    ]
+   },
+   {
+    "from": "P001",
+    "to": [
+     "P014"
+    ],
+    "cc": [
+     "P008",
+     "P015"
+    ],
+    "date": "2026-11-19T08:42",
+    "body": "Thanks Tom. Fine with the verbal update, but I'd like a one-page note on DPI-146 for the Board by Tuesday, covering what happened, who has been told and what we've changed. And please make sure Graham is in the room for the Ashcombe item, not just Ruth.\n\nHelena"
+   }
+  ]
+ },
+ {
+  "id": "em-e6-budget-care-agency",
+  "type": "email",
+  "subject": "Budget 2027 - care agency assumption looks too low",
+  "summary": "Arjun Patel questions the draft 2027 budget's care agency assumption of 3.5% of care hours. After the 05/11 challenge session the CFO agrees 5% across the estate, with Ashcombe Lodge on its own glide path from 9% to 6%.",
+  "tags": [
+   "budget 2027",
+   "care",
+   "agency",
+   "assumptions"
+  ],
+  "messages": [
+   {
+    "from": "P041",
+    "to": [
+     "P040"
+    ],
+    "cc": [],
+    "date": "2026-10-28T15:20",
+    "body": "Rebecca,\n\nWorking through the care section of the 2027 draft. The agency line assumes 3.5% of care hours across the estate. The latest quality visits show the estate average at {{sql:SELECT ROUND(AVG(agency_hours_pct),1) FROM care_quality_visits q WHERE visit_date=(SELECT MAX(visit_date) FROM care_quality_visits q2 WHERE q2.site_id=q.site_id)}}%, and Ashcombe Lodge was at {{fact:care_ashcombe_agency_oct}} in October.\n\nI don't think 3.5% is credible for next year unless recruitment changes a lot. Shall I flag it for the challenge session?\n\nArjun",
+    "attachments": [
+     "fin-budget-2027"
+    ]
+   },
+   {
+    "from": "P040",
+    "to": [
+     "P002",
+     "P004"
+    ],
+    "cc": [
+     "P041"
+    ],
+    "date": "2026-10-29T09:05",
+    "body": "Daniel, Graham,\n\nFlagging Arjun's point for the 05/11 challenge session. Each percentage point of agency hours costs roughly twice what the same hours cost with our own staff, so this is a material sensitivity in the care budget.\n\nGraham, is 3.5% your view, or was it carried over from the 2026 plan?\n\nRebecca"
+   },
+   {
+    "from": "P004",
+    "to": [
+     "P040",
+     "P002"
+    ],
+    "cc": [
+     "P041"
+    ],
+    "date": "2026-10-30T12:44",
+    "body": "Rebecca,\n\nHonestly, 3.5% is our target, not a forecast. Most homes can get there by the second half of the year. Ashcombe can't: we have Primecare on block nights until the new nurses are in, and we're still recruiting two of the four RN posts.\n\nI'd rather budget realistically for Ashcombe separately than miss an estate-wide number all year.\n\nGraham"
+   },
+   {
+    "from": "P002",
+    "to": [
+     "P040",
+     "P004",
+     "P041"
+    ],
+    "cc": [],
+    "date": "2026-11-06T08:30",
+    "body": "Following yesterday's session:\n\n- Estate-wide agency assumption is **5% of care hours** (about 9% of care staff cost, given the agency premium)\n- Ashcombe Lodge on its own glide path: 9% in the first half, falling to 6% by the autumn\n- Ashcombe occupancy reset to 50 residents by June 2027\n- Copilot licences held in central contingency until the DPO signs off\n\nArjun, please update the working draft by 13/11 so I can use it in the Board paper.\n\nDaniel"
+   },
+   {
+    "from": "P041",
+    "to": [
+     "P002"
+    ],
+    "cc": [
+     "P040"
+    ],
+    "date": "2026-11-12T16:55",
+    "body": "Updated in the working draft (v0.6), Assumptions and Care homes tabs. The Ashcombe glide path is on a separate line so we can track it monthly.\n\nArjun",
+    "attachments": [
+     "fin-budget-2027"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em-e7-ashcombe-progress",
+  "type": "email",
+  "subject": "Ashcombe Lodge action plan - progress before 18/11 review",
+  "summary": "Paul Brennan reports spot-check findings at Ashcombe Lodge, Joanne Mercer summarises progress against the CQC action plan for Graham Tully, and after the 18/11 recovery review admissions stay paused until a mock inspection in January.",
+  "tags": [
+   "Ashcombe Lodge",
+   "CQC",
+   "action plan",
+   "falls",
+   "agency"
+  ],
+  "messages": [
+   {
+    "from": "P037",
+    "to": [
+     "P035"
+    ],
+    "cc": [],
+    "date": "2026-11-13T17:05",
+    "body": "Joanne,\n\nNotes from this week's unannounced spot check at Ashcombe (Wednesday night shift):\n\n- Post-fall checks: recorded properly for falls on the day shift, but the night records still have gaps. Both gaps were on shifts led by agency nurses.\n- The agency nurses still don't have their own CareLedger logins, so they write on paper and the day staff type it up the next morning. That's where it breaks down.\n- Care plan reviews: much improved, most now in date.\n- Training: still behind. Moving and handling and MCA/DoLS are the gaps.\n\nThe staff were open and keen to show me what's changed. Ryan is doing a good job.\n\nPaul"
+   },
+   {
+    "from": "P035",
+    "to": [
+     "P004"
+    ],
+    "cc": [
+     "P037"
+    ],
+    "date": "2026-11-16T10:30",
+    "body": "Graham,\n\nSummary for Wednesday's recovery review:\n\n- October QAV score {{fact:care_ashcombe_qav_oct_score}}, with Safe and Well-led still Inadequate on our framework. {{fact:care_ashcombe_actions_open}} actions remain open.\n- Occupancy: {{fact:care_ashcombe_residents}} residents in {{fact:care_ashcombe_beds}} beds while admissions are paused.\n- Agency use was {{fact:care_ashcombe_agency_oct}} in October. Two RNs start on 07/12 and 04/01.\n- Main risk: night-time falls checks, linked to agency nurses without CareLedger logins (Paul's notes below).\n\nMy proposals:\n\n1. Extend Primecare to 31/03/2027 for nights only, on condition that every agency nurse has a CareLedger login before their first shift\n2. Hold an unannounced mock inspection in the week of 11/01/2027, with a manager from Rowan Bank\n3. Keep admissions paused until that has happened\n\nJoanne",
+    "attachments": [
+     "care-ashcombe-action-plan"
+    ]
+   },
+   {
+    "from": "P004",
+    "to": [
+     "P035"
+    ],
+    "cc": [
+     "P037"
+    ],
+    "date": "2026-11-16T13:12",
+    "body": "Thanks Joanne, that's clear. Two questions for Wednesday:\n\n1. What does the Primecare extension cost us? Daniel will ask.\n2. What would it take to restart admissions before January? Every month at this occupancy is expensive.\n\nGraham"
+   },
+   {
+    "from": "P035",
+    "to": [
+     "P004"
+    ],
+    "cc": [],
+    "date": "2026-11-16T15:40",
+    "body": "Graham,\n\n1. I'll bring the Primecare figures. Nights only is cheaper than the current mix.\n2. I don't recommend restarting before the mock inspection. Our criteria are a QAV of 80% or above and no Inadequate domain. We're not there yet, and if CQC comes back and finds new residents admitted to a home that still has night-time gaps, we're in a much worse place.\n\nJoanne"
+   },
+   {
+    "from": "P037",
+    "to": [
+     "P035",
+     "P004"
+    ],
+    "cc": [],
+    "date": "2026-11-25T09:20",
+    "body": "Update after the review:\n\n- CareLedger logins for all current Primecare nurses are now set up, and new ones will be created before each first shift.\n- Teresa is re-briefing the post-fall check protocol at Ashcombe on 27/11.\n- I'm continuing weekly unannounced spot checks until 23/12.\n- Re-inspection preparation meeting is in the diary for 10/12.\n\nPaul",
+    "attachments": [
+     "care-ashcombe-tracker"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em-e8-dpi-146",
+  "type": "email",
+  "subject": "DPI-146 - Swindon recall list shared by open link",
+  "summary": "The Swindon dental recall list of {{fact:den_dpi146_individuals}} patients was shared through an 'anyone with the link' file in a locum booking group. The thread covers containment on 18/11, external sharing turned off on 19/11, the ICO report on 20/11, patient letters, and an unresolved action to move the area manager's 'evidence' copy out of an open library.",
+  "importance": "high",
+  "tags": [
+   "DPI-146",
+   "data breach",
+   "dental",
+   "Swindon",
+   "ICO",
+   "anyone link"
+  ],
+  "messages": [
+   {
+    "from": "P033",
+    "to": [
+     "P015"
+    ],
+    "cc": [
+     "P005",
+     "P044"
+    ],
+    "date": "2026-11-18T16:31",
+    "body": "Aisha,\n\nI need to report a possible breach at Tupa Dental Swindon. About an hour ago a locum agency coordinator emailed Donna Lee (practice manager) to say she could open a spreadsheet of our patients from a link in the messaging group the practice uses to book locum dentists.\n\nIt's the recall list exported from SmileTrack on 02/11 for the recall campaign: names, dates of birth, phone numbers and medical-history flags. Donna saved it to the practice OneDrive and shared an 'anyone with the link' link so locums could see who needed booking.\n\nThe link was disabled at 16:20. The list has {{fact:den_dpi146_individuals}} patients on it.\n\nRhys"
+   },
+   {
+    "from": "P015",
+    "to": [
+     "P033",
+     "P044"
+    ],
+    "cc": [
+     "P005"
+    ],
+    "date": "2026-11-18T17:05",
+    "body": "Thank you Rhys. Logging as DPI-146. The 72-hour clock runs from 16:00 today.\n\n- Do **not** delete the file. We need it and its access log as evidence.\n- Hassan, please pull the sharing and access log for the file tonight if you can.\n- Rhys, ask Donna to get the group admin to tell members to delete any copies and confirm.\n- Priya, I'd like a call at 09:00 tomorrow with you, Rhys, Hassan and Simon.\n\nThis includes medical history, so assume it's reportable until we know otherwise.\n\nAisha"
+   },
+   {
+    "from": "P044",
+    "to": [
+     "P015",
+     "P033"
+    ],
+    "cc": [
+     "P005"
+    ],
+    "date": "2026-11-19T07:14",
+    "body": "Aisha,\n\n- Access log: 9 opens from 4 devices we can't identify, and 2 downloads, between 02/11 and 18/11. Nothing after 16:20 yesterday.\n- External sharing is now **off on every dental OneDrive**, from 07:00 this morning. Practices can still share with named people inside Tupa.\n- I've also checked the other dental OneDrives for 'anyone' links to spreadsheets. Results to follow, but nothing as big as this so far.\n\nHassan"
+   },
+   {
+    "from": "P015",
+    "to": [
+     "P005",
+     "P033",
+     "P044"
+    ],
+    "cc": [
+     "P008"
+    ],
+    "date": "2026-11-20T15:48",
+    "body": "All,\n\nWe reported DPI-146 to the ICO today at 14:30, within the 72 hours. Our assessment is high risk because of the medical-history flags.\n\nAgreed at yesterday's call:\n\n1. Every patient on the list gets a letter, with a clinician callback line for anyone with a sensitive flag. Priya's team is running it.\n2. Recall procedure v2 will ban 'anyone' links and keep recall lists inside SmileTrack (Rhys).\n3. The ICO report says the July Red audit had already flagged the spreadsheet workaround. We need to be straight about that.\n4. **Rhys: the area manager's 'evidence' copy of the export.** Please find it, move it to my restricted breach case folder and remove it from Practice Operations by the end of today. That library is open to all staff.\n\nAisha",
+    "attachments": [
+     "rsk-dpi-146-report"
+    ]
+   },
+   {
+    "from": "P033",
+    "to": [
+     "P015"
+    ],
+    "cc": [],
+    "date": "2026-11-20T16:05",
+    "body": "Will do. I'm on site in Cheltenham until 17:00, so I'll do it as soon as I'm back at a laptop.\n\nRhys"
+   },
+   {
+    "from": "P005",
+    "to": [
+     "P015"
+    ],
+    "cc": [
+     "P033",
+     "P044"
+    ],
+    "date": "2026-11-27T12:10",
+    "body": "Aisha,\n\nUpdate on the letters: the first 600 went out today, and the rest will be posted by 04/12. The callback line has had 14 calls so far, mostly reassurance. Recall procedure v2 was published today.\n\nPriya",
+    "attachments": [
+     "den-recall-procedure-v2"
+    ]
+   },
+   {
+    "from": "P015",
+    "to": [
+     "P033"
+    ],
+    "cc": [
+     "P005"
+    ],
+    "date": "2026-11-27T14:22",
+    "body": "Thanks Priya.\n\nRhys, I still can't see the area manager's copy in the breach case folder. Can you confirm it's been moved and deleted from Practice Operations? If Copilot goes wider in January, anyone in Tupa could find it.\n\nAisha"
+   }
+  ]
+ },
+ {
+  "id": "em-e9-failsafe-log-audit",
+  "type": "email",
+  "subject": "Abnormal results - October fail-safe log audit",
+  "summary": "Dr Joseph Mensah's audit finds three clinics did not complete the daily abnormal results fail-safe log every day in October. Teresa Kowalski takes it to the 11/11 Quality & Safety Committee, which requires named deputies and a re-audit in December.",
+  "tags": [
+   "abnormal results",
+   "fail-safe log",
+   "clinics",
+   "patient safety",
+   "audit"
+  ],
+  "messages": [
+   {
+    "from": "P030",
+    "to": [
+     "P038",
+     "P006"
+    ],
+    "cc": [],
+    "date": "2026-11-06T13:15",
+    "body": "Teresa, Marcus,\n\nI've finished the October audit of the abnormal results fail-safe log (procedure v2, section 5) across all {{sql:SELECT COUNT(*) FROM sites WHERE business='Health clinic'}} health clinics.\n\nEvery clinic except three completed the log every working day. The gaps:\n\n- **Reading**: 9 days missing, all during the clinic manager's leave. No deputy was named.\n- **Edinburgh**: 6 days missing, spread across the month.\n- **Glasgow**: 4 days missing, mostly Fridays.\n\nI cross-checked every abnormal result from those clinics in October. All were acted on, but two at Reading were reviewed after more than 72 hours rather than within 48. Both patients have now been contacted. Neither was harmed as far as we can tell.\n\nThis is the same weakness as INC-7308 at Canary Wharf in August: the log depends on one person. We've had {{fact:cg_abnormal_results_incidents}} 'abnormal result not followed up' incidents since December 2024.\n\nJoseph",
+    "attachments": [
+     "cln-abnormal-results-v2"
+    ]
+   },
+   {
+    "from": "P038",
+    "to": [
+     "P030",
+     "P006"
+    ],
+    "cc": [],
+    "date": "2026-11-06T15:02",
+    "body": "Joseph, thank you. This is a clear and useful audit.\n\nI'll take it to the Quality & Safety Committee on Wednesday. I'd like to propose:\n\n1. Every clinic names a deputy for the fail-safe log, shown on the rota\n2. A repeat audit in December\n3. We ask ClinicOne whether it can flag any result older than 48 hours with no review\n\nThe two late Reading results should go on SafeTrack as near misses.\n\nTeresa"
+   },
+   {
+    "from": "P006",
+    "to": [
+     "P038",
+     "P030"
+    ],
+    "cc": [],
+    "date": "2026-11-07T09:40",
+    "body": "Agree with all three. I'll make the deputy part of the rota template so it isn't left to each manager. The Reading gap is on me: we left the clinic without cover during the leave.\n\nI'll raise it at the clinic managers' meeting on 17/11.\n\nMarcus"
+   },
+   {
+    "from": "P030",
+    "to": [
+     "P006",
+     "P038"
+    ],
+    "cc": [],
+    "date": "2026-11-12T10:05",
+    "body": "The committee agreed yesterday: named deputies in every clinic by 15/12, a re-audit in December, and I'm asking ClinicOne about an automatic 48-hour flag (I'll report back by 27/11). Near misses for Reading are logged.\n\nJoseph"
+   }
+  ]
+ },
+ {
+  "id": "em-e10-leeds-hotel-expense",
+  "type": "email",
+  "subject": "Expense query: Leeds hotel EXP-26-0918",
+  "summary": "Ellie Turner queries a Leeds hotel claim above the £120 cap. The claimant says every hotel under the cap was full, but there was no prior written approval. Stuart Reid agrees to pay up to the cap now and the balance only with evidence and written approval from the director.",
+  "tags": [
+   "expenses",
+   "hotel cap",
+   "EXP-26-0918",
+   "Outlay"
+  ],
+  "messages": [
+   {
+    "from": "P043",
+    "to": [
+     "P033"
+    ],
+    "cc": [],
+    "date": "2026-11-10T10:12",
+    "body": "Hi Rhys,\n\nI'm checking claim EXP-26-0918 for your stay at the Harbour Inn & Suites in Leeds on 26/10. The receipt is {{sql:SELECT receipt_total FROM expense_claims WHERE claim_id='EXP-26-0918'|gbp2}} for one night (bed and breakfast), and the policy cap outside London is £120.\n\nWas the extra cost approved before you booked? If so, could you send me the approval?\n\nThanks,\nEllie"
+   },
+   {
+    "from": "P033",
+    "to": [
+     "P043"
+    ],
+    "cc": [],
+    "date": "2026-11-11T08:05",
+    "body": "Hi Ellie,\n\nSorry, I should have put a note on the claim. The Harrogate audit ran late and I had to stay over in Leeds at short notice. There was a big conference on and everything under £120 on the travel portal was full. Sian said it was fine on the phone, but I don't have anything in writing.\n\nRhys"
+   },
+   {
+    "from": "P043",
+    "to": [
+     "P042"
+    ],
+    "cc": [],
+    "date": "2026-11-12T14:30",
+    "body": "Stuart,\n\nCan I check how you want to handle this one? The policy says amounts over the cap need the director's approval before they're incurred. Rhys says Dr Llewellyn agreed verbally, but nothing is recorded, and she's also the approver on the claim in Outlay.\n\nI don't want to be unfair to Rhys, but this is the kind of thing the internal audit is picking up.\n\nEllie"
+   },
+   {
+    "from": "P042",
+    "to": [
+     "P043"
+    ],
+    "cc": [
+     "P033"
+    ],
+    "date": "2026-11-13T09:18",
+    "body": "Ellie,\n\nGood call to check. Let's do this:\n\n- Pay £120 now, at the cap.\n- Pay the balance of {{sql:SELECT receipt_total - 120 FROM expense_claims WHERE claim_id='EXP-26-0918'|gbp2}} only if Rhys sends (a) a screenshot or email from the travel portal showing no availability under the cap that night, and (b) written confirmation from Sian that she approved it before the stay.\n\nPlease note this in the expense check sheet. If we accept verbal approvals after the event, the cap means nothing.\n\nStuart"
+   },
+   {
+    "from": "P033",
+    "to": [
+     "P042",
+     "P043"
+    ],
+    "cc": [],
+    "date": "2026-11-13T11:46",
+    "body": "Understood, that's fair. I'll ask Sian to confirm by email and see if the portal still shows the search. Lesson learned for next time.\n\nRhys"
+   }
+  ]
+ },
+ {
+  "id": "em-e11-access-review",
+  "type": "email",
+  "subject": "Copilot readiness - access review findings",
+  "summary": "Hassan Ali shares the pre-Copilot access review: 1,214 locations scanned, 23 shared too widely, 9 holding special-category data, 6 fixed. The DPO says a permission-level review isn't enough for the phase 2 gate, and a file-level oversharing hunt is agreed before the steering group on 03/12.",
+  "importance": "high",
+  "tags": [
+   "Copilot",
+   "access review",
+   "oversharing",
+   "EEEU",
+   "readiness gate"
+  ],
+  "messages": [
+   {
+    "from": "P044",
+    "to": [
+     "P009",
+     "P015"
+    ],
+    "cc": [],
+    "date": "2026-11-24T08:55",
+    "body": "Claire, Aisha,\n\nThe access review is finished. Findings attached; headlines:\n\n- **1,214** sites, libraries and folders scanned (02/11-20/11)\n- **23** locations shared with 'Everyone except external users' (or external guests) that shouldn't be\n- **9** of those hold special-category data\n- **6** fixed so far\n\nThe ones that worry me most:\n\n- Tupa Care Homes > Home Operations (open to all staff; the owner says 'all staff need the rotas')\n- People & Technology > Learning & Development\n- Tupa Dental > Practice Operations (linked to DPI-146)\n- Clinical Governance > Safeguarding (now fixed)\n- Insurance Operations & Claims > Member Services\n- Finance & Procurement > Budgets & Forecasts\n- Tupa Hub > Templates (open by design, but check what's in it)\n- Corporate & Individual Sales > Broker Packs (external guest group)\n\nThe review works at permission level: it tells us who can get into a location, not what's in each file.\n\nHassan",
+    "attachments": [
+     "ppl-access-review"
+    ]
+   },
+   {
+    "from": "P009",
+    "to": [
+     "P044",
+     "P015"
+    ],
+    "cc": [],
+    "date": "2026-11-24T10:20",
+    "body": "Thanks Hassan, this is really helpful.\n\nAisha, is this enough for you to confirm the Risk Committee's condition for phase 2? Phase 1 ends on 31/12 and phase 2 (250 licences) is pencilled in for 11/01/2027. I need a recommendation for the steering group on 03/12.\n\nClaire"
+   },
+   {
+    "from": "P015",
+    "to": [
+     "P009",
+     "P044"
+    ],
+    "cc": [
+     "P008"
+    ],
+    "date": "2026-11-24T13:47",
+    "body": "Claire,\n\nNot yet, I'm afraid. Three reasons:\n\n1. 17 of the 23 locations aren't fixed, and 3 of the 9 special-category ones are still open or in progress.\n2. A library can look fine at permission level and still contain one file that shouldn't be there. DPI-146 is the proof: the problem was a single export, and a copy is still sitting in Practice Operations.\n3. Phase 1 users have already reported Copilot showing them files they didn't know they could open, including a resident list.\n\nI can confirm the condition once the special-category locations are fixed **and** we've done a file-level hunt: searching for things like DNACPR, safeguarding, diagnosis, date of birth and member numbers in libraries open to everyone.\n\nMy recommendation for 03/12 is 'conditional go': phase 2 starts only for teams whose sites have passed.\n\nAisha"
+   },
+   {
+    "from": "P044",
+    "to": [
+     "P009",
+     "P015"
+    ],
+    "cc": [],
+    "date": "2026-11-25T09:30",
+    "body": "I can run a content search for those terms across every EEEU location by 11/12 and give owners a week to fix them. The SharePoint contractor (REQ-2628) would help a lot.\n\nI'll bring a site-by-site pass/fail list to the steering group.\n\nHassan"
+   },
+   {
+    "from": "P009",
+    "to": [
+     "P044",
+     "P015"
+    ],
+    "cc": [
+     "P045"
+    ],
+    "date": "2026-11-25T10:02",
+    "body": "Agreed: file-level hunt by 11/12, and a conditional go/no-go on 03/12 with site-by-site gates. I'll approve the contractor today.\n\nClaire"
+   }
+  ]
+ },
+ {
+  "id": "em-e12-hazelbrook-candour",
+  "type": "email",
+  "subject": "Duty of candour - INC-7269 Hazelbrook (letter not sent)",
+  "summary": "After the candour audit, Teresa Kowalski asks Grace Adebayo why no duty of candour letter was sent for INC-7269, a pressure ulcer at Hazelbrook House in May 2026. A verbal apology was given but the letter was missed. A family meeting is booked and the late letter is drafted and reviewed.",
+  "importance": "high",
+  "tags": [
+   "duty of candour",
+   "INC-7269",
+   "Hazelbrook House",
+   "pressure ulcer",
+   "candour letter"
+  ],
+  "messages": [
+   {
+    "from": "P038",
+    "to": [
+     "P036"
+    ],
+    "cc": [
+     "P035"
+    ],
+    "date": "2026-11-12T09:30",
+    "body": "Grace,\n\nFollowing yesterday's Quality & Safety Committee, we're reviewing every notifiable incident with no duty of candour letter on SafeTrack. Hazelbrook's INC-7269 is first on the list.\n\nINC-7269: {{sql:SELECT description FROM clinical_incidents WHERE incident_id='INC-7269'}} It was identified on {{sql:SELECT incident_date FROM clinical_incidents WHERE incident_id='INC-7269'|date}} and graded {{sql:SELECT lower(harm_level) FROM clinical_incidents WHERE incident_id='INC-7269'}}, so it was notifiable. A letter should have gone within 10 working days. SafeTrack has no letter date.\n\nCould you let me know:\n\n1. Whether a verbal apology was given, when and to whom\n2. Whether any letter was sent that just wasn't recorded\n3. Who the family contact is now\n\nThis isn't about blame. I need to understand what happened so we can put it right with the family.\n\nTeresa",
+    "attachments": [
+     "cg-candour-policy"
+    ]
+   },
+   {
+    "from": "P036",
+    "to": [
+     "P038"
+    ],
+    "cc": [
+     "P035"
+    ],
+    "date": "2026-11-13T11:15",
+    "body": "Teresa,\n\nI've been through the care notes and SafeTrack.\n\n1. Yes. The nurse in charge apologised to the resident's son by phone the day after, and it's recorded in the care notes.\n2. No letter was sent. My deputy at the time was drafting it, and she left in June. It wasn't handed over and I didn't pick it up. That's my responsibility.\n3. The son is still the main contact and visits most weekends.\n\nPaul did the after action review in June. The main learning was repositioning records at night.\n\nGrace"
+   },
+   {
+    "from": "P035",
+    "to": [
+     "P036",
+     "P038"
+    ],
+    "cc": [],
+    "date": "2026-11-13T14:40",
+    "body": "Grace, thank you for being so straightforward.\n\nPlease arrange to meet the son in person, with Teresa or me if he'd like that, to apologise for the incident and for the late letter, and to share what we learned. The letter should follow the meeting and say plainly that it's late.\n\nTeresa, can you check whether any of the other five missing letters are also at homes? I want to know whether this is a care-wide pattern.\n\nJoanne"
+   },
+   {
+    "from": "P036",
+    "to": [
+     "P038",
+     "P035"
+    ],
+    "cc": [],
+    "date": "2026-11-20T16:25",
+    "body": "The son has agreed to meet on Wednesday 02/12 at 14:00 at Hazelbrook. Teresa, you're welcome to join.\n\nDraft letter attached for your review. I'll hand it to him at the meeting and post a copy the same day.\n\nGrace"
+   },
+   {
+    "from": "P038",
+    "to": [
+     "P036"
+    ],
+    "cc": [
+     "P035"
+    ],
+    "date": "2026-11-23T10:05",
+    "body": "Grace,\n\nThe draft is good. A few changes:\n\n- Explain 'Category 3 pressure ulcer' in plain words (a deep wound where the skin has broken down)\n- Say clearly that the letter should have been sent in June, and that we're sorry it wasn't\n- Include the after action review learning and what has changed on night repositioning\n- Offer a copy of the review summary\n- Don't mention any other residents or staff by name\n\nI'll join on 02/12. Once the letter is sent, please add the date to SafeTrack so it shows in the candour report.\n\nTeresa"
+   }
+  ]
+ }
+]

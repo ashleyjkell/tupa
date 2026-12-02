@@ -1,0 +1,1601 @@
+[
+ {
+  "id": "care-ashcombe-action-plan",
+  "type": "docx",
+  "title": "Ashcombe Lodge - CQC Action Plan (Safe and Well-led)",
+  "site": "care",
+  "library": "Home Operations",
+  "category": "Plan",
+  "author": "P035",
+  "owner": "P035",
+  "created": "2026-08-21",
+  "modified": "2026-11-23",
+  "version": "1.6",
+  "approved_by": "P004",
+  "classification": "Confidential",
+  "folder": "Ashcombe Lodge",
+  "review_date": "2027-01-31",
+  "summary": "Action plan responding to CQC's 'Requires improvement' rating for Ashcombe Lodge (Safe and Well-led): falls, care plans, agency use, training, governance and the admissions pause, with owners, dates and progress.",
+  "tags": [
+   "Ashcombe Lodge",
+   "CQC",
+   "action plan",
+   "Requires improvement",
+   "falls",
+   "well-led"
+  ],
+  "version_history": [
+   {
+    "version": "1.0",
+    "date": "2026-08-21",
+    "by": "P035",
+    "change": "Submitted to CQC"
+   },
+   {
+    "version": "1.4",
+    "date": "2026-10-09",
+    "by": "P037",
+    "change": "Updated after the October QAV"
+   },
+   {
+    "version": "1.6",
+    "date": "2026-11-23",
+    "by": "P035",
+    "change": "Updated after the 18/11 recovery review: CareLedger logins for agency, Primecare nights-only extension, mock inspection date"
+   }
+  ],
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Location",
+      "Ashcombe Lodge, Exeter EX2 8QD (nursing, {{fact:care_ashcombe_beds}} beds)"
+     ],
+     [
+      "Registered manager",
+      "Ryan Foster"
+     ],
+     [
+      "CQC inspection",
+      "11/06/2026 (report published 24/07/2026)"
+     ],
+     [
+      "Overall rating",
+      "Requires improvement (Safe: Requires improvement; Well-led: Requires improvement; Effective, Caring, Responsive: Good)"
+     ],
+     [
+      "Plan owner",
+      "Joanne Mercer, Director of Care Quality"
+     ],
+     [
+      "Executive sponsor",
+      "Graham Tully, Managing Director, Tupa Care"
+     ]
+    ]
+   },
+   {
+    "h1": "1. Summary"
+   },
+   {
+    "p": "CQC found that people at Ashcombe Lodge were not always protected from avoidable harm, mainly because checks after falls were not consistently recorded, care plan reviews were overdue and governance audits were not completed. Leaders were not always aware of these gaps. We accept the findings in full."
+   },
+   {
+    "p": "Our own quality assurance visits confirm the picture: the home scored {{sql:SELECT score_pct FROM care_quality_visits WHERE visit_id='QAV-CH03-07'|pct}} in July and {{fact:care_ashcombe_qav_oct_score}} in October, with Safe and Well-led rated Inadequate on our internal framework and {{fact:care_ashcombe_actions_open}} actions still open after the October visit. We voluntarily paused admissions on 01/09/2026; occupancy is now {{fact:care_ashcombe_residents}} of {{fact:care_ashcombe_beds}} beds ({{fact:care_ashcombe_occ_pct}})."
+   },
+   {
+    "h1": "2. What CQC told us (Regulation breaches)"
+   },
+   {
+    "table": {
+     "columns": [
+      "Regulation",
+      "Finding"
+     ],
+     "rows": [
+      [
+       "Reg 12 Safe care and treatment",
+       "Post-fall observations (neuro obs, 24-hour monitoring) not recorded for 7 of 12 falls reviewed"
+      ],
+      [
+       "Reg 17 Good governance",
+       "Monthly falls, care plan and medicines audits not completed for 3 months; no action log"
+      ],
+      [
+       "Reg 18 Staffing",
+       "High agency use on nights; agency nurses without access to e-care records"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "3. Actions"
+   },
+   {
+    "table": {
+     "columns": [
+      "No.",
+      "Action",
+      "Owner",
+      "Due",
+      "Status",
+      "Evidence"
+     ],
+     "rows": [
+      [
+       "S1",
+       "Falls post-incident check protocol re-briefed to all nurses and carers, days and nights",
+       "Teresa Kowalski",
+       "27/11/2026",
+       "In progress",
+       "Training register"
+      ],
+      [
+       "S2",
+       "Weekly unannounced spot checks of falls records",
+       "Paul Brennan",
+       "23/12/2026",
+       "In progress",
+       "Spot-check log"
+      ],
+      [
+       "S3",
+       "All care plans reviewed and signed by a named nurse",
+       "Ryan Foster",
+       "31/10/2026",
+       "Complete",
+       "CareLedger report"
+      ],
+      [
+       "S4",
+       "CareLedger logins pre-created for agency staff before their first shift",
+       "Joanne Mercer / IT",
+       "25/11/2026",
+       "Complete",
+       "IT ticket and agency induction checklist"
+      ],
+      [
+       "S5",
+       "Primecare agency contract: nights only, extended to 31/03/2027; day shifts covered by permanent staff",
+       "Graham Tully",
+       "31/12/2026",
+       "Agreed",
+       "Contract variation"
+      ],
+      [
+       "S6",
+       "Recruit 4 registered nurses (2 offers accepted: starts 07/12/2026 and 04/01/2027)",
+       "Ryan Foster / People Operations",
+       "31/03/2027",
+       "In progress",
+       "Recruitment tracker"
+      ],
+      [
+       "W1",
+       "Monthly governance audits (falls, care plans, medicines, IPC) completed and reviewed by the area manager",
+       "Ryan Foster",
+       "Monthly from 30/09/2026",
+       "In progress",
+       "Audit file"
+      ],
+      [
+       "W2",
+       "Home action log reviewed at every Care Quality Group",
+       "Joanne Mercer",
+       "Monthly",
+       "In progress",
+       "Minutes"
+      ],
+      [
+       "W3",
+       "Mandatory training compliance to 95% (moving and handling, safeguarding, MCA/DoLS)",
+       "Ryan Foster",
+       "31/12/2026",
+       "Behind",
+       "PeopleFirst report"
+      ],
+      [
+       "W4",
+       "Unannounced mock inspection led by Paul Brennan with the Rowan Bank manager",
+       "Paul Brennan",
+       "Week of 11/01/2027",
+       "Planned",
+       "Mock inspection report"
+      ],
+      [
+       "W5",
+       "Admissions pause reviewed after the mock inspection (criteria: QAV 80%+, no Inadequate domains)",
+       "Graham Tully",
+       "31/01/2027",
+       "Planned",
+       "Decision note"
+      ]
+     ],
+     "caption": "Table 1. Action plan (S = Safe, W = Well-led)"
+    }
+   },
+   {
+    "h1": "4. How we will know it is working"
+   },
+   {
+    "bullets": [
+     "Falls with complete post-fall checks: 100% (spot checks, weekly)",
+     "Care plans in date: 95% or more (was {{sql:SELECT care_plans_in_date_pct FROM care_quality_visits WHERE visit_id='QAV-CH03-08'|pct}} in October)",
+     "Training compliance: 95% (was {{sql:SELECT training_compliance_pct FROM care_quality_visits WHERE visit_id='QAV-CH03-08'|pct}})",
+     "Agency hours: below 6% by June 2027 (was {{fact:care_ashcombe_agency_oct}})",
+     "Next internal QAV scoring 80% or more with no domain Inadequate"
+    ]
+   },
+   {
+    "h1": "5. Risks to delivery"
+   },
+   {
+    "bullets": [
+     "Nurse recruitment in Exeter is slow; the nights-only agency extension covers the gap",
+     "Admissions pause reduces income; budgeted occupancy of 50 residents by June 2027",
+     "Manager capacity: the area manager is spending two days a week at the home until February"
+    ]
+   },
+   {
+    "h1": "6. Reporting"
+   },
+   {
+    "p": "Progress is reported weekly to Graham Tully, monthly to the Care Quality Group and the Quality & Safety Committee (standing item) and to CQC on request. A re-inspection preparation meeting is booked for 10/12/2026."
+   }
+  ],
+  "status": "Approved"
+ },
+ {
+  "id": "care-ashcombe-tracker",
+  "type": "xlsx",
+  "title": "Ashcombe Lodge recovery tracker",
+  "site": "care",
+  "library": "Home Operations",
+  "category": "Tracker",
+  "author": "P037",
+  "owner": "P037",
+  "created": "2026-07-14",
+  "modified": "2026-11-23",
+  "version": "2.3",
+  "classification": "Confidential",
+  "folder": "Ashcombe Lodge",
+  "summary": "Monthly occupancy and every QAV result for Ashcombe Lodge since December 2024, used for the recovery reviews.",
+  "tags": [
+   "Ashcombe Lodge",
+   "tracker",
+   "occupancy",
+   "QAV"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Ashcombe Lodge recovery tracker - maintained by Paul Brennan (Care Quality Inspector).",
+     "Occupancy from CareLedger month-end; QAV results from the QAV database. Admissions paused from 01/09/2026."
+    ]
+   },
+   {
+    "name": "Occupancy",
+    "sql": "SELECT month AS Month, occupied AS Occupied, beds AS Beds, ROUND(1.0*occupied/beds,3) AS 'Occupancy %' FROM care_occupancy_monthly WHERE site_id='CH03' ORDER BY month",
+    "format": {
+     "Occupancy %": "pct"
+    },
+    "chart": {
+     "type": "line",
+     "cat_col": "Month",
+     "val_cols": [
+      "Occupied"
+     ],
+     "title": "Ashcombe Lodge residents (month end)"
+    }
+   },
+   {
+    "name": "QAV results",
+    "sql": "SELECT visit_id AS Visit, visit_date AS Date, inspector AS Inspector, safe_rating AS Safe, effective_rating AS Effective, caring_rating AS Caring, responsive_rating AS Responsive, well_led_rating AS 'Well-led', overall_rating AS Overall, score_pct AS 'Score %', agency_hours_pct AS 'Agency %', falls_90d AS 'Falls (90d)', care_plans_in_date_pct AS 'Care plans in date %', training_compliance_pct AS 'Training %', actions_open AS 'Actions open', key_finding AS 'Key finding' FROM care_quality_visits WHERE site_id='CH03' ORDER BY visit_date",
+    "chart": {
+     "type": "line",
+     "cat_col": "Date",
+     "val_cols": [
+      "Score %"
+     ],
+     "title": "QAV score"
+    }
+   },
+   {
+    "name": "Incidents",
+    "sql": "SELECT incident_id AS Incident, incident_date AS Date, category AS Category, harm_level AS Harm, status AS Status, learning_theme AS Theme FROM clinical_incidents WHERE site_id='CH03' AND incident_date>='2026-01-01' ORDER BY incident_date"
+   }
+  ],
+  "status": "Approved"
+ },
+ {
+  "id": "care-hazelbrook-resident-list",
+  "type": "xlsx",
+  "title": "Hazelbrook House - resident list (handover board)",
+  "site": "care",
+  "library": "Home Operations",
+  "category": "List",
+  "author": "P036",
+  "owner": "P036",
+  "created": "2026-10-30",
+  "modified": "2026-11-26",
+  "version": "1.0",
+  "classification": "Internal",
+  "folder": "Hazelbrook House",
+  "summary": "Hazelbrook House current resident list by room for the night-staff handover board.",
+  "tags": [
+   "Hazelbrook House",
+   "residents",
+   "handover"
+  ],
+  "sheets": [
+   {
+    "name": "Notes",
+    "text": [
+     "Printed for the night-staff handover board - Grace.",
+     "Updated from CareLedger every Friday. Please tell the nurse in charge of any changes during the week.",
+     "Bluebell = dementia unit (ground floor). Primrose = nursing (first floor)."
+    ]
+   },
+   {
+    "name": "Residents",
+    "sql": "SELECT printf('%02d', ROW_NUMBER() OVER (ORDER BY r.care_type, r.resident_ref) + CASE WHEN r.care_type LIKE 'Dementia%' THEN 0 ELSE 6 END) AS Room,\n CASE r.sex WHEN 'F' THEN CASE substr(r.initials,1,1) WHEN 'A' THEN 'Agnes' WHEN 'B' THEN 'Barbara' WHEN 'C' THEN 'Celia' WHEN 'D' THEN 'Doreen' WHEN 'E' THEN 'Edna' WHEN 'F' THEN 'Florence' WHEN 'G' THEN 'Gwendolyn' WHEN 'H' THEN 'Hilda' WHEN 'I' THEN 'Irene' WHEN 'J' THEN 'Joan' WHEN 'K' THEN 'Kathleen' WHEN 'L' THEN 'Lilian' WHEN 'M' THEN 'Margaret' WHEN 'N' THEN 'Nora' WHEN 'O' THEN 'Olive' WHEN 'P' THEN 'Phyllis' WHEN 'Q' THEN 'Queenie' WHEN 'R' THEN 'Rosemary' WHEN 'S' THEN 'Sheila' WHEN 'T' THEN 'Thelma' WHEN 'U' THEN 'Ursula' WHEN 'V' THEN 'Vera' WHEN 'W' THEN 'Winifred' WHEN 'Y' THEN 'Yvonne' WHEN 'Z' THEN 'Zelda' ELSE 'Elsie' END ELSE CASE substr(r.initials,1,1) WHEN 'A' THEN 'Arthur' WHEN 'B' THEN 'Bernard' WHEN 'C' THEN 'Cyril' WHEN 'D' THEN 'Dennis' WHEN 'E' THEN 'Eric' WHEN 'F' THEN 'Frank' WHEN 'G' THEN 'Geoffrey' WHEN 'H' THEN 'Harold' WHEN 'I' THEN 'Ivor' WHEN 'J' THEN 'John' WHEN 'K' THEN 'Kenneth' WHEN 'L' THEN 'Leonard' WHEN 'M' THEN 'Maurice' WHEN 'N' THEN 'Norman' WHEN 'O' THEN 'Oswald' WHEN 'P' THEN 'Percy' WHEN 'Q' THEN 'Quentin' WHEN 'R' THEN 'Ronald' WHEN 'S' THEN 'Stanley' WHEN 'T' THEN 'Trevor' WHEN 'U' THEN 'Ulric' WHEN 'V' THEN 'Victor' WHEN 'W' THEN 'Walter' WHEN 'Y' THEN 'Yorick' WHEN 'Z' THEN 'Zachary' ELSE 'Albert' END END || ' ' || CASE substr(r.initials,2,1) WHEN 'A' THEN 'Ashdown' WHEN 'B' THEN 'Barraclough' WHEN 'C' THEN 'Coombes' WHEN 'D' THEN 'Dawlish' WHEN 'E' THEN 'Ellery' WHEN 'F' THEN 'Fairweather' WHEN 'G' THEN 'Greenslade' WHEN 'H' THEN 'Hollis' WHEN 'I' THEN 'Ingleby' WHEN 'J' THEN 'Jessop' WHEN 'K' THEN 'Kellaway' WHEN 'L' THEN 'Lockyer' WHEN 'M' THEN 'Merriweather' WHEN 'N' THEN 'Nettleship' WHEN 'O' THEN 'Oakley' WHEN 'P' THEN 'Pengelly' WHEN 'Q' THEN 'Quayle' WHEN 'R' THEN 'Rendell' WHEN 'S' THEN 'Southcott' WHEN 'T' THEN 'Trethewey' WHEN 'U' THEN 'Underhill' WHEN 'V' THEN 'Vosper' WHEN 'W' THEN 'Westaway' WHEN 'Y' THEN 'Yeo' WHEN 'Z' THEN 'Zealey' ELSE 'Tremlett' END AS 'Resident name',\n r.resident_ref AS 'CareLedger ref', r.sex AS Sex, r.age_on_admission + (2026 - CAST(substr(r.admission_date,1,4) AS INTEGER)) AS Age,\n r.care_type AS 'Care type', CASE WHEN r.care_type LIKE 'Dementia%' THEN 'Bluebell (dementia unit)' ELSE 'Primrose (nursing)' END AS Unit,\n CASE WHEN r.age_on_admission >= 90 OR (CAST(substr(r.resident_ref,2) AS INTEGER) % 5) IN (0, 3) THEN 'DNACPR in place' ELSE 'For CPR' END AS 'DNACPR status',\n COALESCE(r.dols_status, 'Not assessed') AS 'DoLS status',\n r.falls_risk AS 'Falls risk', r.funding AS Funding,\n CASE (CAST(substr(r.resident_ref,2) AS INTEGER) % 4) WHEN 0 THEN 'Daughter' WHEN 1 THEN 'Son' WHEN 2 THEN 'Wife/husband' ELSE 'Niece/nephew' END || ' - 07700 900' || printf('%03d', (CAST(substr(r.resident_ref,2) AS INTEGER) * 7) % 1000) AS 'Next of kin',\n strftime('%d/%m/%Y', r.admission_date) AS Admitted\n FROM residents r WHERE r.site_id='CH01' AND r.status='Current' ORDER BY 1"
+   }
+  ],
+  "status": "Approved"
+ },
+ {
+  "id": "care-qav-framework",
+  "type": "docx",
+  "title": "Quality Assurance Visit (QAV) Framework",
+  "site": "care",
+  "library": "Quality Assurance Visits",
+  "category": "Framework",
+  "author": "P035",
+  "owner": "P035",
+  "created": "2025-03-03",
+  "modified": "2026-02-16",
+  "version": "3.0",
+  "approved_by": "P004",
+  "review_date": "2027-02-28",
+  "summary": "How Tupa's internal care quality inspectors run unannounced visits, score homes against CQC's five key questions, rate them and follow up actions.",
+  "tags": [
+   "QAV",
+   "quality assurance",
+   "inspection",
+   "CQC",
+   "single assessment framework"
+  ],
+  "blocks": [
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "Quality assurance visits (QAVs) give the Board an independent view of every care home between CQC inspections. They are carried out by the Care Quality team (Director of Care Quality and two Care Quality Inspectors) and mirror CQC's single assessment framework: Safe, Effective, Caring, Responsive and Well-led. We include modern slavery and sponsored-worker questions in every visit."
+   },
+   {
+    "h1": "2. Frequency"
+   },
+   {
+    "table": {
+     "columns": [
+      "Last overall rating",
+      "Visit frequency",
+      "Type"
+     ],
+     "rows": [
+      [
+       "Outstanding or Good",
+       "Every 4 months",
+       "Unannounced"
+      ],
+      [
+       "Requires improvement",
+       "Every 3 months, plus follow-up",
+       "Unannounced + announced follow-up"
+      ],
+      [
+       "Inadequate (any key question)",
+       "Monthly until two consecutive Good",
+       "Unannounced"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "3. What inspectors do"
+   },
+   {
+    "numbered": [
+     "Arrive unannounced before 08:00 or after 20:00 at least once a year to see night care.",
+     "Walk the home; observe a mealtime and a medicines round.",
+     "Track 5 residents' care: care plan, risk assessments, eMAR, daily notes, falls and skin records.",
+     "Talk to residents, relatives and at least 6 staff, including agency and sponsored workers (privately).",
+     "Review audits, the action log, training data from PeopleFirst and SafeTrack incidents.",
+     "Feed back verbally to the home manager before leaving; written report within 5 working days."
+    ]
+   },
+   {
+    "h1": "4. Scoring and ratings"
+   },
+   {
+    "p": "Each key question is scored against 34 quality statements. The overall score is a percentage. Ratings per key question are agreed by moderation. Indicative bands:"
+   },
+   {
+    "table": {
+     "columns": [
+      "Score",
+      "Indicative overall rating"
+     ],
+     "rows": [
+      [
+       "90% and above",
+       "Outstanding"
+      ],
+      [
+       "78% to 89.9%",
+       "Good"
+      ],
+      [
+       "60% to 77.9%",
+       "Requires improvement"
+      ],
+      [
+       "Below 60%",
+       "Inadequate"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "A home cannot be rated Good overall if Safe or Well-led is Inadequate, whatever its score. The last-12-month spread of scores is below."
+   },
+   {
+    "table": {
+     "sql": "SELECT site_name AS Home, COUNT(*) AS Visits, MIN(score_pct) AS 'Lowest %', MAX(score_pct) AS 'Highest %', (SELECT overall_rating FROM care_quality_visits q2 WHERE q2.site_id=q.site_id ORDER BY visit_date DESC LIMIT 1) AS 'Latest rating' FROM care_quality_visits q WHERE visit_date >= '2025-12-01' GROUP BY site_id ORDER BY site_id",
+     "caption": "QAV results, last 12 months"
+    }
+   },
+   {
+    "h1": "5. Indicators reviewed at every visit"
+   },
+   {
+    "bullets": [
+     "Falls, pressure ulcers acquired in our care, medication errors, safeguarding referrals and complaints in the previous 90 days",
+     "Care plans in date (target 95%)",
+     "Mandatory training compliance (target 95%)",
+     "Agency hours as a share of care hours (target below 5%)",
+     "Occupancy"
+    ]
+   },
+   {
+    "h1": "6. Actions and follow-up"
+   },
+   {
+    "p": "Every finding generates an action in the home's action log with an owner and date. Open actions are reviewed at the next visit and at the monthly Care Quality Group. Homes with any domain rated Inadequate receive an announced follow-up within 6 weeks."
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "care-admissions-policy",
+  "type": "docx",
+  "title": "Care Home Admissions, Fees and Funding Policy",
+  "site": "care",
+  "library": "Admissions & Fees",
+  "category": "Policy",
+  "author": "P004",
+  "owner": "P004",
+  "created": "2025-01-06",
+  "modified": "2026-10-26",
+  "version": "2.3",
+  "approved_by": "P002",
+  "review_date": "2027-03-31",
+  "summary": "Pre-admission assessment, contracts, weekly fees, third-party top-ups, NHS Continuing Healthcare, NHS-funded nursing care, deposits and the 28-day notice for fee changes.",
+  "tags": [
+   "admissions",
+   "fees",
+   "top-up",
+   "CHC",
+   "FNC",
+   "Consumer Rights Act"
+  ],
+  "version_history": [
+   {
+    "version": "2.3",
+    "date": "2026-10-26",
+    "by": "P004",
+    "change": "28 days' written notice for fee increases restated after a complaint at Ashcombe Lodge (CMP-25437)"
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "This policy makes sure that every person moving into a Tupa care home, and their family, understands what care we will provide, what it costs, who pays and how fees can change. It reflects consumer law (Consumer Rights Act 2015) and the Competition and Markets Authority's guidance for care home providers."
+   },
+   {
+    "h1": "2. Pre-admission assessment"
+   },
+   {
+    "numbered": [
+     "A nurse or the home manager assesses the person in their current setting (or virtually for urgent hospital discharges) before an offer is made.",
+     "We only offer a place if we can meet the person's needs safely with the staff and equipment we have.",
+     "For people who may lack capacity to decide where to live, a best-interests decision is recorded under the Mental Capacity Act 2005, and a DoLS application is considered on admission.",
+     "Admissions are paused at a home if the Director of Care Quality or Managing Director decides it is unsafe to admit (for example Ashcombe Lodge since 01/09/2026)."
+    ]
+   },
+   {
+    "h1": "3. Fees"
+   },
+   {
+    "p": "Each home publishes its weekly fee range by care type on its website and in the residents' guide. The fee for an individual is set after the assessment and confirmed in writing before admission. Current average weekly fees for self-funding residents are shown below."
+   },
+   {
+    "table": {
+     "sql": "SELECT care_type AS 'Care type', COUNT(*) AS 'Self-funding residents', ROUND(AVG(weekly_fee_gbp),2) AS 'Average weekly fee' FROM residents WHERE status='Current' AND funding='Self-funded' GROUP BY care_type ORDER BY 3 DESC",
+     "format": {
+      "Average weekly fee": "gbp2"
+     }
+    }
+   },
+   {
+    "h1": "4. Funding routes"
+   },
+   {
+    "table": {
+     "columns": [
+      "Route",
+      "Who pays",
+      "What to check"
+     ],
+     "rows": [
+      [
+       "Self-funded",
+       "Resident (or attorney/deputy)",
+       "Contract signed by resident or person with legal authority; capital above the upper threshold"
+      ],
+      [
+       "Local authority",
+       "The council, under a placement contract; resident contributes from income",
+       "Council placement agreement in place before admission"
+      ],
+      [
+       "Local authority + top-up",
+       "Council pays its rate; a third party (usually family) pays the difference",
+       "Separate top-up agreement signed by the third party; they must be able to afford it for the likely length of stay"
+      ],
+      [
+       "NHS Continuing Healthcare (CHC)",
+       "The ICB pays the full fee",
+       "CHC eligibility decision from the ICB; reviewed at 3 months and then annually"
+      ],
+      [
+       "NHS-funded nursing care (FNC)",
+       "The ICB pays a weekly contribution to nursing costs (the FNC rate set by the Department of Health and Social Care for the year)",
+       "FNC is paid directly to the home and deducted from the resident's invoice; show it on the invoice"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "5. Deposits and payment"
+   },
+   {
+    "p": "Self-funding residents pay four weeks in advance by direct debit. We do not take non-refundable deposits. Fees stop being charged 3 days after a resident's death (or on the day the room is cleared, if earlier)."
+   },
+   {
+    "h1": "6. Changes to fees"
+   },
+   {
+    "callout": "Fees can only change once a year (from 1 April) unless care needs change significantly. We must give **at least 28 days' written notice** of any increase, explain the reason, and give the resident or their representative the chance to discuss it with the home manager.",
+    "title": "28 days' notice"
+   },
+   {
+    "p": "If notice is late, the increase cannot take effect until 28 days after the notice is actually given. Any overcharge is refunded."
+   },
+   {
+    "h1": "7. Complaints"
+   },
+   {
+    "p": "Complaints about fees follow the provision complaints procedure; the external route is the Local Government and Social Care Ombudsman."
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "care-fees-2027",
+  "type": "xlsx",
+  "title": "Care home fees 2027-28 - proposal",
+  "site": "care",
+  "library": "Admissions & Fees",
+  "category": "Pricing",
+  "author": "P041",
+  "owner": "P004",
+  "created": "2026-11-02",
+  "modified": "2026-11-19",
+  "version": "0.3",
+  "status": "Under review",
+  "classification": "Confidential",
+  "summary": "Proposed weekly fees from 01/04/2027 by home and care type: current average self-funded fee and the proposed 6.5% uplift, for approval by the MD and CFO.",
+  "tags": [
+   "fees",
+   "2027",
+   "pricing",
+   "care homes"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Proposal only - not approved. Uplift assumption 6.5% (National Living Wage increase, energy and food inflation).",
+     "Fees take effect 01/04/2027. Residents must receive at least 28 days' written notice (by 04/03/2027).",
+     "Ashcombe Lodge: uplift held at 3% while the home is in recovery."
+    ]
+   },
+   {
+    "name": "Proposed fees",
+    "sql": "SELECT site_name AS Home, care_type AS 'Care type', COUNT(*) AS 'Self-funding residents', ROUND(AVG(weekly_fee_gbp),2) AS 'Current average weekly fee', CASE WHEN site_id='CH03' THEN 0.03 ELSE 0.065 END AS Uplift, ROUND(AVG(weekly_fee_gbp) * (1 + CASE WHEN site_id='CH03' THEN 0.03 ELSE 0.065 END), 2) AS 'Proposed weekly fee 2027-28' FROM residents WHERE status='Current' AND funding='Self-funded' GROUP BY site_id, care_type ORDER BY site_id",
+    "format": {
+     "Current average weekly fee": "gbp2",
+     "Uplift": "pct",
+     "Proposed weekly fee 2027-28": "gbp2"
+    }
+   },
+   {
+    "name": "Funding mix",
+    "sql": "SELECT site_name AS Home, SUM(funding='Self-funded') AS 'Self-funded', SUM(funding='Local authority') AS 'Local authority', SUM(funding='Local authority + top-up') AS 'LA + top-up', SUM(funding='NHS Continuing Healthcare') AS CHC, SUM(fnc_eligible) AS 'FNC eligible' FROM residents WHERE status='Current' GROUP BY site_id ORDER BY site_id",
+    "totals": [
+     "Self-funded",
+     "Local authority",
+     "LA + top-up",
+     "CHC",
+     "FNC eligible"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "care-occupancy-dashboard",
+  "type": "xlsx",
+  "title": "Care home occupancy dashboard",
+  "site": "care",
+  "library": "Home Operations",
+  "category": "Report",
+  "author": "P041",
+  "owner": "P041",
+  "created": "2026-11-30",
+  "modified": "2026-11-30",
+  "version": "24.0",
+  "summary": "Month-end occupancy for all 14 homes since December 2024, with group trend and the latest month by home.",
+  "tags": [
+   "occupancy",
+   "dashboard",
+   "care homes"
+  ],
+  "sheets": [
+   {
+    "name": "Group trend",
+    "sql": "SELECT month AS Month, SUM(occupied) AS Occupied, SUM(beds) AS Beds, ROUND(1.0*SUM(occupied)/SUM(beds),3) AS 'Occupancy %' FROM care_occupancy_monthly GROUP BY month ORDER BY month",
+    "format": {
+     "Occupancy %": "pct"
+    },
+    "chart": {
+     "type": "line",
+     "cat_col": "Month",
+     "val_cols": [
+      "Occupied"
+     ],
+     "title": "Residents across 14 homes"
+    }
+   },
+   {
+    "name": "By home (latest)",
+    "sql": "SELECT site_name AS Home, occupied AS Occupied, beds AS Beds, ROUND(1.0*occupied/beds,3) AS 'Occupancy %' FROM care_occupancy_monthly WHERE month=(SELECT MAX(month) FROM care_occupancy_monthly) ORDER BY 4",
+    "format": {
+     "Occupancy %": "pct"
+    },
+    "chart": {
+     "type": "bar",
+     "cat_col": "Home",
+     "val_cols": [
+      "Occupancy %"
+     ],
+     "title": "Occupancy by home, latest month"
+    }
+   },
+   {
+    "name": "Monthly by home",
+    "sql": "SELECT month AS Month, site_name AS Home, occupied AS Occupied, beds AS Beds FROM care_occupancy_monthly WHERE month >= '2026-01' ORDER BY site_id, month"
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "care-dols-procedure",
+  "type": "docx",
+  "title": "Mental Capacity and DoLS Procedure",
+  "site": "care",
+  "library": "Care Standards",
+  "category": "Procedure",
+  "author": "P038",
+  "owner": "P038",
+  "created": "2025-07-01",
+  "modified": "2026-07-15",
+  "version": "2.1",
+  "approved_by": "P035",
+  "review_date": "2027-07-31",
+  "summary": "How homes assess capacity, make best-interests decisions, apply for and track Deprivation of Liberty Safeguards authorisations, and notify CQC.",
+  "tags": [
+   "DoLS",
+   "Mental Capacity Act",
+   "best interests",
+   "CQC notification"
+  ],
+  "blocks": [
+   {
+    "h1": "1. Principles (Mental Capacity Act 2005, section 1)"
+   },
+   {
+    "numbered": [
+     "Assume capacity unless it is established that the person lacks it.",
+     "Give all practicable help before deciding a person cannot make a decision.",
+     "An unwise decision does not mean a person lacks capacity.",
+     "Anything done for a person who lacks capacity must be in their best interests.",
+     "Choose the least restrictive option."
+    ]
+   },
+   {
+    "h1": "2. When is a DoLS needed?"
+   },
+   {
+    "p": "A DoLS authorisation is needed when a resident who lacks capacity to consent to their care arrangements is under continuous supervision and control and is not free to leave (the 'acid test'). In practice this includes most residents living with advanced dementia on a locked unit. The Liberty Protection Safeguards have not been implemented, so DoLS remains the legal framework."
+   },
+   {
+    "h1": "3. Process"
+   },
+   {
+    "table": {
+     "columns": [
+      "Step",
+      "Who",
+      "When"
+     ],
+     "rows": [
+      [
+       "Decision-specific capacity assessment recorded in CareLedger",
+       "Nurse or home manager",
+       "On admission and when circumstances change"
+      ],
+      [
+       "Standard authorisation request to the supervisory body (local authority); urgent authorisation (7 days) if needed now",
+       "Home manager",
+       "Within 24 hours of identifying the need"
+      ],
+      [
+       "Record the application in the CareLedger DoLS tracker (not a spreadsheet)",
+       "Home manager",
+       "Same day"
+      ],
+      [
+       "Chase the local authority if no assessment within 28 days; record chasers",
+       "Deputy manager",
+       "Monthly"
+      ],
+      [
+       "Notify CQC of the outcome of each application",
+       "Home manager",
+       "Without delay after the outcome"
+      ],
+      [
+       "Meet any conditions attached to the authorisation; review them in the care plan",
+       "Named nurse",
+       "Monthly"
+      ],
+      [
+       "Apply to renew at least 28 days before expiry",
+       "Home manager",
+       "Before expiry"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "4. Current position"
+   },
+   {
+    "table": {
+     "sql": "SELECT site_name AS Home, SUM(dols_status='Authorised') AS Authorised, SUM(dols_status='Applied - awaiting assessment') AS 'Awaiting assessment', SUM(dols_status='Expired - renewal applied') AS 'Expired - renewal applied', SUM(dols_status='Not required') AS 'Not required' FROM residents WHERE status='Current' GROUP BY site_id ORDER BY site_id",
+     "caption": "DoLS status of current residents (CareLedger)"
+    }
+   },
+   {
+    "h1": "5. Confidentiality"
+   },
+   {
+    "p": "DoLS status, capacity assessments and DNACPR decisions are sensitive health information. They are recorded in CareLedger and shared only with the staff who need them for the resident's care. Do not print lists of residents' DoLS or DNACPR status for noticeboards or save them in general SharePoint libraries; use the CareLedger handover report, which is restricted by role."
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "care-falls-prevention",
+  "type": "docx",
+  "title": "Falls Prevention and Post-Fall Management Procedure",
+  "site": "care",
+  "library": "Care Standards",
+  "category": "Procedure",
+  "author": "P035",
+  "owner": "P035",
+  "created": "2026-10-14",
+  "modified": "2026-11-20",
+  "version": "3.0 draft",
+  "status": "Draft",
+  "classification": "Internal",
+  "review_date": "2026-12-31",
+  "summary": "DRAFT v3.0 of the falls procedure after the Ashcombe Lodge findings and two deaths following falls: multifactorial risk assessment, post-fall checks, head injury observations and agency staff. Contains review comments.",
+  "tags": [
+   "falls",
+   "post-fall",
+   "head injury",
+   "draft",
+   "Ashcombe"
+  ],
+  "blocks": [
+   {
+    "callout": "DRAFT v3.0 - for comment by 04/12/2026. Replaces v2.2 (March 2025).",
+    "title": "Draft"
+   },
+   {
+    "h1": "1. Why this matters"
+   },
+   {
+    "p": "Falls are our most common care home incident. Since December 2024 there have been {{sql:SELECT COUNT(*) FROM clinical_incidents WHERE business='Care home' AND category='Fall'}} falls reported in SafeTrack across our homes, and two residents died following falls (INC-7149 at Hazelbrook House and INC-7153 at Elmstead Park). CQC's 2026 inspection of Ashcombe Lodge found that post-fall checks were not consistently recorded."
+   },
+   {
+    "h1": "2. Risk assessment"
+   },
+   {
+    "bullets": [
+     "Multifactorial falls risk assessment within 24 hours of admission and monthly, or after any fall",
+     "Consider: history of falls, medicines that increase risk, continence, footwear, eyesight, cognition, environment and bed height",
+     "Bed rails only after a documented risk assessment; consider low beds and sensor mats",
+     "Agree a falls care plan with the resident and family"
+    ],
+    "comment": {
+     "by": "P037",
+     "text": "Can we say 'with the resident or their representative' - several residents at Ashcombe have no family contact."
+    }
+   },
+   {
+    "h1": "3. After a fall"
+   },
+   {
+    "numbered": [
+     "Do not move the resident until checked by a nurse (or a senior carer trained in post-fall assessment in residential homes).",
+     "Check for injury, including head injury; if the fall was unwitnessed, treat it as a possible head injury.",
+     "Call 999 for suspected fracture, head injury with red-flag signs, or reduced consciousness. Use the agreed lifting equipment, never a manual lift.",
+     "Start post-fall observations and record them in CareLedger: at the intervals in Appendix A for 24 hours.",
+     "Inform the family the same day (unless the resident has asked us not to).",
+     "Report in SafeTrack within 24 hours and review the care plan."
+    ],
+    "comment": [
+     {
+      "by": "P038",
+      "text": "Step 5: the Hazelbrook complaint (family not told until the next day) shows we need a time - suggest 'within 2 hours, or by 09:00 if the fall happens overnight unless the family has asked to be called at any time'."
+     },
+     {
+      "by": "P007",
+      "text": "Appendix A intervals must match the GP practice protocols we agreed with the West Counties ICB. Please don't publish your own observation schedule until clinical governance has checked it."
+     }
+    ]
+   },
+   {
+    "h1": "4. Agency staff"
+   },
+   {
+    "p": "Agency nurses and carers must have a CareLedger login before their first shift, so that post-fall observations are recorded at the time and not on paper.",
+    "comment": {
+     "by": "P035",
+     "text": "Matches the Ashcombe recovery decision of 18/11. Keep."
+    }
+   },
+   {
+    "h1": "5. Audit"
+   },
+   {
+    "p": "Homes audit 100% of falls monthly for completed post-fall checks. Results go to the Care Quality Group."
+   }
+  ]
+ },
+ {
+  "id": "care-agency-usage",
+  "type": "xlsx",
+  "title": "Agency usage by home - QAV indicator",
+  "site": "care",
+  "library": "Workforce",
+  "category": "Report",
+  "author": "P035",
+  "owner": "P035",
+  "created": "2026-11-27",
+  "modified": "2026-11-27",
+  "version": "1.0",
+  "classification": "Confidential",
+  "summary": "Agency hours as a share of care hours at each home's most recent QAV, the trend over time, and the 2027 budget assumption.",
+  "tags": [
+   "agency",
+   "workforce",
+   "budget"
+  ],
+  "sheets": [
+   {
+    "name": "Latest by home",
+    "sql": "SELECT q.site_name AS Home, q.visit_date AS 'Latest QAV', q.agency_hours_pct AS 'Agency %', s.agency_use AS 'Agency use rating', s.vacancies_fte AS 'Vacancies (FTE)', s.headcount AS Headcount FROM care_quality_visits q JOIN sites s ON s.site_id=q.site_id WHERE q.visit_date=(SELECT MAX(visit_date) FROM care_quality_visits q2 WHERE q2.site_id=q.site_id) ORDER BY 3 DESC",
+    "chart": {
+     "type": "bar",
+     "cat_col": "Home",
+     "val_cols": [
+      "Agency %"
+     ],
+     "title": "Agency hours %, latest QAV"
+    }
+   },
+   {
+    "name": "Trend",
+    "sql": "SELECT substr(visit_date,1,7) AS Month, ROUND(AVG(agency_hours_pct),1) AS 'Average agency %', COUNT(*) AS Visits FROM care_quality_visits GROUP BY 1 ORDER BY 1"
+   },
+   {
+    "name": "Budget assumption",
+    "text": [
+     "2027 budget (challenge session 05/11/2026): agency assumption set at 5% of care hours across the estate (draft had 3.5%).",
+     "Ashcombe Lodge: 9% in H1 2027 falling to 6% by the autumn; Primecare nights-only contract extended to 31/03/2027.",
+     "Target in the QAV framework: below 5%."
+    ]
+   }
+  ],
+  "status": "Approved"
+ },
+ {
+  "id": "care-sponsorship-compliance",
+  "type": "docx",
+  "title": "Sponsored Workers and Modern Slavery Compliance Procedure",
+  "site": "care",
+  "library": "Workforce",
+  "category": "Procedure",
+  "author": "P042",
+  "owner": "P042",
+  "created": "2025-04-14",
+  "modified": "2026-09-08",
+  "version": "2.0",
+  "approved_by": "P009",
+  "review_date": "2027-09-30",
+  "summary": "How care homes recruit and support overseas care workers sponsored under the Health and Care Worker route, keep sponsor-licence duties and spot modern slavery risk.",
+  "tags": [
+   "sponsorship",
+   "modern slavery",
+   "Health and Care Worker visa",
+   "right to work"
+  ],
+  "blocks": [
+   {
+    "h1": "1. Scope"
+   },
+   {
+    "p": "Tupa Care holds a sponsor licence and employs a number of overseas care workers and nurses on the Health and Care Worker route. This procedure applies to every home and to People Operations. It also covers the modern slavery risks that sponsored workers can face from third-party recruiters."
+   },
+   {
+    "h1": "2. Our sponsor duties"
+   },
+   {
+    "bullets": [
+     "Right-to-work check before the first day, using the Home Office online service; copy stored in PeopleFirst",
+     "Pay at least the salary on the certificate of sponsorship; no unlawful deductions",
+     "Report changes (absence over 10 working days without permission, change of role or hours, leaving) within 10 working days via the sponsor management system",
+     "Keep records for the duration of sponsorship plus one year",
+     "Never charge a worker for their certificate of sponsorship or the Immigration Skills Charge"
+    ]
+   },
+   {
+    "h1": "3. Ethical recruitment"
+   },
+   {
+    "p": "We only use recruitment agencies on the approved list who sign our ethical recruitment clause: no fees charged to candidates, transparent contracts in the worker's language, and no retention of passports. Any 'repayment clause' must be proportionate, reduce over time, and be approved by the Head of People Operations."
+   },
+   {
+    "h1": "4. Modern slavery indicators"
+   },
+   {
+    "bullets": [
+     "Worker does not hold their own passport or bank card",
+     "Worker owes money to an agent or 'sponsor' outside Tupa",
+     "Several workers share an address controlled by a third party",
+     "Worker appears frightened, is always accompanied, or is reluctant to take breaks",
+     "Wages paid into another person's account"
+    ]
+   },
+   {
+    "p": "If you notice any of these, talk privately to the worker if it is safe, and tell the home manager and the Head of People Operations the same day. Contact the Modern Slavery and Exploitation Helpline or the police if there is immediate risk."
+   },
+   {
+    "h1": "5. Monitoring"
+   },
+   {
+    "p": "Every QAV includes a private conversation with sponsored workers and modern slavery questions. Findings are reported to the Modern Slavery Working Group (Procurement, People, Legal, Clinical Governance, Internal Comms and Risk) and inform our annual modern slavery statement."
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "care-page-rowan-bank",
+  "type": "page",
+  "site": "care",
+  "news": true,
+  "title": "Rowan Bank rated Outstanding",
+  "author": "P004",
+  "created": "2026-11-10",
+  "summary": "Rowan Bank in Harrogate has been rated Outstanding by CQC, and our own quality team agrees. Here's what makes the home special.",
+  "blocks": [
+   {
+    "p": "Congratulations to James Mills and the whole team at Rowan Bank in Harrogate. The home is rated **Outstanding** by CQC, and our own quality assurance visit in August scored {{sql:SELECT score_pct FROM care_quality_visits WHERE visit_id='QAV-CH07-06'|pct}}, the highest in the group."
+   },
+   {
+    "h2": "What inspectors saw"
+   },
+   {
+    "bullets": [
+     "An activities programme led by residents' interests, from a Thursday 'brass band club' to a residents' allotment",
+     "Nurses who know every resident's history and preferences",
+     "Low agency use and a stable team",
+     "Families who described the home as 'part of our family'"
+    ]
+   },
+   {
+    "quote": "It isn't one big thing. It's a hundred small things done the same way every day.",
+    "by": "James Mills, Home Manager, Rowan Bank"
+   },
+   {
+    "h2": "Sharing what works"
+   },
+   {
+    "p": "James and his deputy will be helping our colleagues at Ashcombe Lodge with a mock inspection in January, and Rowan Bank will host two 'open days' for home managers in the new year."
+   },
+   {
+    "p": "Occupancy at Rowan Bank is {{sql:SELECT current_residents FROM sites WHERE site_id='CH07'}} of {{sql:SELECT beds FROM sites WHERE site_id='CH07'}} beds. Across the group, occupancy is {{fact:care_occupancy_pct}}."
+   },
+   {
+    "p": "Thank you to everyone at Rowan Bank. This is what 'care first' looks like."
+   }
+  ]
+ },
+ {
+  "id": "care-page-festive-visiting",
+  "type": "page",
+  "site": "care",
+  "news": false,
+  "title": "Visiting over Christmas and New Year",
+  "author": "P035",
+  "created": "2026-11-25",
+  "summary": "Practical guidance for home managers on festive visiting, pets, outings and infection control, so families can spend time together safely.",
+  "blocks": [
+   {
+    "p": "Families are welcome in our homes at any reasonable time over Christmas and New Year. This page helps managers plan."
+   },
+   {
+    "h2": "Visiting"
+   },
+   {
+    "bullets": [
+     "No booking needed for visits; ask families to let the home know about large groups so a lounge can be reserved",
+     "Christmas lunch for visitors: book by 15/12; price set by each home",
+     "Visitors with cold or flu symptoms or diarrhoea and vomiting in the last 48 hours should stay away"
+    ]
+   },
+   {
+    "h2": "Pets"
+   },
+   {
+    "p": "Well-behaved dogs are welcome in communal areas and residents' rooms if other residents are happy. Check allergies and keep pets out of the kitchen and dining room."
+   },
+   {
+    "h2": "Outings"
+   },
+   {
+    "p": "Residents with capacity can go out with family whenever they choose. For residents with a DoLS authorisation, check the conditions and record the outing in CareLedger. Give families a medicines plan for time-critical medicines."
+   },
+   {
+    "h2": "Outbreaks"
+   },
+   {
+    "p": "If a home has an outbreak, the manager agrees visiting with the IPC lead and the local health protection team. We will not stop visiting completely: every resident can nominate an essential care giver."
+   },
+   {
+    "h2": "Enquiries"
+   },
+   {
+    "p": "Family enquiries arriving in the care.enquiries mailbox are passed to the home the same working day."
+   }
+  ]
+ },
+ {
+  "id": "care-scan-admission-agreement",
+  "type": "scan",
+  "title": "Signed residency agreement - Willowmere Court (front page)",
+  "site": "care",
+  "library": "Admissions & Fees",
+  "category": "Contract",
+  "author": "P035",
+  "owner": "P035",
+  "created": "2026-10-12",
+  "modified": "2026-10-12",
+  "format": "pdf",
+  "quality": "good",
+  "classification": "Confidential",
+  "folder": "Signed agreements",
+  "summary": "Scanned signed front page of a residency agreement at Willowmere Court, with fees, funding and notice terms handwritten in.",
+  "tags": [
+   "scan",
+   "residency agreement",
+   "fees"
+  ],
+  "letterhead": true,
+  "show_title": true,
+  "blocks": [
+   {
+    "h2": "Residency Agreement - Summary of key terms"
+   },
+   {
+    "form": [
+     [
+      "Resident",
+      "Mrs E. Coombes"
+     ],
+     [
+      "Room",
+      "14 (Willowmere Court)"
+     ],
+     [
+      "Care type",
+      "Dementia nursing"
+     ],
+     [
+      "Admission date",
+      "12/10/2026"
+     ],
+     [
+      "Weekly fee",
+      "£1,745.00"
+     ],
+     [
+      "Funding",
+      "Self-funded (FNC deducted when confirmed)"
+     ],
+     [
+      "Payer",
+      "Daughter under LPA (property and financial affairs)"
+     ],
+     [
+      "Notice period",
+      "28 days"
+     ]
+    ],
+    "ink": "blue"
+   },
+   {
+    "checks": [
+     [
+      "Fees schedule and what is included explained",
+      true
+     ],
+     [
+      "Third-party top-up agreement required",
+      false
+     ],
+     [
+      "28 days' notice of any fee change explained",
+      true
+     ],
+     [
+      "Complaints leaflet given",
+      true
+     ],
+     [
+      "Copy of LPA seen and recorded",
+      true
+     ]
+    ]
+   },
+   {
+    "hand": "LPA registered 2023 - copy on file. Trial period 4 weeks. MF",
+    "ink": "blue"
+   },
+   {
+    "signature": "P035",
+    "date": "2026-10-12"
+   },
+   {
+    "stamp": "Received - Admissions",
+    "date": "2026-10-13"
+   }
+  ],
+  "version": "1.0",
+  "status": "Approved"
+ },
+ {
+  "id": "care-scan-family-card",
+  "type": "scan",
+  "title": "Thank-you card from a family - Rowan Bank",
+  "site": "care",
+  "library": "Home Operations",
+  "category": "Feedback",
+  "author": "P004",
+  "owner": "P004",
+  "created": "2026-11-04",
+  "modified": "2026-11-04",
+  "format": "jpg",
+  "quality": "good",
+  "colour": true,
+  "folder": "Compliments",
+  "summary": "Scanned handwritten thank-you card from a resident's family at Rowan Bank, praising the activities team and end-of-life care.",
+  "tags": [
+   "scan",
+   "compliment",
+   "Rowan Bank"
+  ],
+  "letterhead": false,
+  "show_title": false,
+  "blocks": [
+   {
+    "hand": "To everyone at Rowan Bank,",
+    "ink": "blue"
+   },
+   {
+    "hand": "Thank you for the care you gave Dad in his last months. The brass band club gave him something to look forward to every Thursday and Amira sat with him on his last night so he was never alone.",
+    "ink": "blue"
+   },
+   {
+    "hand": "You made a sad time gentle. We will never forget it.",
+    "ink": "blue"
+   },
+   {
+    "hand": "With love and thanks, the Hollis family x",
+    "ink": "blue"
+   },
+   {
+    "hand": "Shared at team huddle 05/11 - JM",
+    "ink": "red"
+   }
+  ],
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "care-managers-pack",
+  "type": "pptx",
+  "title": "Care Home Managers' Meeting - November 2026",
+  "site": "care",
+  "library": "Home Operations",
+  "category": "Presentation",
+  "author": "P004",
+  "owner": "P004",
+  "created": "2026-11-17",
+  "modified": "2026-11-19",
+  "version": "1.0",
+  "summary": "Monthly managers' pack: occupancy, QAV results, incidents and candour, agency, Ashcombe recovery and winter priorities.",
+  "tags": [
+   "managers meeting",
+   "occupancy",
+   "QAV",
+   "candour",
+   "winter"
+  ],
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Care Home Managers' Meeting",
+    "subtitle": "November 2026",
+    "meta": "Graham Tully and Joanne Mercer"
+   },
+   {
+    "layout": "kpis",
+    "title": "Group headlines",
+    "kpis": [
+     {
+      "value": "{{fact:care_occupancy_pct}}",
+      "label": "Occupancy",
+      "note": "{{fact:care_total_residents}} residents in {{fact:care_total_beds}} beds"
+     },
+     {
+      "value": "{{fact:care_ri_homes}}",
+      "label": "Homes rated Requires improvement",
+      "note": "{{fact:care_ri_home_names}}"
+     },
+     {
+      "value": "{{fact:care_qav_since_may}}",
+      "label": "QAVs since May"
+     },
+     {
+      "value": "{{fact:cg_candour_missing}}",
+      "label": "Candour letters never sent (group)"
+     }
+    ]
+   },
+   {
+    "layout": "chart",
+    "title": "Occupancy by home",
+    "chart": {
+     "type": "bar",
+     "sql": "SELECT site_name, ROUND(100.0*current_residents/beds,1) AS 'Occupancy %' FROM sites WHERE business='Care home' ORDER BY 2"
+    }
+   },
+   {
+    "layout": "table",
+    "title": "Latest QAV per home",
+    "table": {
+     "sql": "SELECT site_name AS Home, visit_date AS Date, overall_rating AS Overall, score_pct AS 'Score %', actions_open AS 'Open actions' FROM care_quality_visits q WHERE visit_date=(SELECT MAX(visit_date) FROM care_quality_visits q2 WHERE q2.site_id=q.site_id) ORDER BY score_pct"
+    }
+   },
+   {
+    "layout": "bullets",
+    "title": "Duty of candour - action for every manager",
+    "bullets": [
+     "Six letters across the group were never sent; four are care homes",
+     "Check every open moderate-harm incident in SafeTrack this week",
+     "From December SafeTrack will not let you close an incident without the letter date",
+     "Leaving or moving home? Hand over every open candour action in writing"
+    ]
+   },
+   {
+    "layout": "bullets",
+    "title": "Ashcombe Lodge recovery",
+    "bullets": [
+     "Occupancy {{fact:care_ashcombe_residents}} of {{fact:care_ashcombe_beds}}; admissions paused",
+     "CareLedger logins for agency staff before the first shift - now group-wide",
+     "Mock inspection in January with Rowan Bank",
+     "Ask: offer a nurse for one shift a week if you can"
+    ]
+   },
+   {
+    "layout": "steps",
+    "title": "Winter priorities",
+    "steps": [
+     {
+      "label": "Flu and COVID vaccines",
+      "text": "Residents and staff; record in CareLedger"
+     },
+     {
+      "label": "Outbreak plans",
+      "text": "Essential care givers named"
+     },
+     {
+      "label": "Hydration",
+      "text": "Charts complete every shift"
+     },
+     {
+      "label": "Falls",
+      "text": "New draft procedure - comments by 04/12"
+     }
+    ]
+   },
+   {
+    "layout": "bullets",
+    "title": "Data protection reminder",
+    "bullets": [
+     "Resident lists with health details (DNACPR, DoLS, diagnoses) belong in CareLedger, not in SharePoint or on printed noticeboards",
+     "Copilot pilot starts in January - it can find anything you can open",
+     "If you have saved lists like this, tell Joanne this week"
+    ],
+    "notes": "Raised after the access review found Home Operations shared with everyone. Managers asked to check their own folders."
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "care-qav-reports",
+  "type": "series",
+  "site": "care",
+  "library": "Quality Assurance Visits",
+  "folder": "{{row.site_name}}",
+  "sql": "SELECT q.*, s.manager AS home_manager, s.town AS town, s.beds AS beds, s.care_type AS home_type, s.cqc_rating AS cqc_rating,\n CASE q.overall_rating WHEN 'Outstanding' THEN 'The home continues to deliver exceptional, person-centred care. Share its practice with other homes.'\n   WHEN 'Good' THEN 'The home provides safe, good-quality care. Actions below are improvements, not concerns about safety.'\n   ELSE 'The home is not yet consistently meeting our standards. The actions below are mandatory and will be checked at a follow-up visit within 6 weeks.' END AS overall_text,\n CASE WHEN q.safe_rating='Inadequate' OR q.well_led_rating='Inadequate' THEN 'One or more key questions were rated **Inadequate**. The Director of Care Quality and the Managing Director have been informed the same day, and admissions must be reviewed.'\n      WHEN q.safe_rating='Requires improvement' OR q.well_led_rating='Requires improvement' OR q.effective_rating='Requires improvement' OR q.responsive_rating='Requires improvement' OR q.caring_rating='Requires improvement' THEN 'At least one key question was rated Requires improvement. The home manager must update the action log within 5 working days.'\n      ELSE 'No key question was rated below Good.' END AS domain_text,\n CASE q.key_finding\n   WHEN 'Care plan reviews overdue for several residents' THEN 'Review every overdue care plan with the resident or their representative within 14 days; named nurse to sign each review.'\n   WHEN 'Falls post-incident checks not consistently recorded' THEN 'Re-brief the post-fall protocol on every shift; weekly spot checks of falls records by the Care Quality Inspector.'\n   WHEN 'Medicines well managed; minor eMAR recording gaps' THEN 'Remind nurses to record the reason for every omitted dose in eMAR; deputy manager to check weekly.'\n   WHEN 'Activities programme valued by residents; limited for people cared for in bed' THEN 'Plan one-to-one activity sessions for residents cared for in bed and record them in CareLedger.'\n   WHEN 'Stable staff team with low agency use' THEN 'Maintain current practice; share the home''s rota approach at the managers'' meeting.'\n   WHEN 'Care plans personalised and reviewed on time in most files' THEN 'Bring the remaining care plans up to the same standard; check life-history sections are complete.'\n   WHEN 'Good mealtime experience; hydration charts mostly complete' THEN 'Make sure hydration charts are totalled at the end of each day and action taken if below target.'\n   WHEN 'Exceptional person-centred activities programme led by residents'' interests' THEN 'Document the activities model so it can be shared with other homes.'\n   ELSE 'Address the finding and record progress in the action log.' END AS finding_action,\n CASE WHEN q.agency_hours_pct > 8 THEN 'Agency use is high. Agree a reduction plan with the area manager and make sure every agency worker has an induction and a CareLedger login before their first shift.'\n      WHEN q.agency_hours_pct > 5 THEN 'Agency use is above the 5% target. Review vacancies and the bank staff list.'\n      ELSE 'Agency use is within the 5% target.' END AS agency_text,\n CASE WHEN q.training_compliance_pct < 90 THEN 'Training compliance is below the 90% tolerance; book outstanding courses within 30 days.'\n      WHEN q.training_compliance_pct < 95 THEN 'Training compliance is below the 95% target; manager to chase outstanding modules.'\n      ELSE 'Training compliance meets the 95% target.' END AS training_text\nFROM care_quality_visits q JOIN sites s ON s.site_id=q.site_id WHERE q.visit_date >= '2026-05-01' ORDER BY q.visit_date, q.site_id",
+  "filename": "QAV report - {{row.site_name}} {{row.visit_date}}",
+  "author": "P035",
+  "classification": "Confidential",
+  "category": "Report",
+  "doc_type_label": "Quality assurance visit report",
+  "tags": [
+   "QAV",
+   "{{row.site_name}}",
+   "{{row.overall_rating}}"
+  ],
+  "template": {
+   "type": "docx",
+   "title": "Quality Assurance Visit Report: {{row.site_name}} ({{row.visit_date|date}})",
+   "created": "{{row.visit_date}}",
+   "modified": "{{row.visit_date}}",
+   "version": "1.0",
+   "status": "Final",
+   "summary": "{{row.visit_type}} QAV at {{row.site_name}} on {{row.visit_date|date}} by {{row.inspector}}: overall {{row.overall_rating}}, score {{row.score_pct}}%, {{row.actions_raised}} actions raised. Key finding: {{row.key_finding}}.",
+   "blocks": [
+    {
+     "kv": [
+      [
+       "Home",
+       "{{row.site_name}}, {{row.town}} ({{row.home_type}}, {{row.beds}} beds)"
+      ],
+      [
+       "Home manager",
+       "{{row.home_manager}}"
+      ],
+      [
+       "Visit",
+       "{{row.visit_id}} - {{row.visit_type}}"
+      ],
+      [
+       "Date",
+       "{{row.visit_date|date}}"
+      ],
+      [
+       "Inspector",
+       "{{row.inspector}}"
+      ],
+      [
+       "Current CQC rating",
+       "{{row.cqc_rating}}"
+      ],
+      [
+       "Overall QAV rating",
+       "**{{row.overall_rating}}** ({{row.score_pct}}%)"
+      ],
+      [
+       "Next visit due",
+       "{{row.next_visit_due|date}}"
+      ]
+     ]
+    },
+    {
+     "h1": "1. Summary"
+    },
+    {
+     "p": "{{row.overall_text}} {{row.domain_text}}"
+    },
+    {
+     "p": "Key finding: **{{row.key_finding}}**."
+    },
+    {
+     "h1": "2. Key question ratings"
+    },
+    {
+     "table": {
+      "columns": [
+       "Safe",
+       "Effective",
+       "Caring",
+       "Responsive",
+       "Well-led",
+       "Overall"
+      ],
+      "rows": [
+       [
+        "{{row.safe_rating}}",
+        "{{row.effective_rating}}",
+        "{{row.caring_rating}}",
+        "{{row.responsive_rating}}",
+        "{{row.well_led_rating}}",
+        "{{row.overall_rating}}"
+       ]
+      ]
+     }
+    },
+    {
+     "h1": "3. Indicators (previous 90 days)"
+    },
+    {
+     "table": {
+      "columns": [
+       "Indicator",
+       "Result",
+       "Target"
+      ],
+      "rows": [
+       [
+        "Falls",
+        "{{row.falls_90d}}",
+        "Trend down"
+       ],
+       [
+        "Pressure ulcers acquired in our care",
+        "{{row.pressure_ulcers_acquired_90d}}",
+        "0"
+       ],
+       [
+        "Medication errors",
+        "{{row.medication_errors_90d}}",
+        "0"
+       ],
+       [
+        "Safeguarding referrals",
+        "{{row.safeguarding_referrals_90d}}",
+        "All made correctly"
+       ],
+       [
+        "Complaints",
+        "{{row.complaints_90d}}",
+        "-"
+       ],
+       [
+        "Care plans in date",
+        "{{row.care_plans_in_date_pct}}%",
+        "95%"
+       ],
+       [
+        "Training compliance",
+        "{{row.training_compliance_pct}}%",
+        "95%"
+       ],
+       [
+        "Agency hours",
+        "{{row.agency_hours_pct}}%",
+        "Below 5%"
+       ],
+       [
+        "Occupancy",
+        "{{row.occupancy_pct}}%",
+        "92%"
+       ]
+      ]
+     }
+    },
+    {
+     "h1": "4. Workforce"
+    },
+    {
+     "p": "{{row.agency_text}} {{row.training_text}} Sponsored workers were spoken to privately; no modern slavery indicators were reported."
+    },
+    {
+     "h1": "5. Actions"
+    },
+    {
+     "table": {
+      "columns": [
+       "Action",
+       "Owner",
+       "Due"
+      ],
+      "rows": [
+       [
+        "{{row.finding_action}}",
+        "{{row.home_manager}}",
+        "Before the next visit"
+       ],
+       [
+        "Update the home action log with all {{row.actions_raised}} actions raised at this visit",
+        "{{row.home_manager}}",
+        "Within 5 working days"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "{{row.actions_open}} of the {{row.actions_raised}} actions raised were still open when this report was last updated."
+    },
+    {
+     "h1": "6. Previous visits"
+    },
+    {
+     "table": {
+      "sql": "SELECT visit_date AS Date, inspector AS Inspector, overall_rating AS Overall, score_pct AS 'Score %', safe_rating AS Safe, well_led_rating AS 'Well-led', key_finding AS 'Key finding' FROM care_quality_visits WHERE site_id='{{row.site_id}}' AND visit_date < '{{row.visit_date}}' ORDER BY visit_date DESC"
+     }
+    },
+    {
+     "p": "Report by {{row.inspector}}, Care Quality team."
+    }
+   ]
+  }
+ }
+]

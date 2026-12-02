@@ -1,0 +1,345 @@
+﻿email_id,mailbox,claim_id,member_id,preauth_id,scheme_id,client_name,site_id,site_name,received,sender_name,sender_email,subject,body,category,priority,route_to,sla,expected_action,flags,vulnerable_customer,data_breach_risk
+MB-4055,care.enquiries@tupahealthcare.co.uk,,,,,,CH06,Oakhurst Grange,2026-11-16T07:18,Keith Lee,keith.lee@brightpost.co.uk,Bruises on my mum's arms,"I visited Mum at Oakhurst Grange yesterday and she has bruises on both arms that nobody could explain. She seemed frightened when one of the carers came in. I am very worried. Please call me.
+
+Keith Lee",Safeguarding concern,Urgent,P038,Immediately,Escalate to the home manager at Oakhurst Grange and the Head of Patient Safety & Safeguarding now; follow the safeguarding procedure and log in SafeTrack.,safeguarding,0,0
+MB-4041,corporate.clientservices@tupahealthcare.co.uk,,,,CS0006,Kestrelway Logistics,,,2026-11-16T08:23,Arden Benefits Accounts,accounts@arden-benefits-consult.com,Updated bank details for commission payments,"Dear Tupa,
+
+Please note our bank details have changed with immediate effect. Kindly update your records for all future commission payments: sort code 30-99-12, account 41185520. Our letter of authority is attached.
+
+Accounts
+Arden Benefits Consulting",Phishing / payment diversion,High,P044,Same day,Do not change bank details. Report as payment-diversion fraud to IT Security and Finance; call the broker on a known number.,phishing; payment diversion fraud; lookalike domain,0,0
+MB-4002,memberservices@tupahealthcare.co.uk,CL-26-31285-2,TM4101412,PA-26-31285,,,,,2026-11-16T12:58,Sheila Rowley,sheila.rowley75@brightpost.co.uk,Formal complaint - you have refused my cancer treatment,"To whom it may concern,
+
+I want to make a formal complaint. I was diagnosed last month and my oncologist has asked for treatment to start straight away. Your team has said no because of something in my medical history from years ago that has nothing to do with this.
+
+I have paid into this policy for six years. I am frightened and I cannot believe I am having to fight you as well as the illness. Please call me rather than write.
+
+Sheila Rowley (TM4101412)",Complaint,High,P021,Acknowledge within 1 working day; final response within 8 weeks,"Log as a complaint in Halcyon, acknowledge, check the decline against the GP referral, and flag the member as potentially vulnerable.",complaint; vulnerable customer - health,1,0
+MB-4010,memberservices@tupahealthcare.co.uk,CL-26-30190-1,TM4101304,PA-26-30190,,,,,2026-11-17T09:29,Karen Hall,karen.hall@willowmail.co.uk,My father has passed away,"Hello,
+
+I'm writing to let you know that my dad, Marc Hall (member TM4101304), died last week. I think he had a claim still going through for his treatment at Thames Reach Hospital. Could you tell me what happens with that and how we cancel the policy? I'm sorry if this is the wrong address.
+
+Thank you,
+Karen Hall",Bereavement / policy cancellation,High,P020,1 working day,Pass to the bereavement support specialist; stop the next direct debit and explain how the outstanding claim will be settled.,vulnerable customer - bereavement,1,0
+MB-4012,memberservices@tupahealthcare.co.uk,CL-26-31580-1,TM4101101,PA-26-31580,,,,,2026-11-17T09:30,Megan Reynolds,megan.reynolds3@willowmail.co.uk,Renewal price - 24% increase,"Dear Sir or Madam,
+
+My renewal has gone up by 24% and I haven't claimed for two years. I'm 74 and on a fixed pension and frankly I can't afford this. Nobody explained why it has gone up so much or whether there is a cheaper option.
+
+I would like to complain.
+
+Megan Reynolds
+TM4101101",Complaint,Medium,P021,Acknowledge within 1 working day; final response within 8 weeks,"Log as a complaint (renewal price). Check the renewal letter, price walk and vulnerability; check whether a lower-cost option was explained.",complaint; vulnerable customer - low financial resilience,1,0
+MB-4052,corporate.clientservices@tupahealthcare.co.uk,,,,CS0100,Wexcombe Manufacturing,,,2026-11-17T11:01,Rob Castellano,rob.castellano@ardenbenefits.co.uk,Commission statement October,"Hello, could you send our commission statement for October please?
+
+Many thanks,
+Rob Castellano
+Arden Benefits Consulting",Commission query,Low,Finance - corporate billing team,5 working days,Send the commission statement.,,0,0
+MB-4062,care.enquiries@tupahealthcare.co.uk,,,,,,CH05,Kingfisher View,2026-11-17T12:47,Janet Wood,janet.wood@brightpost.co.uk,Christmas Day visit with our dog,"Hi, would it be OK for us to bring Dad's dog when we visit him at Kingfisher View on Christmas Day? He misses her terribly.
+
+Thanks, Janet Wood",Visiting,Low,care,3 working days,Pass to the home; reply with the Christmas visiting arrangements.,,0,0
+MB-4035,corporate.clientservices@tupahealthcare.co.uk,,,,CS0044,Dunmore Retail Group,,,2026-11-18T08:15,Geraldine Norris,geraldine.norris@dunmoreretail.co.uk,Employee leaving - can she keep her cover?,"Hi,
+
+One of our team is leaving at the end of the month and is halfway through treatment. Can she continue her cover personally?
+
+Thanks
+Geraldine Norris",Leaver continuation,Medium,P028,2 working days,"Send the continuation option (individual policy without new underwriting) to the leaver via HR, with her consent.",vulnerable customer - health,1,0
+MB-4047,corporate.clientservices@tupahealthcare.co.uk,,,,CS0146,Netherby Energy Services,,,2026-11-18T13:52,Lydia Howard,lydia.howard@netherbyenergy.co.uk,Can you email our full member list?,"Hi,
+
+Could you email me a spreadsheet of everyone on our scheme with dates of birth and cover level? Just as an attachment is fine, we need it today for our benefits platform provider.
+
+Lydia Howard
+Netherby Energy Services",Data request (bulk personal data),Medium,P028,2 working days,Do not email spreadsheets of personal data. Send via the secure BrokerDesk upload or client portal.,personal data - use secure transfer,0,0
+MB-4042,corporate.clientservices@tupahealthcare.co.uk,,,,CS0002,Calderbrook Engineering Group,,,2026-11-18T14:00,Martin Hollis,martin.hollis@calderbrook.co.uk,Adding partners mid-year,"Hi, can employees add partners and children part way through the scheme year, or only at renewal?
+
+Martin Hollis",Policy query,Low,P028,3 working days,Explain the mid-year dependant rules and send the form.,,0,0
+MB-4053,care.enquiries@tupahealthcare.co.uk,,,,,,CH11,Thornleigh Hall,2026-11-18T16:48,Integrated Discharge Team,discharge.team@westcounties-ics.nhs.example,Discharge referral - nursing bed needed,"Dear colleagues,
+
+We have an 84-year-old gentleman ready for discharge who needs nursing care. Could Thornleigh Hall assess him tomorrow? He is funded by the local authority under discharge-to-assess for four weeks.
+
+Discharge Coordinator
+Integrated Discharge Team",Admission enquiry (hospital discharge),High,care,Same working day,Pass to the home manager at Thornleigh Hall for a same-day pre-admission assessment; confirm bed availability and funding route.,,0,0
+MB-4034,corporate.clientservices@tupahealthcare.co.uk,,,,CS0116,Oakridge Financial Services,,,2026-11-19T08:23,Callum Berry,callum.berry@oakridgefinancial.co.uk,Invoice shows the wrong number of employees,"Hello,
+
+Our November invoice is for 788 lives but we had 40 leavers in October which we notified. Please re-issue the invoice.
+
+Callum Berry
+Oakridge Financial Services",Billing,Medium,Finance - corporate billing team,5 working days,Check the invoiced lives against scheme membership; issue a credit note if wrong.,,0,0
+MB-4030,memberservices@tupahealthcare.co.uk,CL-26-30716-2,TM4101801,PA-26-30716,,,,,2026-11-19T15:31,Suzanne White,suzanne.white8@brightpost.co.uk,Breakdown of claims paid this year,"Hi, could you send me a breakdown of everything you've paid this year for me? I need it for my records.
+
+Thanks, Suzanne",Claim query,Low,P019,5 working days,Send a claims payment breakdown for the policy year.,,0,0
+MB-4004,memberservices@tupahealthcare.co.uk,CL-26-30344-1,TM4102394,PA-26-30344,,,,,2026-11-19T16:44,Joshua Bennett,joshua.bennett76@brightpost.co.uk,URGENT - operation tomorrow and still no authorisation,"Hello,
+
+I'm booked in at Solent View Hospital at 7.30am tomorrow for my Orthopaedic consultation and X-ray and the hospital says they still haven't had authorisation from you. I sent everything over a week ago and have rung twice. If this doesn't come through I'll have to cancel and I've already arranged time off work.
+
+Please help.
+Joshua Bennett
+TM4102394",Pre-authorisation request,Urgent,P018,Within 2 hours,Call the member and the hospital today; the procedure is tomorrow. Check the pre-authorisation status and expedite.,,0,0
+MB-4063,care.enquiries@tupahealthcare.co.uk,,,,,,CH05,Kingfisher View,2026-11-19T17:04,Nigel Bennett,nigel.bennett@willowmail.co.uk,Copy of Mum's care records,"I hold power of attorney for my mother at Kingfisher View. Please send me a copy of her care records for the last six months.
+
+Nigel Bennett",Subject access request (on behalf),Medium,P015,1 calendar month (statutory),Log as a SAR; ask for evidence of lasting power of attorney for health and welfare.,,0,0
+MB-4003,memberservices@tupahealthcare.co.uk,CL-26-31119-1,TM4102189,PA-26-31119,,,,,2026-11-19T21:29,Glenn Powell,glenn.powell75@kitemail.co.uk,MRI scan - GP referral attached,"Hi,
+
+My GP has referred me for an MRI on my lower back (letter attached). Wensum Park Hospital can fit me in on Thursday if I can get authorisation before then. My member number is TM4102189.
+
+Many thanks,
+Glenn",Pre-authorisation request,High,P018,Same working day,"Check eligibility and underwriting, then authorise or refer to clinical review; reply with the authorisation number.",,0,0
+MB-4051,corporate.clientservices@tupahealthcare.co.uk,,,,CS0004,Riverlea Water,,,2026-11-20T10:37,Gareth Lowe,gareth.lowe@riverleawater.co.uk,Renewal meeting - can we move it?,"Hi, we need to move our renewal meeting next Tuesday - could you suggest some alternative times in the week of 7 December?
+
+Thanks, Gareth Lowe",Meeting request,Low,P026,3 working days,Pass to the account manager to rearrange.,,0,0
+MB-4023,memberservices@tupahealthcare.co.uk,CL-26-31228-1,TM4102579,PA-26-31228,,,,,2026-11-20T21:35,Hartley Moss Solicitors,claims@hartleymoss-law.co.uk,Personal injury claim - our client Joan Wright,"Dear Sirs,
+
+We act for Joan Wright in a personal injury claim following a road traffic accident. Please send us copies of all treatment invoices you have paid in respect of our client so that we can include them in the claim.
+
+Yours faithfully,
+Hartley Moss Solicitors",Third-party request,Medium,P015,1 calendar month,Do not disclose. Ask for the member's signed authority and pass to the DPO and the recoveries team.,third-party disclosure - verify authority,0,0
+MB-4009,memberservices@tupahealthcare.co.uk,,,,,,,,2026-11-21T10:31,Payments Compliance,no-reply@tupa-healthcare-billing.com,Action required: verify your Tupa payment account,"Dear Member Services Team,
+
+Our records show the payment gateway for Tupa claims settlements will be suspended in 24 hours unless your administrator verifies the account. Verify now at tupa-healthcare-billing.com/verify to avoid failed payments to members.
+
+Payments Compliance Team",Phishing / suspicious,High,P044,Same day,Do not click the link. Report as phishing to IT Security and block the sender domain.,phishing; lookalike domain,0,0
+MB-4037,corporate.clientservices@tupahealthcare.co.uk,,,,CS0089,Northfield Energy Services,,,2026-11-21T15:24,Natasha Greer,natasha.greer@thamesidehb.co.uk,Northfield Energy Services - competing quote,"Hi,
+
+For transparency, Northfield Energy Services has received a quote from another insurer that is 11% below your renewal terms. They'd prefer to stay with you. Is there any room to move?
+
+Natasha Greer
+Thameside Health & Benefits",Retention risk,High,P026,Same working day,Escalate to the Head of Corporate Account Management and the account manager; prepare a response on value and alternatives.,,0,0
+MB-4066,care.enquiries@tupahealthcare.co.uk,,,,,,CH14,Linden Court,2026-11-21T21:51,"Practice Pharmacist, Oakfield Surgery",pharmacist.oakfield@gp-example.nhs.uk,Medication change for resident at Linden Court,"Please note the following change for your resident (DOB 12/04/1938): stop amlodipine, start ramipril 2.5mg once daily from tomorrow. New prescription sent to the pharmacy.
+
+Practice Pharmacist, Oakfield Surgery",Clinical information (wrong channel),High,care,Same day,Forward securely to the nurse in charge at Linden Court today; ask the surgery to use the home's secure address.,clinical information - wrong channel; special-category data,0,0
+MB-4054,care.enquiries@tupahealthcare.co.uk,,,,,,CH07,Rowan Bank,2026-11-22T08:33,Leanne Tyler,leanne.tyler@kitemail.co.uk,Room for my father - dementia care,"Hello,
+
+My father has dementia and we can no longer manage at home. We're looking at Rowan Bank. Do you have any rooms, and what are the weekly fees? Could we visit this week?
+
+Kind regards,
+Leanne Tyler",Admission enquiry (private),Medium,care,1 working day,Send the brochure and fee schedule for Rowan Bank and offer a visit.,,0,0
+MB-4015,memberservices@tupahealthcare.co.uk,CL-26-30354-1,TM4100425,PA-26-30354,,,,,2026-11-22T08:39,Avonside Hospital,patientservices@avonsidehospital.co.uk,Request to extend authorisation PA-26-30354,"Dear Pre-authorisation Team,
+
+Our patient Natalie Wood (TM4100425) needs two additional inpatient nights following MRI scan (one body part) because of a post-operative infection. The consultant's note is attached. Please confirm extension of authorisation PA-26-30354.
+
+Ward Manager
+Avonside Hospital",Pre-authorisation extension,High,P018,Same working day,Check the clinical notes and extend the authorisation or refer to the nurse adviser; reply to the ward manager.,,0,0
+MB-4039,corporate.clientservices@tupahealthcare.co.uk,,,,CS0004,Riverlea Water,,,2026-11-22T09:09,Gareth Lowe,gareth.lowe@riverleawater.co.uk,Trust funding statement - October,"Hello, please can we have the October funding statement for the health trust? Our auditors need it this week.
+
+Thanks, Gareth Lowe",Health trust funding,Medium,Finance - trust accounting team,5 working days,Send the monthly trust funding statement.,,0,0
+MB-4060,care.enquiries@tupahealthcare.co.uk,,,,,,CH14,Linden Court,2026-11-22T09:22,CarePlus Staffing Accounts,accounts@careplusstaffing.co.uk,Invoice INV-77314 agency nursing,"Please find attached invoice INV-77314 for agency nursing shifts at Linden Court, weeks 45-46.
+
+Accounts, CarePlus Staffing",Agency invoice,Low,care,5 working days,Forward to the home manager at Linden Court to match against timesheets.,,0,0
+MB-4032,corporate.clientservices@tupahealthcare.co.uk,,,,CS0098,Fernhill Housing Group,,,2026-11-22T09:56,Liam Bentley,liam.bentley@fernhillhousing.co.uk,Which employees have claimed for mental health?,"Hi,
+
+We're reviewing our wellbeing budget. Could you send me a list of which of our employees have claimed for mental health treatment this year and how much each claim cost? Names would be really helpful so we can offer them support.
+
+Thanks,
+Liam Bentley
+Fernhill Housing Group",MI request (member-level),High,P028,2 working days,"Decline politely: employers only receive anonymised, aggregated MI with groups under 5 suppressed. Offer the standard MI pack via the account manager.",confidential member data request - refuse,0,0
+MB-4011,memberservices@tupahealthcare.co.uk,CL-26-30452-1,TM4102467,PA-26-30452,,,,,2026-11-22T17:38,Lynn Robson,lynn.robson67@kitemail.co.uk,Do I pay the excess again?,"Hi,
+
+I paid my £100 excess for my first appointment. I've now got a follow-up booked - will I have to pay it again?
+
+Thanks
+Lynn",Policy query,Low,P020,3 working days,Confirm the excess applies once per policy year and point to the policy guide section.,,0,0
+MB-4020,memberservices@tupahealthcare.co.uk,CL-26-31597-1,TM4100162,PA-26-31597,,,,,2026-11-23T08:18,Sara Holloway,sara.holloway35@brightpost.co.uk,I think you've paid me twice,"Hi,
+
+I've had two payments of £17,514.58 from Tupa this week for the same claim (CL-26-31597-1). I don't want to be chased for it later - how do I pay one back?
+
+Sara",Payment query,Medium,P017,5 working days,Check Halcyon for a duplicate payment and arrange recovery politely; thank the member.,,0,0
+MB-4025,memberservices@tupahealthcare.co.uk,CL-26-31208-1,TM4101362,PA-26-31208,,,,,2026-11-23T08:25,Joyce Short,joyce.short46@willowmail.co.uk,Will you cover a drug that isn't NICE approved?,"Hello,
+
+My oncologist wants to start me on a new drug that she says isn't yet approved by NICE. Is this something my policy would pay for? I'm in the middle of chemotherapy and I'm worried about the cost.
+
+Joyce Short",Pre-authorisation query (oncology),High,P018,Same working day,Refer to the oncology nurse adviser; explain the cancer drugs section of the policy; flag as vulnerable.,vulnerable customer - health,1,0
+MB-4068,care.enquiries@tupahealthcare.co.uk,,,,,,,,2026-11-23T09:35,"News Desk, Devon Evening Courier",newsdesk@devoncourier.example,Press enquiry - Ashcombe Lodge inspection,"Hello,
+
+I'm a reporter with the local paper. We understand Ashcombe Lodge in Exeter was rated 'requires improvement' and some families have moved relatives out. Could Tupa give us a comment by 4pm tomorrow?
+
+News Desk",Media enquiry,High,P045,Same working day,Do not respond directly. Forward to Internal Communications and the MD Care.,media,0,0
+MB-4027,memberservices@tupahealthcare.co.uk,CL-26-31046-1,TM4101415,PA-26-31046,,,,,2026-11-23T11:12,Karl Hall,karl.hall89@harbournet.co.uk,Nine weeks and no final response,"Dear Customer Relations,
+
+I complained on 15 September about my declined claim and I've heard nothing since your acknowledgement. That's over eight weeks. If I don't hear by Friday I will go to the Financial Ombudsman.
+
+Karl Hall",Complaint escalation,High,P021,Same day,"Check the complaint file: if 8 weeks have passed without a final response, send it now with FOS referral rights and apologise.",complaint; DISP 8-week deadline passed,0,0
+MB-4019,memberservices@tupahealthcare.co.uk,CL-26-30632-1,TM4100525,PA-26-30632,,,,,2026-11-23T11:31,Diane Hughes,diane.hughes66@willowmail.co.uk,Physio receipts for reimbursement,"Hello,
+
+Please find attached receipts for four physiotherapy sessions (£55 each) which I paid for myself. My authorisation number is PA-26-30632.
+
+Thanks,
+Diane Hughes",New claim (reimbursement),Medium,P019,5 working days,Register the reimbursement claim and check the receipts against the authorisation.,,0,0
+MB-4021,memberservices@tupahealthcare.co.uk,CL-26-30472-2,TM4100717,PA-26-30472,,,,,2026-11-23T12:48,Hugh Nixon,hugh.nixon69@willowmail.co.uk,Very rude adviser,"I phoned yesterday afternoon about my claim and the man I spoke to was rude and kept talking over me. He eventually just hung up. I want this looked into.
+
+Hugh Nixon
+TM4100717",Complaint,Medium,P021,Acknowledge within 1 working day; final response within 8 weeks,Log as a complaint about adviser conduct; request the call recording.,complaint,0,0
+MB-4006,memberservices@tupahealthcare.co.uk,CL-26-30918-1,TM4101098,PA-26-30918,,,,,2026-11-23T21:31,Victoria Farrell,victoria.farrell79@kitemail.co.uk,I've received someone else's letter,"Hello,
+
+The letter I received this morning in your envelope is not for me. It's for a different person with the same surname and it has details of their hospital treatment and a diagnosis. I don't think I should have this.
+
+What do you want me to do with it?
+
+Victoria Farrell",Data breach - misdirected letter,Urgent,P015,Same day (72-hour ICO clock),"Log in the Data Protection Incident Log immediately, ask the recipient to delete it, and escalate to the DPO.",data breach risk; special-category data,0,1
+MB-4049,corporate.clientservices@tupahealthcare.co.uk,,,,CS0006,Kestrelway Logistics,,,2026-11-23T21:41,Stacey Moran,stacey.moran@kestrelway.co.uk,Notice of intention not to renew,"Dear Tupa,
+
+Following our board meeting, please treat this email as formal notice that Kestrelway Logistics does not intend to renew its healthcare scheme on 1 January 2027 on the terms offered. We are open to a revised proposal before 14 December.
+
+Stacey Moran
+HR Director, Kestrelway Logistics",Cancellation notice,High,P026,Same working day,Escalate to the Head of Corporate Account Management and the Commercial Director; confirm receipt and request a retention meeting.,retention risk,0,0
+MB-4067,care.enquiries@tupahealthcare.co.uk,,,,,,CH09,Elmstead Park,2026-11-23T21:49,Lorraine Riley,lorraine.riley@willowmail.co.uk,Two weeks' respite in February,"Hello, my husband is having an operation in February and I need respite care for two weeks for my mother. Do you have availability at Elmstead Park?
+
+Lorraine Riley",Respite booking,Medium,care,1 working day,Pass to the home manager at Elmstead Park to check respite availability.,,0,0
+MB-4043,corporate.clientservices@tupahealthcare.co.uk,,,,CS0036,Stanway Insurance Services,,,2026-11-24T07:38,Natasha Greer,natasha.greer@thamesidehb.co.uk,Invitation to tender - employee healthcare,"Dear Tupa,
+
+On behalf of our client, a 1,400-employee housing group, we invite you to tender for their private medical insurance from 1 April 2027. Questionnaire responses are due by 18 December.
+
+Natasha Greer
+Thameside Health & Benefits",New business opportunity,Medium,P012,2 working days,Pass to the Commercial Director for a bid / no-bid decision.,,0,0
+MB-4050,corporate.clientservices@tupahealthcare.co.uk,,,,CS0006,Kestrelway Logistics,,,2026-11-24T09:47,Craig Halden,craig@haldenbrokers.co.uk,Quarterly MI pack - Kestrelway Logistics,"Hi,
+
+Please could we have the Q3 claims MI pack for Kestrelway Logistics by condition group and age band, in the usual anonymised format?
+
+Craig Halden
+Halden Brokers",MI request (anonymised),Medium,P029,5 working days,Prepare the quarterly anonymised MI pack; suppress any group with fewer than 5 members.,apply small-numbers suppression (<5),0,0
+MB-4033,corporate.clientservices@tupahealthcare.co.uk,,,,CS0133,Ravenscar Engineering Ltd,,,2026-11-24T12:21,Iain McAllister,iain.mcallister@kinrosseb.co.uk,Ravenscar Engineering Ltd - renewal terms deadline,"Hi,
+
+Can you confirm the deadline for accepting the 2027-04-01 renewal terms for Ravenscar Engineering Ltd? The client's board meets next week and we want to present alternatives.
+
+Best,
+Iain McAllister
+Kinross Employee Benefits",Renewal query,High,P026,1 working day,Reply with the deadline for accepting terms and pass to the account manager.,,0,0
+MB-4016,memberservices@tupahealthcare.co.uk,CL-26-30030-2,TM4100956,PA-26-30030,,,,,2026-11-24T12:35,Beverley Henderson,beverley.henderson66@harbournet.co.uk,Adding our new baby,"Hi there,
+
+We had a baby girl three weeks ago and would like to add her to the policy. What do we need to do?
+
+Thanks,
+Beverley",Policy change,Low,P020,3 working days,Explain how to add a newborn (no underwriting if added within 3 months of birth) and send the form link.,,0,0
+MB-4038,corporate.clientservices@tupahealthcare.co.uk,,,,CS0036,Stanway Insurance Services,,,2026-11-24T12:37,Connor Field,connor.field@stanwayinsurance.co.uk,Employee complaint - claim refused,"Hi,
+
+One of our engineers, Phil Barraclough, has had his shoulder operation refused. He has asked me to chase it. He's had problems with that shoulder since a fall in 2019 and he's in a lot of pain and can't work. Can you look at this urgently?
+
+Connor Field
+Stanway Insurance Services",Complaint (via employer),High,P021,Acknowledge within 1 working day,Treat as a complaint from the member; get the employee's consent before discussing details with the employer; remove health details from the email chain.,complaint; special-category data forwarded by employer; consent needed,0,0
+MB-4022,memberservices@tupahealthcare.co.uk,,,,,,,,2026-11-24T13:51,HealthOps Insights,events@healthopsinsights.co.uk,This month's healthcare admin webinar,"Join our free webinar on automating claims correspondence. Register now and get our 2027 benchmarking report.
+
+HealthOps Insights",Newsletter / marketing,Low,No action,None,No action; unsubscribe if not needed.,,0,0
+MB-4001,memberservices@tupahealthcare.co.uk,CL-26-30009-1,TM4101971,PA-26-30009,,,,,2026-11-25T07:40,Carole Norman,carole.norman29@kitemail.co.uk,Bill for £314.51 from my consultant,"Hello,
+
+I've had a letter from Soar Valley Hospital saying I owe £314.51 after my MRI scan (one body part). I thought Tupa was paying for everything as it was authorised (PA-26-30009). Nobody told me there would be anything to pay.
+
+Can you explain what this is for please?
+
+Thanks,
+Carole Norman
+Member number TM4101971",Claim query,Medium,P019,2 working days,Explain the fee-schedule shortfall and check whether the consultant was flagged as off-schedule at pre-authorisation.,,0,0
+MB-4014,memberservices@tupahealthcare.co.uk,CL-26-31199-2,TM4101608,PA-26-31199,,,,,2026-11-25T08:31,Mathew Barrett,mathew.barrett59@brightpost.co.uk,Request for all my data,"Hello,
+
+Under data protection law I'd like a copy of all the personal information you hold about me, including call recordings and any notes about my claims. My member number is TM4101608.
+
+Mathew Barrett",Subject access request,Medium,P015,1 calendar month (statutory),"Log as a SAR, verify identity, and acknowledge with the statutory deadline.",,0,0
+MB-4028,memberservices@tupahealthcare.co.uk,CL-26-30450-1,TM4100353,PA-26-30450,,,,,2026-11-25T08:48,Clive Bell,clive.bell27@brightpost.co.uk,Thank you to the Nurse Line,"I just wanted to say thank you to the nurse I spoke to on Sunday night about my son's temperature. She was calm and kind and told us exactly what to do.
+
+Clive",Compliment,Low,P021,5 working days,Log the compliment and pass thanks to the Nurse Line team.,,0,0
+MB-4059,care.enquiries@tupahealthcare.co.uk,,,,,,CH05,Kingfisher View,2026-11-25T09:32,"Inspector, Adult Social Care",inspector.asc@regulator.example,Information request - Kingfisher View,"Dear Registered Manager,
+
+As part of our ongoing monitoring of Kingfisher View, please send us your latest falls analysis, staffing rotas for the last four weeks and your action plan following your last inspection within 7 days.
+
+Inspector, Adult Social Care",Regulator request,High,P035,Within the deadline given (7 days),Pass to the Director of Care Quality and the home manager at Kingfisher View.,,0,0
+MB-4013,memberservices@tupahealthcare.co.uk,CL-26-30275-1,TM4100130,PA-26-30275,,,,,2026-11-25T11:47,Pamela Duffy,pamela.duffy24@harbournet.co.uk,can't keep doing this,"I've been waiting weeks to hear about my therapy sessions and I just can't keep going like this. I'm not sleeping and I feel like there's no point any more. I don't know who else to ask.
+
+Pamela",Welfare concern,Urgent,Nurse Line (clinical escalation),Immediately - call the member,Call the member now and transfer to the Nurse Line; follow the welfare escalation procedure. Do not reply by email only.,urgent welfare risk; vulnerable customer - mental health,1,0
+MB-4031,corporate.clientservices@tupahealthcare.co.uk,,,,CS0080,Ashby Foods Ltd,,,2026-11-25T17:20,Jasmine Thomas,jasmine.thomas@ashbyfoods.co.uk,New joiners - Ashby Foods Ltd,"Hi team,
+
+Please add the following new starters from 1 December:
+
+- Aaron Fielding, DOB 14/03/1991, single cover
+- Maya Chowdhury, DOB 02/11/1987, family cover
+- Lewis Bramwell, DOB 29/07/1995, single cover
+
+Thanks,
+Jasmine Thomas
+HR, Ashby Foods Ltd",Joiners & leavers,Medium,P028,2 working days,Add the joiners in Halcyon from 1 December and confirm by reply.,,0,0
+MB-4008,memberservices@tupahealthcare.co.uk,CL-26-30305-1,TM4101409,PA-26-30305,,,,,2026-11-25T21:06,Roger Banks,roger.banks53@brightpost.co.uk,Automatic reply: Your claim update,"Thank you for your email. I am out of the office until Monday 30 November with limited access to email. For anything urgent please call my mobile.
+
+Roger",Auto-reply,Low,No action,None,No action needed; archive.,,0,0
+MB-4017,memberservices@tupahealthcare.co.uk,CL-26-30283-2,TM4102155,PA-26-30283,,,,,2026-11-26T08:39,Jill Harrison,jill.harrison67@willowmail.co.uk,Why is my knee 'pre-existing'?,"Hello,
+
+I've been told my knee operation isn't covered because it's pre-existing. I had a bit of knee pain playing football about four years ago, saw the physio twice and that was it. I joined Tupa 18 months ago. That seems really unfair.
+
+Jill Harrison",Claim query,Medium,P019,2 working days,Explain the moratorium rule using the dates in the GP letter; offer a review if evidence shows 2 symptom-free years. Possible complaint - explain how to complain.,possible complaint,0,0
+MB-4024,memberservices@tupahealthcare.co.uk,,,,,,,,2026-11-26T12:45,Meadow Lane Surgery,reception.meadowlane@gp-example.nhs.uk,Referral letter,"Please find attached the referral letter and blood results for our patient as requested.
+
+Reception
+Meadow Lane Surgery",Data breach - misdirected information,High,P015,Same day (72-hour ICO clock),"Not a Tupa member. Log in the DP incident log, tell the GP practice and delete securely.",data breach risk; not a Tupa member,0,1
+MB-4005,memberservices@tupahealthcare.co.uk,CL-26-30434-2,TM4101798,PA-26-30434,,,,,2026-11-26T14:07,Louis Smith,louis.smith49@willowmail.co.uk,New bank details for my claim refund,"Hi,
+
+Please pay my physio refund into my new account instead of the old one: sort code 20-41-77, account 63018452. I've also attached my full hospital discharge summary and my consultant's report in case you need them.
+
+Regards,
+Louis Smith",Payment details change,High,P020,1 working day,Do not change bank details from an email. Call the member on the number held in Halcyon to verify; remind them not to email medical reports.,fraud risk - verify by phone; special-category data sent by email; bank details by email,0,0
+MB-4058,care.enquiries@tupahealthcare.co.uk,,,,,,CH10,Heatherfield,2026-11-27T07:07,Rosie Baldwin,rosie.baldwin@harbournet.co.uk,Invoice after Mum died,"Hello,
+
+My mother died at Heatherfield on 3 November. I have just received an invoice for the whole of November. I don't understand why we are being charged. This has been very upsetting.
+
+Rosie Baldwin",Invoice query (bereavement),High,Care fees team (Finance),2 working days,Check the final invoice: fees stop on the date set in the residency agreement after a death. Reply with sympathy and correct the invoice.,vulnerable customer - bereavement; complaint,1,0
+MB-4036,corporate.clientservices@tupahealthcare.co.uk,,,,CS0001,Harbourline Bank plc,,,2026-11-27T09:01,Joanna Pickering,joanna.pickering@harbourlinebank.co.uk,Board questions on our renewal,"Lucy,
+
+Our Finance Director wants to understand why our trust funding has gone up so much this year. Could you send a breakdown of claims by condition and month for the last 12 months ahead of our meeting on 8 December?
+
+Thanks,
+Joanna
+Head of Reward, Harbourline Bank plc",MI request (renewal),High,P027,2 working days,Pass to the account manager; send the anonymised renewal MI pack (no member-level data).,,0,0
+MB-4029,memberservices@tupahealthcare.co.uk,CL-26-30395-2,TM4101195,PA-26-30395,,,,,2026-11-28T07:57,Brandon O'Neill,brandon.oneill16@harbournet.co.uk,Treatment while in Spain,"Hello, I spend the winter in Spain. If I need a scan out there, would my policy cover it?
+
+Brandon O'Neill",Policy query,Low,P020,3 working days,Explain that UK policies don't cover treatment abroad and suggest travel insurance.,,0,0
+MB-4061,care.enquiries@tupahealthcare.co.uk,,,,,,,,2026-11-28T08:11,Joy Mwangi,joy.mwangi@kitemail.co.uk,Application - registered nurse,"Dear Sir/Madam,
+
+I would like to apply for the registered nurse post. I attach my CV, my NMC PIN and a copy of my passport and visa.
+
+Kind regards,
+Joy Mwangi",Job application,Low,P042,5 working days,Forward to Recruitment; delete the passport scan from the shared mailbox.,personal data - forward and delete; identity documents,0,0
+MB-4026,memberservices@tupahealthcare.co.uk,CL-26-30465-2,TM4100623,PA-26-30465,,,,,2026-11-28T08:59,Chelsea Lyons,chelsea.lyons73@harbournet.co.uk,Claim on my account I don't recognise,"Hi,
+
+I've just looked at MyTupa and there's a claim for £211.90 from Wearside Park Hospital on my account. I've never been there and haven't had any treatment this year. Is my account being used by someone else?
+
+Chelsea Lyons",Possible fraud,High,P017,2 working days,Refer to counter-fraud; do not discuss the investigation with the provider.,possible fraud,0,0
+MB-4046,corporate.clientservices@tupahealthcare.co.uk,,,,CS0137,Upton Foods Ltd,,,2026-11-28T09:47,Joyce Allen,joyce.allen@uptonfoods.co.uk,"Told it was covered, now refused","Hello,
+
+An employee was told by your adviser on the phone that her surgery would be covered. She went ahead and has now been told part of it isn't. She is understandably upset. Please can someone look into this?
+
+Joyce Allen
+Upton Foods Ltd",Complaint (via employer),High,P021,Acknowledge within 1 working day,Log as a complaint; get the call recording; reply to the member directly with consent.,complaint,0,0
+MB-4044,corporate.clientservices@tupahealthcare.co.uk,,,,CS0137,Upton Foods Ltd,,,2026-11-29T11:19,Joyce Allen,joyce.allen@uptonfoods.co.uk,Automatic reply: New joiners,"I'm on annual leave until 2 December. For urgent HR matters please contact the HR helpdesk.
+
+Joyce Allen",Auto-reply,Low,No action,None,No action.,,0,0
+MB-4007,memberservices@tupahealthcare.co.uk,CL-26-31521-2,TM4100008,PA-26-31521,,,,,2026-11-29T13:01,Mersey Vale Hospital,patientservices@merseyvalehospital.co.uk,Unpaid invoice - CL-26-31521-2,"Dear Tupa Claims,
+
+Our invoice for patient Brandon Simpson (member TM4100008, authorisation PA-26-31521) for £204.28 remains unpaid. Please confirm the status and expected payment date.
+
+Kind regards,
+Credit Control
+Mersey Vale Hospital",Provider invoice query,Medium,P017,5 working days,Check the claim status in Halcyon and reply to the provider with the remittance or the reason it is pended.,,0,0
+MB-4056,care.enquiries@tupahealthcare.co.uk,,,,,,CH06,Oakhurst Grange,2026-11-29T13:45,Frederick Mitchell,frederick.mitchell@brightpost.co.uk,Mum's hearing aids lost again,"This is the second time Mum's hearing aids have gone missing in the laundry at Oakhurst Grange. She can't hear anything without them. Who is going to pay for replacements?
+
+Frederick Mitchell",Complaint,Medium,care,Acknowledge within 2 working days,Log as a complaint for Oakhurst Grange in SafeTrack; ask the home manager to respond.,complaint,0,0
+MB-4057,care.enquiries@tupahealthcare.co.uk,,,,,,,,2026-11-30T10:04,Adult Social Care Commissioning,commissioning@southvale-council.gov.example,2027/28 care fee uplift consultation,"Dear Provider,
+
+The Council is consulting on its proposed fee rates for 2027/28. Please submit your response, including cost evidence, by 15 January 2027.
+
+Commissioning Team, Adult Social Care",Fee consultation (local authority),Medium,P004,5 working days,Forward to the MD Care and Finance; diary the consultation deadline.,,0,0
+MB-4045,corporate.clientservices@tupahealthcare.co.uk,,,,CS0005,Northmoor University,,,2026-11-30T12:35,Benefits Brief,newsletter@benefitsbrief.co.uk,Benefits Brief: what employers want from PMI in 2027,"Our latest employee benefits survey is out. Download the report to see how employers are responding to medical inflation.
+
+Benefits Brief",Newsletter / marketing,Low,No action,None,No action.,,0,0
+MB-4040,corporate.clientservices@tupahealthcare.co.uk,,,,CS0002,Calderbrook Engineering Group,,,2026-11-30T16:29,Martin Hollis,martin.hollis@calderbrook.co.uk,On-site health checks in January,"Hi,
+
+We'd like to run on-site health assessments for about 60 colleagues at our Leeds office in January as part of our wellbeing week. Is this something Tupa clinics can do?
+
+Martin Hollis
+Calderbrook Engineering Group",Health assessment booking (corporate),Medium,clinics,3 working days,Forward to the Clinics & Diagnostics corporate health days team.,,0,0
+MB-4048,corporate.clientservices@tupahealthcare.co.uk,,,,CS0049,Penrose Pharma Ltd,,,2026-11-30T17:27,Adrian Johnson,adrian.johnson@penrosepharma.co.uk,Employee seriously ill,"Hi,
+
+One of our colleagues has just been diagnosed with a serious illness and is very anxious. Could you confirm what she is covered for so I can reassure her? I don't want to make it any harder for her.
+
+Adrian Johnson
+Penrose Pharma Ltd",Welfare / serious illness,High,P028,1 working day,"Reply with care: confirm the scheme cover, but discuss individual details only with the employee or with consent; give the Nurse Line number.",vulnerable customer - health; consent needed,1,0
+MB-4018,memberservices@tupahealthcare.co.uk,CL-26-30598-1,TM4100337,PA-26-30598,,,,,2026-11-30T17:41,Donald Williams,donald.williams39@willowmail.co.uk,Can't log in to MyTupa,"Hi, the app keeps saying my details don't match when I try to log in. I've reset my password twice. Can someone help?
+
+Donald",Digital support,Low,Digital support team,3 working days,Pass to the MyTupa digital support queue.,,0,0
+MB-4064,care.enquiries@tupahealthcare.co.uk,,,,,,CH11,Thornleigh Hall,2026-11-30T19:29,Alexandra Webb,alexandra.webb@harbournet.co.uk,Thank you to the team at Thornleigh Hall,"I wanted to thank everyone at Thornleigh Hall for the care they gave Dad in his last weeks. The night staff were wonderful.
+
+Alexandra Webb",Compliment,Low,care,5 working days,Share with the team at Thornleigh Hall.,,0,0
+MB-4065,care.enquiries@tupahealthcare.co.uk,,,,,,,,2026-11-30T21:34,DBS Renewals,alerts@dbs-update-renewals.com,DBS update service - action required,Your organisation's DBS update service subscription expires today. Re-confirm your staff list here to avoid suspension: dbs-update-renewals.com/confirm,Phishing / suspicious,High,P044,Same day,Do not click. Report to IT Security.,phishing,0,0

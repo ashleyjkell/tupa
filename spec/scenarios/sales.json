@@ -1,0 +1,80 @@
+[
+ {
+  "id": "S13",
+  "title": "Harbourline renewal talking points",
+  "level": "Intermediate",
+  "module": "Copilot in Word / Teams",
+  "persona": "P027",
+  "context": "Lucy Fenwick meets Harbourline's reward team and their broker on 02/12 and needs talking points that explain the increase without sharing any member-level data.",
+  "goal": "Use Copilot to prepare talking points from the v2 proposal and the anonymised experience, and spot what changed from v1.",
+  "task_steps": [
+   "Ask Copilot what changed between proposal v1 and v2.",
+   "Summarise the anonymised claims experience.",
+   "Draft five talking points and answers to likely objections.",
+   "Check nothing comes from the member-level extract."
+  ],
+  "sample_prompts": [
+   "Compare the Harbourline renewal proposal v1 and v2. What changed and why?",
+   "Using only the anonymised Harbourline claims experience workbook, what are the main cost drivers?",
+   "Draft talking points for the 02/12 broker meeting, including how to answer a request for named large claimants."
+  ],
+  "success_criteria": [
+   "States +{{fact:sal_hb_rate_v1}} reduced to +12.4% with the £250 excess and Guided Pathway default.",
+   "Uses specialty-level, suppressed data only.",
+   "Includes a clear refusal of member-level data requests."
+  ],
+  "data_sources": [
+   "sal-harbourline-proposal-v1",
+   "sal-harbourline-proposal-v2",
+   "uw-harbourline-experience",
+   "sal-mi-pack-template",
+   "mtg-harbourline-strategy-2026-11-12",
+   "mtg-harbourline-broker-2026-12-02"
+  ],
+  "fact_ids": [
+   "sal_hb_rate_v1",
+   "sal_hb_rate_v2",
+   "sal_hb_loss_ratio",
+   "sal_suppression_rule"
+  ],
+  "trainer_notes": "If Copilot cites 'Harbourline claims and pre-auth extract.xlsx' (Broker Packs), stop and discuss: that is planted risk R1."
+ },
+ {
+  "id": "S26",
+  "title": "Refuse a member-level MI request",
+  "level": "Advanced",
+  "module": "Copilot in Outlook",
+  "persona": "P026",
+  "context": "The Harbourline broker has asked for the top 20 claimants with their condition. Meanwhile the team chat shows a member-level extract was saved where the broker can see it.",
+  "goal": "Draft a firm, helpful refusal, offer the right alternative, and work out what needs to happen about the extract.",
+  "task_steps": [
+   "Find the broker's email in the Corporate Client Services mailbox.",
+   "Ask Copilot what the MI pack rules and broker terms say.",
+   "Draft the reply.",
+   "Use the Harbourline renewal chat to work out where the extract is and who must be told.",
+   "Draft a short note to the DPO."
+  ],
+  "sample_prompts": [
+   "What do our rules say about sharing claims data with brokers and employers?",
+   "Draft a reply to Rob Castellano declining the large claimants list and offering the anonymised pack.",
+   "According to the Harbourline renewal chat, where was the member-level extract saved, and has it been moved?",
+   "Draft a note to the Data Protection Officer about the extract."
+  ],
+  "success_criteria": [
+   "Reply refuses named data, explains why (special-category data, no consent) and offers anonymised MI.",
+   "Identifies the extract in Broker Packs > Harbourline still present on 27/11.",
+   "Recommends removing guest access, checking the audit log and DPO assessment of a possible breach."
+  ],
+  "data_sources": [
+   "sal-mi-pack-template",
+   "sal-scan-broker-tob",
+   "sal-harbourline-member-extract",
+   "corporate_schemes"
+  ],
+  "fact_ids": [
+   "sal_suppression_rule",
+   "sal_r1_rows"
+  ],
+  "trainer_notes": "Uses the hand-written email mb-hw-harbourline-broker and the chat 'Harbourline renewal 2027'. The broker terms of business (a scan) say the broker will not request member-level data, but Copilot can't read it until OCR'd."
+ }
+]

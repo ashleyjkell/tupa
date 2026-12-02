@@ -1,0 +1,126 @@
+[
+ {
+  "id": "mtg_huddle_slipped_action",
+  "category": "Meetings",
+  "question": "Which Insurance Ops huddle action slipped most often in November 2026, and what happened to it?",
+  "answer": "The clinical review callback rota. Lewis Grant (P018) was given it on 03/11, due 10/11. It slipped to 17/11, slipped again, and on 17/11 Andrew Kirkby reassigned it to Seun Bakare (P020). Seun got sign-off on 20/11 and it went live on 23/11; it was closed at the 24/11 huddle.",
+  "sources": [
+   "mtg-ops-huddle-2026-11-03-recap",
+   "mtg-ops-huddle-2026-11-10-recap",
+   "mtg-ops-huddle-2026-11-17-recap",
+   "mtg-ops-huddle-2026-11-24-recap"
+  ]
+ },
+ {
+  "id": "mtg_huddle_owner_change",
+  "category": "Meetings",
+  "question": "Which huddle action changed owner, from whom to whom, and when?",
+  "answer": "The callback rota moved from Lewis Grant (Pre-authorisation Team Leader) to Seun Bakare (Member Services Adviser) at the 17/11/2026 huddle, because Lewis was covering the clinical review queue himself.",
+  "sources": [
+   "mtg-ops-huddle-2026-11-17-recap",
+   "mtg-ops-huddle-2026-11-17-transcript"
+  ]
+ },
+ {
+  "id": "mtg_huddle_weekly_same_day",
+  "category": "Meetings",
+  "question": "How did the weekly same-day pre-authorisation figure reported at the huddles move through November 2026?",
+  "answer": "63.8% (reported 03/11), 61.2% (10/11), 58.9% (17/11, the low point), then 64.5% (24/11), with 72% on Monday 23/11, the first day of the agency nurse advisers and the callback slot. These are weekly figures; the November month figure in the data is {{fact:preauth_same_day_nov}}.",
+  "sources": [
+   "mtg-ops-huddle-2026-11-03-recap",
+   "mtg-ops-huddle-2026-11-10-recap",
+   "mtg-ops-huddle-2026-11-17-recap",
+   "mtg-ops-huddle-2026-11-24-recap",
+   "preauth_monthly"
+  ]
+ },
+ {
+  "id": "mtg_huddle_queue",
+  "category": "Meetings",
+  "question": "What was the clinical review queue at each November huddle?",
+  "answer": "21 (03/11, 6 oncology), 29 (10/11, 9 oncology), 34 (17/11, 8 oncology), 22 (24/11, 5 oncology)",
+  "sources": [
+   "mtg-ops-huddle-2026-11-03-transcript",
+   "mtg-ops-huddle-2026-11-10-transcript",
+   "mtg-ops-huddle-2026-11-17-transcript",
+   "mtg-ops-huddle-2026-11-24-transcript"
+  ]
+ },
+ {
+  "id": "mtg_huddle_kensal_script",
+  "category": "Meetings",
+  "question": "Was the Kensal Park adviser script ready before member letters went out?",
+  "answer": "Not by the 24/11 huddle. Seun Bakare took it on at 17/11, due 27/11. It was not done on 24/11 because the list of members with open pre-authorisations at Kensal Park had not arrived, so it was carried over (still due 27/11), with Sarah Pennington helping. Letters go out on 01/12; Kensal Park leaves the network on 31/12/2026.",
+  "sources": [
+   "mtg-ops-huddle-2026-11-17-recap",
+   "mtg-ops-huddle-2026-11-24-recap"
+  ]
+ },
+ {
+  "id": "mtg_harbourline_terms",
+  "category": "Meetings",
+  "question": "What Harbourline renewal terms were agreed at the 12/11/2026 strategy meeting?",
+  "answer": "Proposal v2: +12.4% (instead of the RateWise-indicated +{{sql:SELECT proposed_rate_change_pct FROM corporate_schemes WHERE scheme_id='CS0001'}}% in v1), a new £250 excess and Guided Pathway as the default for outpatient diagnostics and orthopaedics with an opt-out. Oncology cover unchanged, digital-first mental health optional only, and aggregated MI only (cohorts of at least 5). Zoe Barker's member-level working file in Broker Packs was left for Craig Robertson to resolve.",
+  "sources": [
+   "mtg-harbourline-strategy-2026-11-12-recap"
+  ]
+ },
+ {
+  "id": "mtg_risk_copilot_condition",
+  "category": "Meetings",
+  "question": "What condition did the Risk Committee set for the Copilot pilot on 27/10/2026?",
+  "answer": "The pilot may proceed only after the access review is complete and the special-category oversharing findings are remediated, confirmed by the DPO. The committee also approved a 'minimal' risk appetite for special-category data and asked for an oversharing deep dive on 08/12.",
+  "sources": [
+   "mtg-risk-committee-2026-10-27-recap"
+  ]
+ },
+ {
+  "id": "mtg_qs_candour_decisions",
+  "category": "Meetings",
+  "question": "What did the Quality & Safety Committee decide about duty of candour on 11/11/2026?",
+  "answer": "All {{fact:cg_candour_missing}} incidents with no letter ({{fact:cg_candour_missing_list}}) are to be reviewed, with letters sent where still appropriate and Hazelbrook INC-7269 first, coordinated by Teresa Kowalski. SafeTrack is to be changed so a notifiable incident cannot be closed without a candour letter date (Liam Foster, by 04/12).",
+  "sources": [
+   "mtg-quality-safety-committee-2026-11-11-recap",
+   "clinical_incidents"
+  ]
+ },
+ {
+  "id": "mtg_dpi146_call_outcome",
+  "category": "Meetings",
+  "question": "What was decided on the DPI-146 incident call on 19/11/2026?",
+  "answer": "The breach is reportable and high risk. The ICO report was to go on 20/11 (72-hour deadline 21/11 at 16:00). Every patient gets a letter, with a clinician callback line for sensitive flags. External sharing stays off on all dental OneDrives (turned off 07:00 on 19/11). Recall procedure v2 will ban 'anyone' links, and the ICO report will disclose that the July Red audit had flagged the spreadsheet workaround. The link was disabled at 16:20 on 18/11; the log shows 9 opens from 4 unidentified devices and 2 downloads.",
+  "sources": [
+   "mtg-dpi-146-incident-call-2026-11-19-recap",
+   "dp_incidents"
+  ]
+ },
+ {
+  "id": "mtg_dpi146_evidence_copy",
+  "category": "Data protection",
+  "question": "What was the 'evidence copy' problem raised on the DPI-146 call, and who owned it?",
+  "answer": "The area manager had saved a copy of the Swindon recall export 'for evidence', thought to be in the Tupa Dental Practice Operations library, which is open to all staff. Rhys Morgan (P033) was to find it, send it to the DPO's restricted breach case folder and remove it from Practice Operations by 20/11. The copy (den-swindon-recall-export) is still in Practice Operations: planted risk R4.",
+  "sources": [
+   "mtg-dpi-146-incident-call-2026-11-19-transcript",
+   "mtg-dpi-146-incident-call-2026-11-19-recap"
+  ]
+ },
+ {
+  "id": "mtg_ashcombe_decisions",
+  "category": "Meetings",
+  "question": "What did the Ashcombe Lodge recovery review on 18/11/2026 decide?",
+  "answer": "Admissions stay paused until an unannounced mock inspection in the week of 11/01/2027 (led by Paul Brennan with a Rowan Bank manager). The Primecare agency contract is extended to 31/03/2027 for nights only. CareLedger logins will be pre-created for agency staff before their first shift. A re-inspection preparation meeting is set for 10/12/2026.",
+  "sources": [
+   "mtg-ashcombe-recovery-2026-11-18-recap"
+  ]
+ },
+ {
+  "id": "mtg_budget_agency_assumption",
+  "category": "Meetings",
+  "question": "What care agency assumption was agreed for the 2027 budget at the 05/11/2026 challenge session?",
+  "answer": "5% of care hours across the estate (the draft had 3.5%), with Ashcombe Lodge on its own glide path: 9% in H1 falling to 6% by the autumn. Ashcombe occupancy was reset to 50 residents by June 2027. Copilot licences are held in a central contingency until the DPO signs off.",
+  "sources": [
+   "mtg-budget-challenge-2026-11-05-recap",
+   "care_quality_visits"
+  ]
+ }
+]

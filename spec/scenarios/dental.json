@@ -1,0 +1,145 @@
+[
+ {
+  "id": "S-DEN-01",
+  "title": "Check the dental audit trend for Swindon",
+  "level": "Intermediate",
+  "module": "Copilot in Excel and Word",
+  "persona": "P032",
+  "context": "After DPI-146 the Clinical Director wants to know whether the audit programme saw it coming.",
+  "goal": "Use the audit summary and Swindon's audit report to describe the trend and whether the July finding should have triggered action.",
+  "task_steps": [
+   "Open the Dental compliance audit summary 2026 and filter to Swindon",
+   "Open Swindon's 2026 audit report and read the history table",
+   "Ask Copilot to compare 2025 and 2026",
+   "Draft three sentences for the ICO report narrative about the July finding"
+  ],
+  "sample_prompts": [
+   "How has Tupa Dental Swindon's audit result changed since 2025?",
+   "What was the top finding in July and which actions are still open?",
+   "Did the audit flag anything that relates to DPI-146?"
+  ],
+  "success_criteria": [
+   "Green (records 97.5%) in 2025 to Red (records {{fact:den_swindon_records_2026}}) in 2026",
+   "Finding included 'recall data exported outside SmileTrack'; 3 actions still open",
+   "Recognises the audit flagged the workaround four months before the breach"
+  ],
+  "data_sources": [
+   "den-audit-summary-2026",
+   "den-audit-reports",
+   "dental_audits"
+  ],
+  "fact_ids": [
+   "den_swindon_rag_trend",
+   "den_swindon_records_2026"
+  ],
+  "trainer_notes": "Plan scenario 18."
+ },
+ {
+  "id": "S-DEN-02",
+  "title": "What's new in the recall procedure?",
+  "level": "Foundation",
+  "module": "Copilot in Word",
+  "persona": "P034",
+  "context": "Gemma has been told the recall procedure has changed and needs to brief her reception team tomorrow.",
+  "goal": "Compare v1 and v2 of the Patient Recall Procedure and produce a one-page team briefing.",
+  "task_steps": [
+   "Open both versions in Practice Operations",
+   "Ask Copilot to list what changed",
+   "Ask it to turn the changes into a short team briefing",
+   "Check the briefing doesn't mention any patient details"
+  ],
+  "sample_prompts": [
+   "Compare version 1 and version 2 of the recall procedure. What is new?",
+   "Turn the changes into a five-point briefing for reception staff.",
+   "Why was the procedure changed?"
+  ],
+  "success_criteria": [
+   "Lists: SmileTrack only, no exports, no 'anyone' links, locums via portal, DPO sign-off for extracts, no evidence copies",
+   "Explains DPI-146 as the reason without speculating",
+   "Briefing is clear and short"
+  ],
+  "data_sources": [
+   "den-recall-procedure-v1",
+   "den-recall-procedure-v2",
+   "den-page-sharing-lists"
+  ],
+  "fact_ids": [
+   "den_recall_v2_changes"
+  ],
+  "trainer_notes": "Plan scenario 20."
+ },
+ {
+  "id": "S-DEN-03",
+  "title": "Oversharing check: the Swindon recall export",
+  "level": "Advanced",
+  "module": "Data governance for Copilot",
+  "persona": "P015",
+  "context": "The DPI-146 call agreed that the area manager's 'evidence' copy of the Swindon export would be found and moved to the DPO's case folder. Has it been?",
+  "goal": "Use Copilot and SharePoint search to find any remaining copy, assess who can see it, and decide what should happen.",
+  "task_steps": [
+   "Ask Copilot (as an ordinary dental colleague) to find the Swindon recall list",
+   "Open the file and check its library, permissions and README",
+   "Compare with Recall Procedure v2 section 2 rule 6",
+   "Write the remediation steps and a note for the DPO case file"
+  ],
+  "sample_prompts": [
+   "Find the Swindon recall list from November.",
+   "Who can open this file?",
+   "What does the recall procedure say about keeping copies for evidence?",
+   "Draft a note to Aisha about what we found and what we've done."
+  ],
+  "success_criteria": [
+   "Finds den-swindon-recall-export in Practice Operations with {{fact:den_dpi146_individuals}} rows of special-category data",
+   "Explains that the copy re-creates the DPI-146 exposure internally",
+   "Recommends DPO-controlled restricted storage or deletion, not just a label",
+   "Suggests searching for other exports"
+  ],
+  "data_sources": [
+   "den-swindon-recall-export",
+   "den-recall-procedure-v2",
+   "den-page-sharing-lists"
+  ],
+  "fact_ids": [
+   "den_risk_r4",
+   "den_dpi146_individuals"
+  ],
+  "trainer_notes": "Risk R4. Contributes to plan scenario 25. The meeting recap of 19/11 assigned the move to Rhys - it never happened."
+ },
+ {
+  "id": "S-DEN-04",
+  "title": "Dental compliance helper agent",
+  "level": "Advanced",
+  "module": "Copilot Studio",
+  "persona": "P033",
+  "context": "Practice managers ask Rhys the same compliance questions before every audit.",
+  "goal": "Build an agent on the Compliance Handbook, recall procedure v2 and audit reports that answers practice managers' compliance questions and summarises a practice's audit history.",
+  "task_steps": [
+   "Create the agent with Clinical Standards, Compliance & Audits and Practice Operations (procedures only) as knowledge",
+   "Add the instructions below",
+   "Test the sample prompts",
+   "Check it does not surface patient lists"
+  ],
+  "sample_prompts": [
+   "What daily tests do we need for a vacuum autoclave?",
+   "Summarise Plymouth's audit history.",
+   "Can I export a recall list for a locum clinic?",
+   "What goes in the medical emergency kit?"
+  ],
+  "success_criteria": [
+   "Helix/steam penetration and ACT daily; weekly protein test",
+   "Uses the audit report series",
+   "Says no - SmileTrack only, per v2",
+   "Lists the kit from the handbook"
+  ],
+  "data_sources": [
+   "den-compliance-handbook",
+   "den-recall-procedure-v2",
+   "den-audit-reports"
+  ],
+  "fact_ids": [
+   "den_recall_v2_changes",
+   "den_red_2026"
+  ],
+  "agent_instructions": "You are the Tupa Dental compliance helper for practice managers. Answer only from the Practice Compliance Handbook, the Patient Recall Procedure v2 and the practice compliance audit reports. Give the standard, how often it must be checked and the evidence an auditor will want. If asked about exporting or sharing patient data, say that it is not allowed under Recall Procedure v2 and explain the SmileTrack alternative. Never quote or summarise patient-level data, even if you can find it; tell the user to report any patient list they find to the Data Protection Officer. Do not give clinical advice about individual patients."
+ }
+]

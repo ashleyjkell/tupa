@@ -1,0 +1,2040 @@
+[
+ {
+  "id": "cg-governance-framework",
+  "type": "docx",
+  "title": "Clinical Governance Framework 2026-2028",
+  "site": "clinical",
+  "library": "Clinical Policies",
+  "category": "Framework",
+  "author": "P007",
+  "owner": "P007",
+  "created": "2026-01-12",
+  "modified": "2026-04-20",
+  "version": "3.0",
+  "approved_by": "P001",
+  "review_date": "2027-04-30",
+  "summary": "How Tupa Healthcare assures the quality and safety of care across care homes, clinics, the diagnostic centre and dental centres: committees, roles, reporting and the quality dashboard.",
+  "tags": [
+   "clinical governance",
+   "quality",
+   "committees",
+   "PSIRF",
+   "CQC"
+  ],
+  "version_history": [
+   {
+    "version": "2.0",
+    "date": "2024-03-01",
+    "by": "P007",
+    "change": "Added dental centres after the restructure"
+   },
+   {
+    "version": "3.0",
+    "date": "2026-04-20",
+    "by": "P038",
+    "change": "PSIRF fully adopted; candour and safeguarding reporting lines updated; Quality & Safety Committee terms refreshed"
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "This framework explains how {{company.fictional_name}} makes sure that the care we provide is safe, effective, caring, responsive and well-led. It applies to our {{sql:SELECT COUNT(*) FROM sites WHERE business='Care home'}} care homes, {{fact:cln_sites}} clinics and diagnostic centre, and {{fact:den_centres}} dental centres. It does not cover the clinical decisions Tupa Insurance makes about eligibility for treatment, which are governed by the Medical Advisory Panel."
+   },
+   {
+    "p": "The framework sits under the Board. The Group Medical Director is the executive lead for clinical governance and the Chair of the Quality & Safety Committee."
+   },
+   {
+    "h1": "2. Principles"
+   },
+   {
+    "bullets": [
+     "**Patients and residents first.** Every governance process starts with what happened to the person and their family.",
+     "**Just culture.** We look for system causes before individual blame, using the PSIRF approach. Disciplinary routes are used only where there is evidence of reckless or deliberate acts.",
+     "**Openness.** When things go wrong we tell people, apologise and explain what we will do (duty of candour, Regulation 20).",
+     "**One version of the truth.** SafeTrack is the single record for incidents, complaints, risks and safeguarding concerns. If it is not in SafeTrack, it did not happen.",
+     "**Proportionate.** Effort goes where learning is greatest; not every incident needs an investigation."
+    ]
+   },
+   {
+    "h1": "3. Governance structure"
+   },
+   {
+    "table": {
+     "columns": [
+      "Forum",
+      "Chair",
+      "Frequency",
+      "Receives",
+      "Reports to"
+     ],
+     "rows": [
+      [
+       "Board",
+       "Chair of the Board",
+       "Bi-monthly",
+       "Quality report, serious incidents, regulator ratings",
+       "-"
+      ],
+      [
+       "Quality & Safety Committee",
+       "Group Medical Director",
+       "Monthly (second Wednesday)",
+       "Quality dashboard, PSIRF learning, candour audit, safeguarding, complaints themes, audit results",
+       "Board"
+      ],
+      [
+       "Care Quality Group",
+       "Director of Care Quality",
+       "Monthly",
+       "QAV results, CQC action plans, falls, pressure ulcers, medicines",
+       "Quality & Safety Committee"
+      ],
+      [
+       "Clinics Clinical Governance Group",
+       "Clinical Lead, Health Clinics",
+       "Monthly",
+       "Results fail-safe audit, IR(ME)R, patient feedback, incidents",
+       "Quality & Safety Committee"
+      ],
+      [
+       "Dental Clinical Governance Group",
+       "Clinical Director, Tupa Dental",
+       "Monthly",
+       "Practice compliance audits, HTM 01-05, radiography, GDC checks",
+       "Quality & Safety Committee"
+      ],
+      [
+       "Safeguarding Board",
+       "Head of Patient Safety & Safeguarding",
+       "Quarterly",
+       "Referrals, DoLS, training, Prevent",
+       "Quality & Safety Committee"
+      ],
+      [
+       "Medicines Safety Group",
+       "Lead pharmacist (contract)",
+       "Quarterly",
+       "Medication errors, controlled drugs, time-critical medicines",
+       "Care Quality Group"
+      ]
+     ],
+     "caption": "Table 1. Clinical governance forums"
+    }
+   },
+   {
+    "h1": "4. Roles and responsibilities"
+   },
+   {
+    "kv": [
+     [
+      "Group Medical Director",
+      "Executive lead; Responsible Officer for doctors; signs off PSII reports"
+     ],
+     [
+      "Head of Patient Safety & Safeguarding",
+      "Runs PSIRF; safeguarding lead; duty of candour assurance"
+     ],
+     [
+      "Clinical Governance Analyst",
+      "Quality dashboard, SafeTrack reporting, candour audit"
+     ],
+     [
+      "Director of Care Quality",
+      "QAV programme; CQC relationship for care homes"
+     ],
+     [
+      "Clinical Lead, Health Clinics",
+      "Clinical standards, results fail-safe, IR(ME)R employer duties for clinics"
+     ],
+     [
+      "Clinical Director, Tupa Dental",
+      "Dental clinical standards; Dental Clinical Governance Group"
+     ],
+     [
+      "Home, clinic and practice managers",
+      "Registered managers; report incidents within 24 hours; send candour letters; local learning"
+     ],
+     [
+      "Every colleague",
+      "Report incidents and near misses; raise concerns; complete mandatory training"
+     ]
+    ]
+   },
+   {
+    "h1": "5. Quality dashboard"
+   },
+   {
+    "p": "The Clinical Governance Analyst publishes the quality dashboard (cg-incident-dashboard) by the fifth working day of each month. The headline measures and their tolerances are:"
+   },
+   {
+    "table": {
+     "columns": [
+      "Measure",
+      "Target",
+      "Tolerance (escalate below)"
+     ],
+     "rows": [
+      [
+       "Incidents reported within 24 hours",
+       "95%",
+       "90%"
+      ],
+      [
+       "Duty of candour letter within 10 working days",
+       "100%",
+       "95%"
+      ],
+      [
+       "After action reviews completed within 30 working days",
+       "90%",
+       "80%"
+      ],
+      [
+       "PSII completed within 6 months",
+       "100%",
+       "100%"
+      ],
+      [
+       "Care plans in date (care homes)",
+       "95%",
+       "90%"
+      ],
+      [
+       "Mandatory training compliance",
+       "95%",
+       "90%"
+      ],
+      [
+       "Provision complaints answered within 8 weeks",
+       "95%",
+       "90%"
+      ],
+      [
+       "Dental audits rated Green",
+       "75%",
+       "60%"
+      ]
+     ]
+    }
+   },
+   {
+    "callout": "Current position (from the data): {{fact:cg_candour_on_time_pct}} of notifiable incidents since December 2024 had a candour letter within 10 working days, against a 100% target. See the November candour audit.",
+    "title": "Exception"
+   },
+   {
+    "h1": "6. Regulatory interface"
+   },
+   {
+    "bullets": [
+     "CQC (England): registered managers in every regulated location; statutory notifications under Regulation 18 of the Care Quality Commission (Registration) Regulations 2009 within the required timescales.",
+     "Healthcare Improvement Scotland: Glasgow and Edinburgh clinics.",
+     "Healthcare Inspectorate Wales: Cardiff clinic and the Welsh dental centres.",
+     "Professional regulators (NMC, GMC, GDC, HCPC): fitness-to-practise referrals are agreed with the Group Medical Director."
+    ]
+   },
+   {
+    "h1": "7. Review"
+   },
+   {
+    "p": "This framework is reviewed every two years, or sooner after a significant regulatory change. Next review: April 2027."
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "cg-psirf-plan",
+  "type": "docx",
+  "title": "Patient Safety Incident Response Plan 2026-27",
+  "site": "clinical",
+  "library": "Incident Reviews",
+  "category": "Plan",
+  "author": "P038",
+  "owner": "P038",
+  "created": "2026-03-02",
+  "modified": "2026-03-30",
+  "version": "2.0",
+  "approved_by": "P007",
+  "review_date": "2027-03-31",
+  "summary": "Tupa's PSIRF plan: our incident profile, local priorities (falls, medicines, pressure ulcers, abnormal results, information governance) and which response each incident type gets.",
+  "tags": [
+   "PSIRF",
+   "PSII",
+   "after action review",
+   "patient safety"
+  ],
+  "blocks": [
+   {
+    "h1": "1. Introduction"
+   },
+   {
+    "p": "We adopted the Patient Safety Incident Response Framework (PSIRF) across care, clinics and dental in April 2025. PSIRF replaces root cause analysis of every 'serious incident' with a planned, proportionate response focused on learning and improvement. This plan sets out how we will respond to patient safety incidents during 2026-27."
+   },
+   {
+    "h1": "2. Our incident profile"
+   },
+   {
+    "p": "Between December 2024 and the date of this plan, colleagues reported incidents through SafeTrack across all three provision businesses. The table below is refreshed from SafeTrack each time this plan is opened."
+   },
+   {
+    "table": {
+     "sql": "SELECT business AS Business, COUNT(*) AS Incidents, SUM(harm_level='No harm') AS 'No harm', SUM(harm_level='Low harm') AS 'Low harm', SUM(harm_level='Moderate harm') AS 'Moderate harm', SUM(harm_level='Severe harm') AS 'Severe harm', SUM(harm_level='Death') AS Death FROM clinical_incidents GROUP BY business ORDER BY 2 DESC",
+     "caption": "Table 1. Incidents by business and harm (SafeTrack)"
+    }
+   },
+   {
+    "table": {
+     "sql": "SELECT category AS Category, COUNT(*) AS Incidents, SUM(harm_level IN ('Moderate harm','Severe harm','Death')) AS 'Moderate or worse' FROM clinical_incidents GROUP BY category ORDER BY 2 DESC LIMIT 10",
+     "caption": "Table 2. Top ten incident categories"
+    }
+   },
+   {
+    "h1": "3. Local priorities"
+   },
+   {
+    "numbered": [
+     "**Falls in care homes**: the most common incident type; two deaths following falls ({{fact:cg_deaths}} in total). Focus on post-fall checks, night-time observation and bed-rail assessments.",
+     "**Medicines safety**: time-critical medicines (Parkinson's, insulin, anticonvulsants) and agency nurse familiarity with eMAR.",
+     "**Pressure ulcers**: category 3 and above acquired in our care; skin integrity checks and repositioning charts.",
+     "**Abnormal results not followed up**: {{fact:cg_abnormal_results_incidents}} incidents since December 2024, all raised PSA results from health assessments. Fail-safe log and 48-hour review.",
+     "**Records and information governance in dental**: recall data handled outside SmileTrack."
+    ]
+   },
+   {
+    "h1": "4. Response types"
+   },
+   {
+    "table": {
+     "columns": [
+      "Incident type",
+      "Response",
+      "Lead",
+      "Timescale"
+     ],
+     "rows": [
+      [
+       "Death or severe harm where the incident meets a national priority or a local priority with significant new learning",
+       "Patient safety incident investigation (PSII)",
+       "Head of Patient Safety & Safeguarding",
+       "Within 6 months (target 3)"
+      ],
+      [
+       "Moderate or severe harm, learning likely",
+       "After action review (AAR)",
+       "Director of Care Quality / Clinical Lead / Clinical Director",
+       "30 working days"
+      ],
+      [
+       "Low or no harm, known issue",
+       "Local review and thematic analysis",
+       "Registered manager",
+       "10 working days"
+      ],
+      [
+       "Cluster of similar incidents",
+       "Thematic review",
+       "Clinical Governance Analyst",
+       "Quarterly"
+      ],
+      [
+       "Safeguarding concern",
+       "Safeguarding procedure first; AAR after the s42 enquiry",
+       "Safeguarding lead",
+       "As agreed with the local authority"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Since December 2024, {{fact:cg_psii_count}} incidents have been taken forward as PSIIs. All other moderate-harm-or-worse incidents received an after action review."
+   },
+   {
+    "h1": "5. Involving patients, residents and families"
+   },
+   {
+    "p": "Every response starts with a conversation with the person affected or their family, and the duty of candour applies to all moderate harm, severe harm and death incidents. Families are offered a named contact, the chance to contribute questions to the review, and a copy of the findings."
+   },
+   {
+    "h1": "6. Oversight"
+   },
+   {
+    "p": "The Quality & Safety Committee receives a PSIRF report every month. Learning is shared through the monthly learning bulletin and the quarterly learning pack (cg-learning-q3)."
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "cg-candour-policy",
+  "type": "docx",
+  "title": "Duty of Candour Policy",
+  "site": "clinical",
+  "library": "Clinical Policies",
+  "category": "Policy",
+  "author": "P038",
+  "owner": "P038",
+  "created": "2025-02-10",
+  "modified": "2026-11-20",
+  "version": "2.2",
+  "approved_by": "P007",
+  "review_date": "2027-11-30",
+  "summary": "Statutory duty of candour (Regulation 20): what counts as a notifiable safety incident, the verbal apology, the written letter within 10 working days, and record keeping in SafeTrack.",
+  "tags": [
+   "duty of candour",
+   "Regulation 20",
+   "apology",
+   "SafeTrack"
+  ],
+  "version_history": [
+   {
+    "version": "2.0",
+    "date": "2025-02-10",
+    "by": "P038",
+    "change": "Rewritten for PSIRF"
+   },
+   {
+    "version": "2.1",
+    "date": "2025-11-12",
+    "by": "P039",
+    "change": "Dental and Welsh/Scottish sites clarified"
+   },
+   {
+    "version": "2.2",
+    "date": "2026-11-20",
+    "by": "P038",
+    "change": "After the November candour audit: SafeTrack will not allow closure without a letter date; manager handover duty added"
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Purpose and scope"
+   },
+   {
+    "p": "Regulation 20 of the Health and Social Care Act 2008 (Regulated Activities) Regulations 2014 places a statutory duty of candour on all CQC-registered providers. Equivalent duties apply in Scotland (Duty of Candour Procedure (Scotland) Regulations 2018) and Wales (Health and Social Care (Quality and Engagement) (Wales) Act 2020). This policy applies to every care home, clinic, diagnostic centre and dental centre."
+   },
+   {
+    "p": "Being open is also a professional duty for nurses, doctors and dental professionals, whether or not an incident is 'notifiable'."
+   },
+   {
+    "h1": "2. Notifiable safety incidents"
+   },
+   {
+    "p": "A notifiable safety incident is an unintended or unexpected incident that, in the reasonable opinion of a health professional, could result in or appears to have resulted in **death**, **severe harm**, **moderate harm** or **prolonged psychological harm**. In SafeTrack this means any incident graded Moderate harm, Severe harm or Death."
+   },
+   {
+    "h1": "3. What we must do"
+   },
+   {
+    "numbered": [
+     "**As soon as reasonably practicable** after we become aware: tell the person (or their representative) in person that the incident has happened, give an account of the facts known so far, and apologise. An apology is not an admission of liability.",
+     "Offer reasonable support, including a named contact.",
+     "Tell them what further enquiries we will make.",
+     "**Within 10 working days** of becoming aware: send a written notification (the candour letter) that repeats the account and the apology. Template: Clinical Policies > Templates > Candour letter.",
+     "Keep a written record of all communications in SafeTrack, including the letter date.",
+     "Share the outcome of the review (AAR or PSII) once complete, if the person wishes."
+    ]
+   },
+   {
+    "callout": "The 10 working day timescale is our internal standard and the one CQC expects us to evidence. The regulation itself says 'as soon as reasonably practicable'; we do not use that wording to justify delay.",
+    "title": "10 working days"
+   },
+   {
+    "h1": "4. If the person cannot be contacted or declines"
+   },
+   {
+    "p": "If the person has died, lacks capacity or cannot be contacted, notify their representative (next of kin, LPA for health and welfare, or deputy). If they decline to engage, record this in SafeTrack and keep the written record; the letter should still be sent unless they have asked us not to."
+   },
+   {
+    "h1": "5. Responsibilities"
+   },
+   {
+    "table": {
+     "columns": [
+      "Role",
+      "Responsibility"
+     ],
+     "rows": [
+      [
+       "Registered manager (home, clinic, practice)",
+       "Makes the verbal apology, sends the letter, records the date in SafeTrack"
+      ],
+      [
+       "Lead reviewer",
+       "Checks candour is complete before the review can close"
+      ],
+      [
+       "Head of Patient Safety & Safeguarding",
+       "Quality-checks letters for severe harm and death; monthly assurance"
+      ],
+      [
+       "Clinical Governance Analyst",
+       "Monthly candour report to the Quality & Safety Committee"
+      ],
+      [
+       "Outgoing managers",
+       "Hand over every open candour action in writing (new in v2.2)"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "6. Assurance and current performance"
+   },
+   {
+    "p": "The November 2026 audit found that of {{fact:cg_candour_required}} notifiable incidents since December 2024, {{fact:cg_candour_on_time}} had a letter within 10 working days, {{fact:cg_candour_late}} had a late letter and {{fact:cg_candour_missing}} had no letter on record ({{fact:cg_candour_missing_list}}). The main cause was that SafeTrack allowed incidents to be closed without a letter date. From December 2026 the letter date is a mandatory field before closure."
+   },
+   {
+    "h1": "7. Related documents"
+   },
+   {
+    "bullets": [
+     "Patient Safety Incident Response Plan 2026-27",
+     "Safeguarding Adults and Children Policy",
+     "Complaints procedure (care, clinics and dental)",
+     "SafeTrack how-to page"
+    ]
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "cg-incident-dashboard",
+  "type": "xlsx",
+  "title": "Quality and Incident Dashboard - November 2026",
+  "site": "clinical",
+  "library": "Clinical Audit",
+  "category": "Report",
+  "author": "P039",
+  "owner": "P039",
+  "created": "2026-11-05",
+  "modified": "2026-11-26",
+  "version": "11.2",
+  "classification": "Confidential",
+  "summary": "Monthly quality dashboard from SafeTrack: incidents by month and harm, duty of candour compliance, the six incidents with no candour letter, and open investigations.",
+  "tags": [
+   "dashboard",
+   "duty of candour",
+   "incidents",
+   "SafeTrack"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Quality and Incident Dashboard - refreshed from SafeTrack on 26/11/2026 by Liam Foster (Clinical Governance Analyst).",
+     "Candour = incidents graded Moderate harm, Severe harm or Death. Target: letter within 10 working days (100%).",
+     "Sheets: Monthly, Candour by business, Missing letters, Late letters, Open incidents, By home or site.",
+     "Missing letters = notifiable incident with no letter date recorded. Reported to the Quality & Safety Committee on 11/11/2026."
+    ]
+   },
+   {
+    "name": "Monthly",
+    "sql": "SELECT substr(incident_date,1,7) AS Month, COUNT(*) AS Incidents, SUM(harm_level IN ('No harm','Low harm')) AS 'No or low harm', SUM(harm_level='Moderate harm') AS Moderate, SUM(harm_level='Severe harm') AS Severe, SUM(harm_level='Death') AS Death FROM clinical_incidents GROUP BY 1 ORDER BY 1",
+    "chart": {
+     "type": "line",
+     "cat_col": "Month",
+     "val_cols": [
+      "Incidents",
+      "Moderate"
+     ],
+     "title": "Incidents reported per month"
+    }
+   },
+   {
+    "name": "Candour by business",
+    "sql": "SELECT business AS Business, COUNT(*) AS 'Notifiable incidents', SUM(candour_within_10_working_days=1) AS 'Letter within 10 WD', SUM(candour_letter_date IS NOT NULL AND candour_within_10_working_days=0) AS 'Letter late', SUM(candour_letter_date IS NULL) AS 'No letter', ROUND(1.0*SUM(candour_within_10_working_days=1)/COUNT(*),3) AS 'On time %' FROM clinical_incidents WHERE duty_of_candour=1 GROUP BY business",
+    "format": {
+     "On time %": "pct"
+    },
+    "totals": [
+     "Notifiable incidents",
+     "Letter within 10 WD",
+     "Letter late",
+     "No letter"
+    ]
+   },
+   {
+    "name": "Missing letters",
+    "sql": "SELECT incident_id AS Incident, site_name AS Site, incident_date AS 'Incident date', category AS Category, harm_level AS Harm, lead_reviewer AS 'Lead reviewer', status AS Status, closed_date AS Closed FROM clinical_incidents WHERE duty_of_candour=1 AND candour_letter_date IS NULL ORDER BY incident_date"
+   },
+   {
+    "name": "Late letters",
+    "sql": "SELECT incident_id AS Incident, site_name AS Site, incident_date AS 'Incident date', reported_date AS Reported, candour_letter_date AS 'Letter sent', CAST(julianday(candour_letter_date)-julianday(reported_date) AS INTEGER) AS 'Calendar days', harm_level AS Harm FROM clinical_incidents WHERE duty_of_candour=1 AND candour_letter_date IS NOT NULL AND candour_within_10_working_days=0 ORDER BY incident_date"
+   },
+   {
+    "name": "Open incidents",
+    "sql": "SELECT incident_id AS Incident, business AS Business, site_name AS Site, incident_date AS Date, category AS Category, harm_level AS Harm, psirf_response AS Response, lead_reviewer AS Lead, status AS Status, days_open AS 'Days open' FROM clinical_incidents WHERE status!='Closed' ORDER BY incident_date"
+   },
+   {
+    "name": "By home or site",
+    "sql": "SELECT site_name AS Site, business AS Business, COUNT(*) AS Incidents, SUM(harm_level IN ('Moderate harm','Severe harm','Death')) AS 'Moderate or worse', SUM(category='Fall') AS Falls, SUM(category='Medication error') AS 'Medication errors', SUM(safeguarding_referral) AS 'Safeguarding referrals' FROM clinical_incidents GROUP BY site_name, business ORDER BY 3 DESC"
+   }
+  ],
+  "status": "Approved"
+ },
+ {
+  "id": "cg-safeguarding-policy",
+  "type": "docx",
+  "title": "Safeguarding Adults and Children Policy",
+  "site": "clinical",
+  "library": "Safeguarding",
+  "category": "Policy",
+  "author": "P038",
+  "owner": "P038",
+  "created": "2025-05-06",
+  "modified": "2026-05-11",
+  "version": "4.1",
+  "approved_by": "P007",
+  "review_date": "2027-05-31",
+  "summary": "Group safeguarding policy: types of abuse, how to raise a concern, Care Act 2014 section 42 enquiries, MCA and DoLS, allegations against staff, PREVENT and record keeping.",
+  "tags": [
+   "safeguarding",
+   "Care Act 2014",
+   "section 42",
+   "MCA",
+   "DoLS",
+   "LADO"
+  ],
+  "blocks": [
+   {
+    "h1": "1. Policy statement"
+   },
+   {
+    "p": "{{company.fictional_name}} has zero tolerance of abuse and neglect. Everyone who works for us, including agency staff, volunteers and contractors, has a duty to recognise and report concerns about adults at risk and children. This policy applies in care homes, clinics, the diagnostic centre, dental centres and our insurance contact centres (where members may disclose abuse on the phone)."
+   },
+   {
+    "h1": "2. Legal framework"
+   },
+   {
+    "bullets": [
+     "Care Act 2014 (sections 42-46) and the Care and Support Statutory Guidance",
+     "Children Act 1989 and 2004; Working Together to Safeguard Children",
+     "Mental Capacity Act 2005 and the Deprivation of Liberty Safeguards (DoLS); the Liberty Protection Safeguards have not been implemented",
+     "Adult Support and Protection (Scotland) Act 2007; Social Services and Well-being (Wales) Act 2014",
+     "Counter-Terrorism and Security Act 2015 (PREVENT duty)",
+     "Health and Social Care Act 2008 (Regulated Activities) Regulations 2014, Regulation 13"
+    ]
+   },
+   {
+    "h1": "3. Types of abuse"
+   },
+   {
+    "p": "Physical, sexual, psychological or emotional, financial or material, discriminatory, organisational, neglect and acts of omission, self-neglect, domestic abuse and modern slavery. Unexplained bruising, sudden changes in behaviour, missing money and fear of a particular person are all reasons to ask questions."
+   },
+   {
+    "h1": "4. What to do if you have a concern"
+   },
+   {
+    "numbered": [
+     "Make sure the person is safe. Call 999 if there is immediate danger.",
+     "Listen, do not investigate, and do not promise to keep a secret.",
+     "Tell the person in charge straight away (home manager, nurse in charge, clinic or practice manager). If the concern is about them, go to the Head of Patient Safety & Safeguarding.",
+     "The manager decides within the same shift whether to raise a safeguarding concern with the local authority. If in doubt, raise it.",
+     "Log the concern in SafeTrack (category: Safeguarding concern) within 24 hours. Preserve evidence.",
+     "Notify CQC without delay (Regulation 18) where abuse or an allegation of abuse is involved."
+    ]
+   },
+   {
+    "h1": "5. Allegations against staff"
+   },
+   {
+    "p": "Where the allegation concerns a colleague, the manager agrees immediate protective steps with People Operations (for example, moving the colleague to non-resident-facing duties or suspension pending enquiries; neither is a disciplinary sanction). The local authority decides whether a section 42 enquiry is needed. Where a child is involved, the Local Authority Designated Officer (LADO) is informed within one working day. Referral to the Disclosure and Barring Service is made if the colleague is dismissed or would have been."
+   },
+   {
+    "h1": "6. Confidentiality and sharing information"
+   },
+   {
+    "p": "Safeguarding information is shared on a need-to-know basis. Case studies used for training must be fully anonymised: no initials, room numbers, family names, staff names or dates that could identify the people involved. Draft training material must be checked by the Safeguarding team before it is saved anywhere other than a restricted library."
+   },
+   {
+    "h1": "7. Training"
+   },
+   {
+    "table": {
+     "columns": [
+      "Group",
+      "Level",
+      "Refresh"
+     ],
+     "rows": [
+      [
+       "All colleagues",
+       "Level 1 safeguarding adults and children (e-learning)",
+       "Every 3 years"
+      ],
+      [
+       "Care, clinic and dental clinical staff",
+       "Level 2",
+       "Every 3 years"
+      ],
+      [
+       "Home, clinic and practice managers; nurses in charge",
+       "Level 3 (face to face)",
+       "Every 3 years"
+      ],
+      [
+       "Safeguarding leads",
+       "Level 4",
+       "Every 3 years"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "8. Monitoring"
+   },
+   {
+    "p": "Referrals, outcomes and training compliance are reported quarterly to the Safeguarding Board and annually to the Board (cg-safeguarding-annual-report)."
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "cg-safeguarding-annual-report",
+  "type": "pptx",
+  "title": "Safeguarding Annual Report 2025-26",
+  "site": "clinical",
+  "library": "Safeguarding",
+  "category": "Report",
+  "author": "P038",
+  "owner": "P038",
+  "created": "2026-06-15",
+  "modified": "2026-07-02",
+  "version": "1.0",
+  "approved_by": "P007",
+  "classification": "Confidential",
+  "summary": "Board report on safeguarding referrals, themes, DoLS and training for the year to May 2026.",
+  "tags": [
+   "safeguarding",
+   "annual report",
+   "DoLS",
+   "board"
+  ],
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Safeguarding Annual Report 2025-26",
+    "subtitle": "Quality & Safety Committee and Board",
+    "meta": "Teresa Kowalski, Head of Patient Safety & Safeguarding - July 2026"
+   },
+   {
+    "layout": "kpis",
+    "title": "The year at a glance",
+    "kpis": [
+     {
+      "value": "{{sql:SELECT SUM(safeguarding_referral) FROM clinical_incidents WHERE incident_date BETWEEN '2025-06-01' AND '2026-05-31'}}",
+      "label": "Safeguarding referrals to local authorities",
+      "note": "June 2025 to May 2026"
+     },
+     {
+      "value": "{{sql:SELECT COUNT(*) FROM clinical_incidents WHERE category='Safeguarding concern' AND incident_date BETWEEN '2025-06-01' AND '2026-05-31'}}",
+      "label": "Safeguarding concerns logged in SafeTrack"
+     },
+     {
+      "value": "{{sql:SELECT COUNT(*) FROM residents WHERE status='Current' AND dols_status='Authorised'}}",
+      "label": "Residents with an authorised DoLS today"
+     },
+     {
+      "value": "{{sql:SELECT COUNT(*) FROM residents WHERE status='Current' AND dols_status IN ('Applied - awaiting assessment','Expired - renewal applied')}}",
+      "label": "DoLS applications waiting for the local authority"
+     }
+    ],
+    "notes": "Referrals include those raised from falls and unexplained injuries, not only incidents categorised as safeguarding concerns."
+   },
+   {
+    "layout": "chart",
+    "title": "Referrals by business",
+    "chart": {
+     "type": "bar",
+     "sql": "SELECT business, SUM(safeguarding_referral) AS Referrals FROM clinical_incidents WHERE incident_date BETWEEN '2025-06-01' AND '2026-05-31' GROUP BY business"
+    }
+   },
+   {
+    "layout": "bullets",
+    "title": "Themes",
+    "bullets": [
+     "Unexplained bruising, mostly forearms, often linked to moving and handling",
+     "Agency staff unfamiliar with residents' care plans",
+     "Financial abuse concerns raised by families (two cases, both not substantiated)",
+     "Delays by local authorities in DoLS assessments - median wait over 6 months",
+     "Domestic abuse disclosures to the Nurse Line (insurance)"
+    ]
+   },
+   {
+    "layout": "two_column",
+    "title": "What went well / what we will improve",
+    "left": {
+     "heading": "Went well",
+     "bullets": [
+      "Every concern logged within 24 hours",
+      "Level 3 training delivered face to face in all homes",
+      "Good working with Exe Valley Council and Bathwick and Avon Council safeguarding teams"
+     ]
+    },
+    "right": {
+     "heading": "Improve",
+     "bullets": [
+      "Agency induction must include safeguarding",
+      "Anonymise case studies used in training",
+      "DoLS tracker kept in CareLedger, not spreadsheets"
+     ]
+    }
+   },
+   {
+    "layout": "bullets",
+    "title": "Priorities for 2026-27",
+    "bullets": [
+     "Agency induction pack with safeguarding sign-off before first shift",
+     "Training case studies reviewed by the Safeguarding team before publishing",
+     "Quarterly DoLS audit in every home",
+     "Modern slavery awareness for managers with sponsored workers"
+    ],
+    "notes": "Case study material for training must be fully anonymised (policy section 6)."
+   }
+  ],
+  "status": "Approved"
+ },
+ {
+  "id": "cg-audit-programme",
+  "type": "xlsx",
+  "title": "Clinical Audit Programme 2026-27",
+  "site": "clinical",
+  "library": "Clinical Audit",
+  "category": "Plan",
+  "author": "P039",
+  "owner": "P039",
+  "created": "2026-04-01",
+  "modified": "2026-11-18",
+  "version": "1.4",
+  "summary": "The group clinical audit programme for April 2026 to March 2027 with leads, frequency, status and RAG.",
+  "tags": [
+   "clinical audit",
+   "programme"
+  ],
+  "sheets": [
+   {
+    "name": "Programme",
+    "columns": [
+     "Ref",
+     "Audit",
+     "Business",
+     "Lead",
+     "Frequency",
+     "Standard",
+     "Last completed",
+     "Result",
+     "RAG",
+     "Status"
+    ],
+    "rows": [
+     [
+      "CA-01",
+      "Duty of candour compliance",
+      "All",
+      "Liam Foster",
+      "Quarterly",
+      "Reg 20; letter in 10 WD",
+      "05/11/2026",
+      "75% on time; 6 missing",
+      "Red",
+      "Action plan agreed 11/11"
+     ],
+     [
+      "CA-02",
+      "Abnormal results fail-safe log",
+      "Clinics",
+      "Dr Joseph Mensah",
+      "Monthly",
+      "Results reviewed in 48h; daily log",
+      "31/10/2026",
+      "3 clinics incomplete",
+      "Amber",
+      "Repeat December"
+     ],
+     [
+      "CA-03",
+      "Falls post-incident checks",
+      "Care homes",
+      "Paul Brennan",
+      "Quarterly",
+      "NICE CG161-aligned post-fall protocol",
+      "15/10/2026",
+      "68% compliant (Ashcombe 41%)",
+      "Red",
+      "Weekly spot checks at Ashcombe"
+     ],
+     [
+      "CA-04",
+      "Time-critical medicines",
+      "Care homes",
+      "Lead pharmacist",
+      "Six-monthly",
+      "Given within 30 min of prescribed time",
+      "30/09/2026",
+      "91%",
+      "Amber",
+      "Medication safety review draft"
+     ],
+     [
+      "CA-05",
+      "Pressure ulcer prevention (SSKIN)",
+      "Care homes",
+      "Joanne Mercer",
+      "Quarterly",
+      "Risk assessed on admission; repositioning charts",
+      "30/09/2026",
+      "88%",
+      "Amber",
+      "In progress"
+     ],
+     [
+      "CA-06",
+      "DoLS applications and renewals",
+      "Care homes",
+      "Teresa Kowalski",
+      "Quarterly",
+      "Applied before expiry; conditions met",
+      "31/08/2026",
+      "94%",
+      "Green",
+      "Complete"
+     ],
+     [
+      "CA-07",
+      "IR(ME)R justification and authorisation",
+      "Clinics / diagnostics",
+      "Dr Joseph Mensah",
+      "Six-monthly",
+      "100% justified, signed",
+      "30/06/2026",
+      "98%",
+      "Green",
+      "Complete"
+     ],
+     [
+      "CA-08",
+      "HTM 01-05 decontamination",
+      "Dental",
+      "Rhys Morgan",
+      "Annual per practice",
+      "Essential quality requirements",
+      "Rolling",
+      "See audit summary",
+      "Amber",
+      "Rolling"
+     ],
+     [
+      "CA-09",
+      "Radiograph grading and justification",
+      "Dental",
+      "Dr Sian Llewellyn",
+      "Annual",
+      "IR(ME)R 2017; FGDP guidance",
+      "Rolling",
+      "See audit summary",
+      "Green",
+      "Rolling"
+     ],
+     [
+      "CA-10",
+      "Consent records",
+      "Dental / clinics",
+      "Dr Sian Llewellyn",
+      "Annual",
+      "Valid consent documented",
+      "31/07/2026",
+      "96%",
+      "Green",
+      "Complete"
+     ],
+     [
+      "CA-11",
+      "Care plan reviews in date",
+      "Care homes",
+      "Joanne Mercer",
+      "Monthly",
+      "Monthly review; 95%",
+      "31/10/2026",
+      "93%",
+      "Amber",
+      "Ongoing"
+     ],
+     [
+      "CA-12",
+      "Hand hygiene",
+      "All",
+      "IPC lead nurse",
+      "Monthly",
+      "WHO 5 moments",
+      "31/10/2026",
+      "96%",
+      "Green",
+      "Ongoing"
+     ],
+     [
+      "CA-13",
+      "Safeguarding training compliance",
+      "All",
+      "Teresa Kowalski",
+      "Quarterly",
+      "95% at required level",
+      "30/09/2026",
+      "92%",
+      "Amber",
+      "Ongoing"
+     ],
+     [
+      "CA-14",
+      "Complaints response quality",
+      "Provision",
+      "Liam Foster",
+      "Quarterly",
+      "8 weeks; ombudsman route given",
+      "30/09/2026",
+      "100% in 8 weeks",
+      "Green",
+      "Complete"
+     ]
+    ]
+   },
+   {
+    "name": "Key",
+    "text": [
+     "RAG: Green = meets standard; Amber = within tolerance or improving; Red = below tolerance, action plan required.",
+     "Results are as reported to the Quality & Safety Committee. Detailed audit tools are in the Clinical Audit library."
+    ]
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "cg-provision-complaints-procedure",
+  "type": "docx",
+  "title": "Complaints Procedure - Care Homes, Clinics and Dental",
+  "site": "clinical",
+  "library": "Complaints & Patient Experience",
+  "category": "Procedure",
+  "author": "P039",
+  "owner": "P039",
+  "created": "2025-09-01",
+  "modified": "2026-06-30",
+  "version": "3.1",
+  "approved_by": "P007",
+  "review_date": "2027-06-30",
+  "summary": "How care homes, clinics, the diagnostic centre and dental centres handle complaints, and which ombudsman or adjudication route each complainant is given (ISCAS, LGSCO, PHSO, Dental Complaints Service).",
+  "tags": [
+   "complaints",
+   "ISCAS",
+   "LGSCO",
+   "PHSO",
+   "Dental Complaints Service",
+   "final response"
+  ],
+  "blocks": [
+   {
+    "h1": "1. Scope"
+   },
+   {
+    "p": "This procedure covers complaints about care and treatment provided by Tupa Care, Tupa Clinics & Diagnostics and Tupa Dental. Complaints about Tupa Insurance (claims, cover, premiums) follow the FCA DISP rules and are handled by Customer Relations in Leeds; they are out of scope here. If a complaint touches both (for example a clinic invoice that the patient's insurer should have paid), the two teams agree a lead and send one joined-up response."
+   },
+   {
+    "h1": "2. Timescales"
+   },
+   {
+    "table": {
+     "columns": [
+      "Stage",
+      "What happens",
+      "Timescale"
+     ],
+     "rows": [
+      [
+       "Acknowledgement",
+       "Written acknowledgement with the handler's name",
+       "3 working days"
+      ],
+      [
+       "Local resolution (stage 1)",
+       "Investigation by the registered manager or Patient Experience Team; offer to meet",
+       "Final response within 20 working days; if longer, write explaining why. Never more than 8 weeks"
+      ],
+      [
+       "Internal review (stage 2, ISCAS members only)",
+       "Review by a senior manager not previously involved",
+       "20 working days"
+      ],
+      [
+       "External route",
+       "Ombudsman or independent adjudication (see section 4)",
+       "As set by the body"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "3. The final response letter"
+   },
+   {
+    "bullets": [
+     "Thank the complainant and summarise the complaint in their words",
+     "Explain what we looked at and who we spoke to",
+     "Give our finding on each point: upheld, partially upheld or not upheld, with reasons",
+     "Apologise where we got something wrong (a meaningful apology, not 'sorry you feel')",
+     "Say what we have changed and any remedy (refund, goodwill payment)",
+     "Give the correct external route, the time limit and contact details",
+     "Be signed by the registered manager or the Group Medical Director for serious matters"
+    ]
+   },
+   {
+    "h1": "4. Which external route?"
+   },
+   {
+    "table": {
+     "columns": [
+      "Service",
+      "Who pays",
+      "Route",
+      "Time limit"
+     ],
+     "rows": [
+      [
+       "Care homes",
+       "Self-funded or local authority funded",
+       "Local Government and Social Care Ombudsman (LGSCO)",
+       "12 months from when the person became aware"
+      ],
+      [
+       "Care homes",
+       "NHS Continuing Healthcare only (care element)",
+       "Parliamentary and Health Service Ombudsman (PHSO) via the ICB",
+       "12 months"
+      ],
+      [
+       "Clinics and diagnostic centre",
+       "Private / insured / corporate",
+       "ISCAS stage 3 independent external adjudication",
+       "6 months from the stage 2 response"
+      ],
+      [
+       "Dental",
+       "Private treatment",
+       "Dental Complaints Service",
+       "12 months from the treatment / 6 months from becoming aware"
+      ],
+      [
+       "Dental",
+       "NHS treatment",
+       "PHSO (after the practice's response; the patient may complain to NHS England instead)",
+       "12 months"
+      ]
+     ]
+    }
+   },
+   {
+    "callout": "Get the route right. Naming the Financial Ombudsman Service in a care home letter, or ISCAS in an NHS dental letter, is a reportable quality failure.",
+    "title": "Common error"
+   },
+   {
+    "h1": "5. Recording"
+   },
+   {
+    "p": "Every complaint is logged in SafeTrack within one working day, including those resolved on the spot. Final responses are saved as PDF in Complaints & Patient Experience > Final responses."
+   },
+   {
+    "h1": "6. Learning"
+   },
+   {
+    "p": "Themes are reported quarterly to the Quality & Safety Committee. In the last 12 months, {{sql:SELECT ROUND(100.0*AVG(within_8_weeks),1) FROM complaints WHERE business!='Insurance' AND status='Closed' AND final_response_date>='2025-12-01'}}% of care, clinic and dental complaints received a final response within 8 weeks."
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "cg-learning-q3",
+  "type": "pptx",
+  "title": "Learning from Incidents - Q3 2026",
+  "site": "clinical",
+  "library": "Incident Reviews",
+  "category": "Presentation",
+  "author": "P039",
+  "owner": "P039",
+  "created": "2026-10-08",
+  "modified": "2026-10-12",
+  "version": "1.0",
+  "approved_by": "P038",
+  "summary": "Quarterly learning pack for managers (July-September 2026): incident trends, after action review themes and what we changed.",
+  "tags": [
+   "learning",
+   "PSIRF",
+   "quarterly"
+  ],
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Learning from Incidents",
+    "subtitle": "Q3 2026 (July to September)",
+    "meta": "Clinical Governance - for home, clinic and practice managers"
+   },
+   {
+    "layout": "kpis",
+    "title": "Q3 in numbers",
+    "kpis": [
+     {
+      "value": "{{sql:SELECT COUNT(*) FROM clinical_incidents WHERE incident_date BETWEEN '2026-07-01' AND '2026-09-30'}}",
+      "label": "Incidents reported"
+     },
+     {
+      "value": "{{sql:SELECT COUNT(*) FROM clinical_incidents WHERE incident_date BETWEEN '2026-07-01' AND '2026-09-30' AND harm_level IN ('Moderate harm','Severe harm','Death')}}",
+      "label": "Moderate harm or worse"
+     },
+     {
+      "value": "{{sql:SELECT COUNT(*) FROM clinical_incidents WHERE incident_date BETWEEN '2026-07-01' AND '2026-09-30' AND category='Fall'}}",
+      "label": "Falls"
+     },
+     {
+      "value": "{{sql:SELECT COUNT(*) FROM clinical_incidents WHERE incident_date BETWEEN '2026-07-01' AND '2026-09-30' AND category='Medication error'}}",
+      "label": "Medication errors"
+     }
+    ]
+   },
+   {
+    "layout": "chart",
+    "title": "Incidents by category, Q3",
+    "chart": {
+     "type": "bar",
+     "sql": "SELECT category, COUNT(*) AS Incidents FROM clinical_incidents WHERE incident_date BETWEEN '2026-07-01' AND '2026-09-30' GROUP BY category ORDER BY 2 DESC LIMIT 8"
+    }
+   },
+   {
+    "layout": "table",
+    "title": "Learning themes from reviews",
+    "table": {
+     "sql": "SELECT learning_theme AS Theme, COUNT(*) AS Incidents FROM clinical_incidents WHERE incident_date BETWEEN '2026-07-01' AND '2026-09-30' GROUP BY 1 ORDER BY 2 DESC"
+    }
+   },
+   {
+    "layout": "steps",
+    "title": "What we changed",
+    "steps": [
+     {
+      "label": "Agency induction",
+      "text": "Induction checklist signed before the first shift; CareLedger login ready"
+     },
+     {
+      "label": "Choking risk",
+      "text": "Modified diet textures shown on the eMAR banner (after INC-7299)"
+     },
+     {
+      "label": "Results fail-safe",
+      "text": "Canary Wharf: deputy named for the log (after INC-7308)"
+     },
+     {
+      "label": "Patient ID",
+      "text": "Two-identifier check at clinic check-in and before any scan"
+     }
+    ]
+   },
+   {
+    "layout": "quote",
+    "quote": "The process was right, but it depended on one person being in the building.",
+    "by": "After action review, INC-7308"
+   },
+   {
+    "layout": "bullets",
+    "title": "Asks of every manager",
+    "bullets": [
+     "Report within 24 hours - near misses too",
+     "Send the candour letter within 10 working days and record the date",
+     "Share this pack at your next team meeting",
+     "Tell us what you changed"
+    ]
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "cg-quality-committee-minutes",
+  "type": "docx",
+  "title": "Quality & Safety Committee - Minutes 11/11/2026",
+  "site": "clinical",
+  "library": "Clinical Audit",
+  "category": "Minutes",
+  "author": "P039",
+  "owner": "P039",
+  "created": "2026-11-12",
+  "modified": "2026-11-16",
+  "version": "1.0",
+  "approved_by": "P007",
+  "classification": "Confidential",
+  "summary": "Minutes of the November Quality & Safety Committee: duty of candour audit (six missing letters), Ashcombe Lodge, abnormal results fail-safe, dental Red audits, medication safety review and complaints.",
+  "tags": [
+   "minutes",
+   "Quality & Safety Committee",
+   "duty of candour",
+   "Ashcombe",
+   "fail-safe"
+  ],
+  "doc_control": false,
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Date",
+      "11/11/2026, 13:00-14:30"
+     ],
+     [
+      "Location",
+      "Tupa House, Bristol - Board Room and Microsoft Teams"
+     ],
+     [
+      "Chair",
+      "Dr Ruth Adeyemi, Group Medical Director"
+     ],
+     [
+      "Present",
+      "Teresa Kowalski, Liam Foster (minutes), Joanne Mercer, Dr Joseph Mensah, Dr Sian Llewellyn, Graham Tully, Priya Venkatesan, Marcus Bell (Teams)"
+     ],
+     [
+      "Apologies",
+      "None"
+     ]
+    ]
+   },
+   {
+    "h2": "1. Minutes and actions of the last meeting"
+   },
+   {
+    "p": "The minutes of 14/10/2026 were approved. All actions were closed or are covered by today's agenda."
+   },
+   {
+    "h2": "2. Duty of candour audit"
+   },
+   {
+    "p": "Liam Foster presented the audit of every notifiable incident in SafeTrack since December 2024. Of {{fact:cg_candour_required}} incidents, {{fact:cg_candour_on_time}} had a letter within 10 working days, {{fact:cg_candour_late}} had a late letter and {{fact:cg_candour_missing}} had no letter on record: {{fact:cg_candour_missing_list}}. Four of the six are care homes. The main cause is that the letter step is a free-text field in SafeTrack and incidents can be closed without it; two of the six were closed by a manager who has since left."
+   },
+   {
+    "p": "Teresa Kowalski noted that a verbal apology may have been given in some cases, but Regulation 20 requires the written notification and a record. Some cases are nearly two years old and the approach to each family needs clinical judgement."
+   },
+   {
+    "p": "**Decision:** all six incidents to be reviewed this month and letters sent where still appropriate, with an apology for the delay; Hazelbrook House INC-7269 first. **Decision:** SafeTrack to be changed so a notifiable incident cannot be closed without a candour letter date."
+   },
+   {
+    "h2": "3. Serious incidents and PSIRF"
+   },
+   {
+    "p": "Since December 2024 there have been {{fact:cg_severe_harm}} severe harm incidents and {{fact:cg_deaths}} deaths (falls at Hazelbrook House and Elmstead Park), and {{fact:cg_psii_count}} PSIIs. Agency staff induction is the most frequent learning theme for 2026."
+   },
+   {
+    "h2": "4. Ashcombe Lodge"
+   },
+   {
+    "p": "Joanne Mercer reported that the home remains rated Requires improvement by CQC. The October QAV scored {{fact:care_ashcombe_qav_oct_score}} with Safe and Well-led Inadequate on the internal framework; occupancy is {{fact:care_ashcombe_residents}} of {{fact:care_ashcombe_beds}} beds with admissions paused. Graham Tully reported INC-7350 (modified diet texture) and confirmed the candour letter would be sent within 10 working days. **Decision:** Ashcombe Lodge to be a standing item until re-inspection."
+   },
+   {
+    "h2": "5. Abnormal results fail-safe (clinics)"
+   },
+   {
+    "p": "Dr Joseph Mensah summarised the background (INC-7027 and INC-7065 in 2025, procedure v2 in June 2025) and the recurrence at Canary Wharf (INC-7308, August 2026) during a six-week clinic manager vacancy. His October log audit found three clinics not completing the daily log. **Decision:** every clinic to name a deputy for the fail-safe log; audit to be repeated in December. The committee asked for an automatic ClinicOne flag for results unreviewed after 48 hours."
+   },
+   {
+    "h2": "6. Dental compliance"
+   },
+   {
+    "p": "Dr Sian Llewellyn reported {{fact:den_audits_2026}} audits in 2026: {{fact:den_green_2026}} Green, {{fact:den_amber_2026}} Amber and {{fact:den_red_2026}} Red (Brighton decontamination, Swindon records, Plymouth GDC registration lapse). Swindon scored {{fact:den_swindon_records_2026}} for records and the finding included recall data exported outside SmileTrack; three actions remain open. The committee was concerned about workarounds involving patient data and asked that the Data Protection Officer be told."
+   },
+   {
+    "h2": "7. Medication safety review (INC-7096)"
+   },
+   {
+    "p": "Teresa Kowalski presented the draft review of time-critical medicines across all homes following INC-7096. Reviewer comments are being addressed; Joanne Mercer stressed that agency nurses must know which residents are on time-critical medicines before the round starts. Final version to January."
+   },
+   {
+    "h2": "8. Complaints"
+   },
+   {
+    "p": "All care, clinic and dental complaints closed in the last 12 months were answered within 8 weeks. Themes: fees communication (care), results explanations (clinics), crowns (dental). Nothing to escalate."
+   },
+   {
+    "h2": "9. Any other business"
+   },
+   {
+    "p": "Priya Venkatesan will make sure the Data Protection Officer is aware of the Swindon finding today."
+   },
+   {
+    "h2": "Actions"
+   },
+   {
+    "actions": [
+     {
+      "action": "Coordinate review and letters for the six missing candour cases (Hazelbrook INC-7269 first)",
+      "owner": "P038",
+      "due": "2026-11-30",
+      "status": "In progress"
+     },
+     {
+      "action": "Write the INC-7027 candour letter personally",
+      "owner": "P030",
+      "due": "2026-11-25",
+      "status": "Open"
+     },
+     {
+      "action": "SafeTrack change request: candour letter date mandatory before closure",
+      "owner": "P039",
+      "due": "2026-12-04",
+      "status": "In progress"
+     },
+     {
+      "action": "Named deputies for the fail-safe log; repeat the log audit in December",
+      "owner": "P006",
+      "due": "2026-12-15",
+      "status": "Open"
+     },
+     {
+      "action": "Ask ClinicOne about an automatic 48-hour unreviewed-result flag",
+      "owner": "P030",
+      "due": "2026-11-27",
+      "status": "Open"
+     },
+     {
+      "action": "Swindon re-visit; make sure the DPO knows about recall data outside SmileTrack",
+      "owner": "P032",
+      "due": "2026-11-20",
+      "status": "Done"
+     },
+     {
+      "action": "Final medication safety review (INC-7096) to January committee",
+      "owner": "P038",
+      "due": "2027-01-13",
+      "status": "Open"
+     }
+    ]
+   },
+   {
+    "p": "Next meeting: 09/12/2026."
+   }
+  ],
+  "status": "Approved"
+ },
+ {
+  "id": "cg-medication-safety-review",
+  "type": "docx",
+  "title": "Time-Critical Medicines Safety Review (following INC-7096)",
+  "site": "clinical",
+  "library": "Incident Reviews",
+  "category": "Report",
+  "author": "P038",
+  "owner": "P038",
+  "created": "2026-10-20",
+  "modified": "2026-11-09",
+  "version": "0.4",
+  "status": "Draft",
+  "classification": "Confidential",
+  "review_date": "2027-01-13",
+  "summary": "DRAFT thematic review of time-critical medicines in all 14 care homes following the PSII into INC-7096 (Parkinson's medicine given two hours late at Hazelbrook House). Contains reviewer comments.",
+  "tags": [
+   "medication safety",
+   "time-critical medicines",
+   "Parkinson's",
+   "INC-7096",
+   "draft"
+  ],
+  "blocks": [
+   {
+    "callout": "DRAFT v0.4 for comment. Not for circulation outside the Quality & Safety Committee. Final version due to the January committee.",
+    "title": "Draft"
+   },
+   {
+    "h1": "1. Background"
+   },
+   {
+    "p": "On 11/06/2025 a resident at Hazelbrook House with Parkinson's disease received their levodopa-containing medicine two hours after the prescribed time (INC-7096, graded severe harm). The resident experienced significant rigidity and a swallowing difficulty that required a GP visit. A patient safety incident investigation (PSII) was completed on 01/09/2025 and the duty of candour letter was sent within 10 working days."
+   },
+   {
+    "p": "The PSII found that the medicines round started late because an agency nurse was unfamiliar with the unit and the eMAR did not flag the medicine as time-critical. This review asks whether the same conditions exist in our other homes.",
+    "comment": {
+     "by": "P035",
+     "text": "Please say 'the agency nurse had not been given a CareLedger login and was working from a paper MAR printout' - that's the real system issue and it's the same thing we found at Ashcombe."
+    }
+   },
+   {
+    "h1": "2. What we did"
+   },
+   {
+    "bullets": [
+     "Reviewed eMAR settings in CareLedger in all 14 homes",
+     "Audited 10 administrations of time-critical medicines per home (140 in total) against the prescribed time",
+     "Interviewed nurses in charge and two agency nurses",
+     "Reviewed medication error incidents in SafeTrack since December 2024"
+    ]
+   },
+   {
+    "table": {
+     "sql": "SELECT site_name AS Home, COUNT(*) AS 'Medication errors', SUM(harm_level IN ('Moderate harm','Severe harm','Death')) AS 'Moderate or worse', SUM(learning_theme='Agency staff induction') AS 'Agency induction theme' FROM clinical_incidents WHERE business='Care home' AND category='Medication error' GROUP BY site_name ORDER BY 2 DESC",
+     "caption": "Table 1. Medication error incidents by home since December 2024 (SafeTrack)"
+    }
+   },
+   {
+    "h1": "3. Findings"
+   },
+   {
+    "numbered": [
+     "127 of 140 audited doses (91%) were given within 30 minutes of the prescribed time. Of the 13 late doses, 9 were during rounds led by agency nurses.",
+     "Only 6 of 14 homes had switched on the 'time-critical' flag in CareLedger. The flag exists but is off by default.",
+     "Residents on time-critical medicines were not identified at handover in 5 homes.",
+     "Night-to-day handover overlaps with the 08:00 round in most homes, which delays it."
+    ],
+    "comment": [
+     {
+      "by": "P037",
+      "text": "Finding 1: is 91% good or bad? We need a benchmark or the committee will ask. The national audit tools usually use 'within 30 minutes' for Parkinson's - can we cite the standard we're measuring against?"
+     },
+     {
+      "by": "P007",
+      "text": "Agree with Paul. Also please don't present 127/140 as a hard number until the lead pharmacist has validated the audit sheets - two homes sent incomplete data."
+     }
+    ]
+   },
+   {
+    "h1": "4. Recommendations"
+   },
+   {
+    "table": {
+     "columns": [
+      "No.",
+      "Recommendation",
+      "Owner",
+      "By"
+     ],
+     "rows": [
+      [
+       "R1",
+       "Switch on the time-critical flag in CareLedger in every home",
+       "Director of Care Quality",
+       "31/12/2026"
+      ],
+      [
+       "R2",
+       "List residents on time-critical medicines on the handover sheet and the agency induction checklist",
+       "Home managers",
+       "31/12/2026"
+      ],
+      [
+       "R3",
+       "Agency nurses to have a CareLedger login before their first shift (no paper MAR printouts)",
+       "Director of Care Quality / IT",
+       "31/01/2027"
+      ],
+      [
+       "R4",
+       "Re-audit in all homes in April 2027",
+       "Lead pharmacist",
+       "30/04/2027"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "These recommendations are expected to reduce late doses by removing the dependence on an individual nurse's knowledge of the unit.",
+    "comment": {
+     "by": "P038",
+     "text": "Note to self: R3 overlaps with the Ashcombe recovery decision of 18/11 (pre-created CareLedger logins for agency staff). Cross-reference it rather than duplicate."
+    }
+   },
+   {
+    "h1": "5. Next steps"
+   },
+   {
+    "p": "Comments by 30/11/2026. Final version to the Quality & Safety Committee on 13/01/2027."
+   }
+  ]
+ },
+ {
+  "id": "cg-page-learning-bulletin",
+  "type": "page",
+  "site": "clinical",
+  "news": true,
+  "title": "Learning from incidents: November bulletin",
+  "author": "P038",
+  "created": "2026-11-20",
+  "summary": "Six duty of candour letters were never sent. Here's what went wrong, what we're changing in SafeTrack, and what every manager needs to do this month.",
+  "blocks": [
+   {
+    "p": "Every month we share one or two stories from SafeTrack so that a lesson learned in one home or clinic is learned everywhere. This month's main story is uncomfortable, and we want to be open about it."
+   },
+   {
+    "h2": "Six letters that were never sent"
+   },
+   {
+    "p": "When something goes wrong and a person suffers moderate harm or worse, we must apologise and write to them within 10 working days. Our November audit found that of {{fact:cg_candour_required}} incidents that needed a letter since December 2024, {{fact:cg_candour_on_time}} were on time, {{fact:cg_candour_late}} were late, and {{fact:cg_candour_missing}} were never sent at all."
+   },
+   {
+    "p": "In most cases a conversation probably happened. But the family never received the written apology and explanation they were entitled to, and we could not show CQC that we had met our duty."
+   },
+   {
+    "h2": "What we're changing"
+   },
+   {
+    "bullets": [
+     "From December, SafeTrack will not let you close a moderate-harm-or-worse incident without the candour letter date.",
+     "Managers leaving a post must hand over every open candour action in writing.",
+     "Teresa's team is reviewing all six cases and writing to the families this month."
+    ]
+   },
+   {
+    "h2": "Also this month: results fail-safe"
+   },
+   {
+    "p": "A raised PSA result at one of our clinics was not followed up for 19 days in August, during a clinic manager vacancy. The procedure was right, but it depended on one person. Every clinic now has a named deputy for the daily fail-safe log."
+   },
+   {
+    "h2": "What we ask of you"
+   },
+   {
+    "numbered": [
+     "Check your open incidents in SafeTrack today. Is the candour letter date filled in?",
+     "If not, talk to your line manager or Teresa's team this week.",
+     "Share this bulletin at your next team huddle."
+    ]
+   },
+   {
+    "quote": "Saying sorry quickly and in writing is part of good care, not a legal formality.",
+    "by": "Dr Ruth Adeyemi, Group Medical Director"
+   }
+  ]
+ },
+ {
+  "id": "cg-page-safetrack-howto",
+  "type": "page",
+  "site": "clinical",
+  "news": false,
+  "title": "How to report an incident in SafeTrack",
+  "author": "P039",
+  "created": "2026-06-02",
+  "summary": "A step-by-step guide for care, clinic and dental colleagues: what to report, how to grade harm, and what happens next.",
+  "blocks": [
+   {
+    "h2": "What to report"
+   },
+   {
+    "p": "Anything that did, or could have, caused harm to a resident, patient, visitor or colleague: falls, medication errors, unexplained injuries, pressure ulcers, results not followed up, records sent to the wrong person, equipment failures and near misses. If in doubt, report it."
+   },
+   {
+    "h2": "Step by step"
+   },
+   {
+    "numbered": [
+     "Make the person safe and get help first.",
+     "Open SafeTrack from the Tupa Hub (Apps > SafeTrack) or the tablet in the nurses' station.",
+     "Choose **New incident** and pick the category.",
+     "Describe what happened in plain words: what, when, where, who was involved. Facts, not opinions.",
+     "Grade the harm you can see now (No, Low, Moderate, Severe, Death). Your manager can change it later.",
+     "Tick **Safeguarding** if abuse or neglect could be involved, and tell your manager straight away.",
+     "Submit within 24 hours. You'll get a reference number (INC-xxxx)."
+    ]
+   },
+   {
+    "h2": "What happens next"
+   },
+   {
+    "table": {
+     "columns": [
+      "Harm",
+      "Response",
+      "Duty of candour?"
+     ],
+     "rows": [
+      [
+       "No or low harm",
+       "Local review by your manager",
+       "No (but be open anyway)"
+      ],
+      [
+       "Moderate or severe harm",
+       "After action review within 30 working days",
+       "Yes - apology and letter within 10 working days"
+      ],
+      [
+       "Death or a national priority",
+       "Possible PSII, decided by the Head of Patient Safety",
+       "Yes"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "Tips"
+   },
+   {
+    "bullets": [
+     "Never put residents' or patients' full names in the incident title. Use initials and the SafeTrack person record.",
+     "Attach photos only through SafeTrack, never by email or Teams.",
+     "Need help? Contact the Clinical Governance team (Liam Foster)."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cg-safetrack-export",
+  "type": "xlsx",
+  "title": "SafeTrack incident export - raw (care homes 2026)",
+  "site": "clinical",
+  "library": "Clinical Audit",
+  "category": "Data export",
+  "author": "P039",
+  "owner": "P039",
+  "created": "2026-11-25",
+  "modified": "2026-11-25",
+  "version": "1.0",
+  "classification": "Confidential",
+  "summary": "Raw SafeTrack export of 2026 care home incidents with typical export problems, for cleaning before the December thematic review.",
+  "tags": [
+   "SafeTrack",
+   "export",
+   "data cleaning"
+  ],
+  "sheets": [
+   {
+    "name": "Notes",
+    "text": [
+     "Raw export from SafeTrack (care homes, incidents dated 2026). Pulled 25/11/2026 by Liam Foster for the falls thematic review.",
+     "Known problems: date formats, text numbers, inconsistent category names and some duplicates from a sync fault. Clean before use."
+    ]
+   },
+   {
+    "name": "Export",
+    "messy": {
+     "rate": 0.07,
+     "duplicates": 0.03,
+     "skip_columns": [
+      "Incident ID"
+     ]
+    },
+    "sql": "SELECT incident_id AS 'Incident ID', site_name AS Home, incident_date AS 'Incident date', reported_date AS 'Reported date', category AS Category, harm_level AS Harm, psirf_response AS Response, duty_of_candour AS 'Candour (1=yes)', candour_letter_date AS 'Letter date', lead_reviewer AS 'Lead reviewer', days_open AS 'Days open', status AS Status, learning_theme AS 'Learning theme' FROM clinical_incidents WHERE business='Care home' AND incident_date>='2026-01-01' ORDER BY incident_date"
+   }
+  ],
+  "status": "Approved"
+ },
+ {
+  "id": "cg-harm-trend-chart",
+  "type": "image",
+  "title": "Moderate harm or worse incidents by quarter",
+  "site": "clinical",
+  "library": "Clinical Audit",
+  "category": "Chart",
+  "author": "P039",
+  "owner": "P039",
+  "created": "2026-10-06",
+  "modified": "2026-10-06",
+  "kind": "chart",
+  "format": "png",
+  "summary": "Chart of moderate-harm-or-worse incidents per quarter by business, used in the Q3 learning pack.",
+  "tags": [
+   "chart",
+   "harm",
+   "trend"
+  ],
+  "chart": {
+   "type": "column",
+   "title": "Moderate harm or worse, by quarter",
+   "sql": "SELECT substr(incident_date,1,4) || ' Q' || ((CAST(substr(incident_date,6,2) AS INTEGER)+2)/3) AS Quarter, SUM(business='Care home') AS 'Care homes', SUM(business='Clinic') AS Clinics, SUM(business='Dental centre') AS Dental FROM clinical_incidents WHERE harm_level IN ('Moderate harm','Severe harm','Death') GROUP BY 1 ORDER BY 1"
+  },
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "cg-final-responses",
+  "type": "series",
+  "site": "clinical",
+  "library": "Complaints & Patient Experience",
+  "folder": "Final responses/{{row.business}}",
+  "sql": "SELECT c.*, s.manager AS site_manager, s.town AS site_town,\n printf('%.2f', c.redress_gbp) AS redress_txt,\n CASE c.business WHEN 'Care homes' THEN 'Home Manager' WHEN 'Clinics' THEN 'Clinic Manager' ELSE 'Practice Manager' END AS signatory_title,\n CASE WHEN c.handler IN ('Home manager','Clinic manager','Practice manager') THEN (CASE c.business WHEN 'Care homes' THEN 'Home manager' WHEN 'Clinics' THEN 'Clinic manager' ELSE 'Practice manager' END) ELSE c.handler END AS handler_display,\n CASE c.outcome WHEN 'Upheld' THEN 'I have upheld your complaint.' WHEN 'Partially upheld' THEN 'I have partially upheld your complaint: some of the points you raised were justified and others were not, as I explain below.' ELSE 'Having looked carefully at everything, I have not upheld your complaint, for the reasons I explain below. I am sorry that this is not the answer you hoped for.' END AS outcome_text,\n CASE WHEN c.redress_gbp > 0 THEN (CASE WHEN c.category IN ('Billing','Fees & invoices','Report delay') THEN 'We will refund ' ELSE 'In recognition of the inconvenience and distress caused, we will make a goodwill payment of ' END) || '£' || printf('%.2f', c.redress_gbp) || '. This will be paid within 10 working days of this letter to the account or card you used, or by cheque if you prefer.' ELSE '' END AS redress_text,\n CASE c.category\n  WHEN 'Billing' THEN 'I reviewed your invoice, the booking record in ClinicOne and the authorisation details your insurer or employer provided. '\n  WHEN 'Treatment outcome' THEN 'Our Clinical Director reviewed your clinical records, radiographs and the treatment notes, and spoke to the dentist who treated you. '\n  WHEN 'Results follow-up' THEN 'Our Clinical Lead reviewed your health assessment report, the results and the notes of the clinician who reviewed them. '\n  WHEN 'Appointment cancelled' THEN 'I reviewed the booking history in ClinicOne, the rota for the day and the messages we sent you. '\n  WHEN 'Medication' THEN 'I reviewed the eMAR (electronic medicines record) in CareLedger for the dates you mentioned and spoke to the nurses on duty. '\n  WHEN 'Fees & invoices' THEN 'I reviewed the residency agreement, the fee notices sent and the dates they were sent. '\n  WHEN 'Communication with family' THEN 'I reviewed the care notes, the incident record in SafeTrack and the contact log for your family. '\n  WHEN 'Staff attitude' THEN 'I listened to the call recording where available and spoke to the colleague concerned and the practice team. '\n  WHEN 'NHS / private treatment confusion' THEN 'I reviewed your treatment plan, the consent and estimate you signed and our price list. '\n  WHEN 'Clinician manner' THEN 'Our Clinical Lead reviewed the consultation notes and spoke to the GP concerned. '\n  WHEN 'Report delay' THEN 'I reviewed the dates of your assessment, when the results arrived and when the report was issued. '\n  ELSE 'I reviewed the records relating to your complaint and spoke to the colleagues involved. ' END AS investigation_text,\n CASE c.root_cause\n  WHEN 'Process not followed' THEN 'We found that our own procedure was not followed on this occasion. The team has been reminded of it and the manager will check compliance for the next three months.'\n  WHEN 'System error' THEN 'We found that a system error contributed to what happened. We have reported it to the system supplier and put a manual check in place until it is fixed.'\n  WHEN 'Unclear communication' THEN 'We found that we did not explain things clearly enough. We are rewriting the information we give to patients and families on this point.'\n  WHEN 'Policy wording unclear' THEN 'We found that our written policy was not clear enough and could be read in more than one way. We are rewording it.'\n  WHEN 'Third-party provider error' THEN 'We found that an error by a third party we work with contributed to what happened. We have raised it formally with them.'\n  WHEN 'Staffing / capacity' THEN 'We found that staffing pressures on the day contributed to what happened. We have reviewed the rota arrangements.'\n  ELSE 'We did not find that we made an error, but we have shared your feedback with the team so that they understand how the experience felt for you.' END AS learning_text,\n CASE WHEN c.business='Care homes' THEN 'If you are not satisfied with this response, you can ask the **Local Government and Social Care Ombudsman (LGSCO)** to look at your complaint. The LGSCO is free and independent. You should normally contact them within 12 months of becoming aware of the matter. Website: www.lgo.org.uk; telephone 0300 061 0614.'\n      WHEN c.business='Clinics' THEN 'If you are not satisfied with this response, you can ask for a **stage 2 internal review** by writing to the Group Medical Director within 6 months. If you remain unhappy after that review, you can ask the **Independent Sector Complaints Adjudication Service (ISCAS)** for stage 3 independent external adjudication; Tupa Clinics & Diagnostics is a member of ISCAS. Website: www.iscas.org.uk.'\n      WHEN c.nhs_funded=1 THEN 'Because your treatment was provided under the NHS, if you are not satisfied with this response you can ask the **Parliamentary and Health Service Ombudsman (PHSO)** to review your complaint. You should normally do this within 12 months. Website: www.ombudsman.org.uk; telephone 0345 015 4033.'\n      ELSE 'Because your treatment was private, if you are not satisfied with this response you can contact the **Dental Complaints Service**, which is free and impartial and run by the General Dental Council. Website: www.dentalcomplaints.org.uk; telephone 020 8253 0800.' END AS route_text,\n CASE WHEN c.business='Care homes' THEN 'Local Government and Social Care Ombudsman' WHEN c.business='Clinics' THEN 'ISCAS (stage 3, after internal review)' WHEN c.nhs_funded=1 THEN 'Parliamentary and Health Service Ombudsman' ELSE 'Dental Complaints Service' END AS route_short,\n CAST(julianday(c.final_response_date)-julianday(c.received_date) AS INTEGER) AS days_taken\nFROM complaints c LEFT JOIN sites s ON s.site_id=c.site_id\nWHERE c.business!='Insurance' AND c.final_response_date >= '2026-09-21' ORDER BY c.final_response_date, c.complaint_id",
+  "filename": "Final response - {{row.complaint_id}} {{row.site_name}}",
+  "author": "P039",
+  "classification": "Confidential",
+  "category": "Letter",
+  "doc_type_label": "Complaint final response",
+  "tags": [
+   "complaint",
+   "final response",
+   "{{row.business}}",
+   "{{row.route_short}}"
+  ],
+  "template": {
+   "type": "docx",
+   "title": "Final response to your complaint - {{row.complaint_id}}",
+   "created": "{{row.final_response_date}}",
+   "modified": "{{row.final_response_date}}",
+   "version": "1.0",
+   "status": "Sent",
+   "doc_control": false,
+   "summary": "Final response to {{row.complainant_name}} ({{row.complainant_role}}) about {{row.category}} at {{row.site_name}}: {{row.outcome}}. External route: {{row.route_short}}.",
+   "blocks": [
+    {
+     "kv": [
+      [
+       "To",
+       "{{row.complainant_name}}"
+      ],
+      [
+       "Our reference",
+       "{{row.complaint_id}}"
+      ],
+      [
+       "Service",
+       "{{row.site_name}}, {{row.site_town}}"
+      ],
+      [
+       "Date received",
+       "{{row.received_date|date}}"
+      ],
+      [
+       "Date of this letter",
+       "{{row.final_response_date|date}}"
+      ]
+     ]
+    },
+    {
+     "p": "Dear {{row.complainant_name}},"
+    },
+    {
+     "p": "Thank you for contacting us on {{row.received_date|date}} about your experience at {{row.site_name}}. I am sorry that you needed to raise a complaint. This letter is our **final response**."
+    },
+    {
+     "h2": "Your complaint"
+    },
+    {
+     "p": "You told us: {{row.summary}}"
+    },
+    {
+     "h2": "What we looked at"
+    },
+    {
+     "p": "{{row.investigation_text}}Your complaint was handled by our {{row.handler_display}}."
+    },
+    {
+     "h2": "Our findings"
+    },
+    {
+     "p": "{{row.outcome_text}}"
+    },
+    {
+     "p": "{{row.learning_text}}"
+    },
+    {
+     "p": "{{row.redress_text}}"
+    },
+    {
+     "h2": "If you are still unhappy"
+    },
+    {
+     "p": "{{row.route_text}}"
+    },
+    {
+     "p": "If it would help to talk this through, please call me at {{row.site_name}} or reply to this letter."
+    },
+    {
+     "p": "Yours sincerely,"
+    },
+    {
+     "p": "**{{row.site_manager}}**, {{row.signatory_title}}, {{row.site_name}}"
+    },
+    {
+     "pagebreak": true
+    },
+    {
+     "h2": "INTERNAL - case closure record (do not send)"
+    },
+    {
+     "kv": [
+      [
+       "Complaint",
+       "{{row.complaint_id}} ({{row.business}})"
+      ],
+      [
+       "Channel",
+       "{{row.channel}}"
+      ],
+      [
+       "Category",
+       "{{row.category}}"
+      ],
+      [
+       "Complainant role",
+       "{{row.complainant_role}}"
+      ],
+      [
+       "Outcome",
+       "{{row.outcome}}"
+      ],
+      [
+       "Root cause",
+       "{{row.root_cause}}"
+      ],
+      [
+       "Redress (£)",
+       "{{row.redress_txt}}"
+      ],
+      [
+       "Days to final response",
+       "{{row.days_taken}}"
+      ],
+      [
+       "Within 8 weeks",
+       "{{row.within_8_weeks}}"
+      ],
+      [
+       "External route given",
+       "{{row.route_short}}"
+      ]
+     ]
+    },
+    {
+     "table": {
+      "sql": "SELECT complaint_id AS Complaint, received_date AS Received, category AS Category, outcome AS Outcome FROM complaints WHERE site_id='{{row.site_id}}' AND complaint_id!='{{row.complaint_id}}' AND received_date >= date('{{row.received_date}}','-365 day') AND received_date <= '{{row.received_date}}' ORDER BY received_date DESC",
+      "caption": "Other complaints about this site in the 12 months before this one"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": "cg-incident-reviews",
+  "type": "series",
+  "site": "clinical",
+  "library": "Incident Reviews",
+  "folder": "2026/{{row.business}}",
+  "sql": "SELECT i.*, CASE WHEN i.psirf_response LIKE 'Patient safety%' THEN 'Patient safety incident investigation (PSII) summary' ELSE 'After action review summary' END AS review_type,\n CASE WHEN i.candour_letter_date IS NULL THEN 'NOT SENT - no candour letter is recorded in SafeTrack. Escalate to the Head of Patient Safety & Safeguarding today; letter and apology for the delay to be sent.'\n      WHEN i.candour_within_10_working_days=1 THEN 'Complete - verbal apology given and letter sent on ' || strftime('%d/%m/%Y', i.candour_letter_date) || ', within 10 working days.'\n      ELSE 'Late - letter sent on ' || strftime('%d/%m/%Y', i.candour_letter_date) || ', outside 10 working days. Reason to be recorded.' END AS candour_text,\n CASE i.learning_theme\n  WHEN 'Agency staff induction' THEN 'Agency staff to complete the site induction checklist, including residents'' risks and care plans, before their first shift; CareLedger login issued in advance.'\n  WHEN 'Checking procedure skipped' THEN 'Reinstate the two-person check for this task; spot-check compliance weekly for 8 weeks and report at the managers'' meeting.'\n  WHEN 'Care plan not followed' THEN 'Review the care plan with the family; brief all shifts on the specific measures; record compliance on each shift for 4 weeks.'\n  WHEN 'Handover communication' THEN 'Use the structured SBAR handover sheet at every shift change; risks highlighted at the top of the sheet.'\n  WHEN 'Equipment availability' THEN 'Check and replace the equipment involved; add it to the weekly equipment check; escalate supplier delays to procurement.'\n  WHEN 'IT / system design' THEN 'Raise a change request with the system supplier; interim manual check introduced and briefed to all staff.'\n  WHEN 'Workload / staffing' THEN 'Review the dependency tool and staffing on the shift pattern involved; escalate unfilled shifts to the area manager by 14:00.'\n  ELSE 'Discuss with the person and family; update the risk assessment and care plan; share learning at the next team meeting.' END AS action_text,\n CASE i.business WHEN 'Care home' THEN 'Director of Care Quality' WHEN 'Clinic' THEN 'Clinical Lead, Health Clinics' ELSE 'Clinical Director, Tupa Dental' END AS accountable,\n CASE WHEN i.regulator_notified=1 THEN 'Yes' ELSE 'No' END AS reg_txt, CASE WHEN i.safeguarding_referral=1 THEN 'Yes' ELSE 'No' END AS sg_txt,\n COALESCE(strftime('%d/%m/%Y', i.closed_date), 'Open') AS closed_txt\nFROM clinical_incidents i WHERE i.harm_level IN ('Moderate harm','Severe harm','Death') AND i.incident_date >= '2026-01-01' ORDER BY i.incident_date",
+  "filename": "{{row.incident_id}} {{row.review_type}} - {{row.site_name}}",
+  "author": "P038",
+  "classification": "Confidential",
+  "category": "Incident review",
+  "doc_type_label": "PSIRF review summary",
+  "tags": [
+   "PSIRF",
+   "incident review",
+   "{{row.category}}",
+   "{{row.harm_level}}"
+  ],
+  "template": {
+   "type": "docx",
+   "title": "{{row.review_type}}: {{row.incident_id}} {{row.category}} at {{row.site_name}}",
+   "created": "{{row.reported_date}}",
+   "modified": "{{row.reported_date}}",
+   "version": "1.0",
+   "status": "{{row.status}}",
+   "summary": "{{row.review_type}} for {{row.incident_id}}: {{row.category}} ({{row.harm_level}}) at {{row.site_name}} on {{row.incident_date|date}}. Candour: {{row.candour_text}}",
+   "blocks": [
+    {
+     "kv": [
+      [
+       "Incident",
+       "{{row.incident_id}}"
+      ],
+      [
+       "Site",
+       "{{row.site_name}} ({{row.business}})"
+      ],
+      [
+       "Date of incident",
+       "{{row.incident_date|date}}"
+      ],
+      [
+       "Reported",
+       "{{row.reported_date|date}}"
+      ],
+      [
+       "Category",
+       "{{row.category}}"
+      ],
+      [
+       "Harm",
+       "{{row.harm_level}}"
+      ],
+      [
+       "PSIRF response",
+       "{{row.psirf_response}}"
+      ],
+      [
+       "Lead reviewer",
+       "{{row.lead_reviewer}}"
+      ],
+      [
+       "Regulator notified",
+       "{{row.reg_txt}}"
+      ],
+      [
+       "Safeguarding referral",
+       "{{row.sg_txt}}"
+      ],
+      [
+       "Status",
+       "{{row.status}} (closed {{row.closed_txt}})"
+      ]
+     ]
+    },
+    {
+     "h1": "1. What happened"
+    },
+    {
+     "p": "{{row.description}} The incident was reported in SafeTrack on {{row.reported_date|date}} and graded **{{row.harm_level}}**, so the statutory duty of candour applies."
+    },
+    {
+     "h1": "2. Duty of candour"
+    },
+    {
+     "p": "{{row.candour_text}}"
+    },
+    {
+     "h1": "3. What we learned"
+    },
+    {
+     "p": "The review team used the PSIRF systems approach (SEIPS) and spoke to the staff involved and the person or their family. The main contributory factor identified was: **{{row.learning_theme}}**."
+    },
+    {
+     "h1": "4. Actions"
+    },
+    {
+     "table": {
+      "columns": [
+       "Action",
+       "Accountable",
+       "Status"
+      ],
+      "rows": [
+       [
+        "{{row.action_text}}",
+        "{{row.accountable}}",
+        "{{row.status}}"
+       ],
+       [
+        "Share learning in the monthly bulletin and at the site team meeting",
+        "Head of Patient Safety & Safeguarding",
+        "Planned"
+       ]
+      ]
+     }
+    },
+    {
+     "h1": "5. Related incidents at this site"
+    },
+    {
+     "table": {
+      "sql": "SELECT incident_id AS Incident, incident_date AS Date, category AS Category, harm_level AS Harm, status AS Status FROM clinical_incidents WHERE site_id='{{row.site_id}}' AND incident_id!='{{row.incident_id}}' AND incident_date BETWEEN date('{{row.incident_date}}','-180 day') AND '{{row.incident_date}}' ORDER BY incident_date DESC",
+      "caption": "Incidents at the same site in the 180 days before this one"
+     }
+    },
+    {
+     "p": "Reviewed by {{row.lead_reviewer}}. Signed off by the Head of Patient Safety & Safeguarding."
+    }
+   ]
+  }
+ }
+]

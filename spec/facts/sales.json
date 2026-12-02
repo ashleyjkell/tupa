@@ -1,0 +1,125 @@
+[
+ {
+  "id": "sal_hb_lives",
+  "category": "Corporate sales",
+  "question": "How many lives does the Harbourline Bank scheme cover?",
+  "sql": "SELECT lives FROM corporate_schemes WHERE scheme_id='CS0001'",
+  "format": "int",
+  "sources": [
+   "corporate_schemes",
+   "sal-harbourline-proposal-v2"
+  ]
+ },
+ {
+  "id": "sal_hb_loss_ratio",
+  "category": "Corporate sales",
+  "question": "What is Harbourline Bank's loss ratio?",
+  "sql": "SELECT loss_ratio FROM corporate_schemes WHERE scheme_id='CS0001'",
+  "format": "num",
+  "sources": [
+   "corporate_schemes",
+   "uw-harbourline-experience"
+  ]
+ },
+ {
+  "id": "sal_hb_rate_v1",
+  "category": "Corporate sales",
+  "question": "What increase did pricing propose for Harbourline with no benefit change?",
+  "sql": "SELECT proposed_rate_change_pct/100.0 FROM corporate_schemes WHERE scheme_id='CS0001'",
+  "format": "pct",
+  "sources": [
+   "sal-harbourline-proposal-v1"
+  ]
+ },
+ {
+  "id": "sal_hb_rate_v2",
+  "category": "Corporate sales",
+  "question": "What increase does the final Harbourline proposal (v2) recommend, and with which changes?",
+  "answer": "+12.4% (Option B): a £250 excess and Guided Pathway as the default for outpatient referrals with opt-out; oncology cover unchanged; a digital-first mental health pathway offered as an option only",
+  "sources": [
+   "sal-harbourline-proposal-v2"
+  ]
+ },
+ {
+  "id": "sal_hb_premium",
+  "category": "Corporate sales",
+  "question": "What is Harbourline Bank's annual contribution for 2026?",
+  "sql": "SELECT annual_premium_gbp FROM corporate_schemes WHERE scheme_id='CS0001'",
+  "format": "gbp",
+  "sources": [
+   "corporate_schemes"
+  ]
+ },
+ {
+  "id": "sal_renewal_summaries",
+  "category": "Corporate sales",
+  "question": "How many schemes renew on 01/01/2027 or 01/02/2027?",
+  "sql": "SELECT COUNT(*) FROM corporate_schemes WHERE renewal_date IN ('2027-01-01','2027-02-01')",
+  "format": "int",
+  "sources": [
+   "sal-renewal-summaries"
+  ]
+ },
+ {
+  "id": "sal_jan_premium_high_risk",
+  "category": "Corporate sales",
+  "question": "How much premium renewing on 01/01/2027 is at high retention risk?",
+  "sql": "SELECT premium_at_high_risk_gbp FROM renewal_pipeline WHERE renewal_date='2027-01-01'",
+  "format": "gbp",
+  "sources": [
+   "renewal_pipeline",
+   "sal-renewal-pipeline"
+  ]
+ },
+ {
+  "id": "sal_jan_avg_rate",
+  "category": "Corporate sales",
+  "question": "What is the average proposed rate change for January 2027 renewals?",
+  "sql": "SELECT avg_rate_change_pct/100.0 FROM renewal_pipeline WHERE renewal_date='2027-01-01'",
+  "format": "pct",
+  "sources": [
+   "renewal_pipeline"
+  ]
+ },
+ {
+  "id": "sal_high_risk_to_may",
+  "category": "Corporate sales",
+  "question": "How many schemes renewing December 2026 to May 2027 are high retention risk?",
+  "sql": "SELECT SUM(high_risk_schemes) FROM renewal_pipeline",
+  "format": "int",
+  "sources": [
+   "renewal_pipeline",
+   "sal-renewal-pipeline"
+  ]
+ },
+ {
+  "id": "sal_kestrelway_lr",
+  "category": "Corporate sales",
+  "question": "What is Kestrelway Logistics' loss ratio?",
+  "sql": "SELECT loss_ratio FROM corporate_schemes WHERE scheme_id='CS0006'",
+  "format": "num",
+  "sources": [
+   "sal-kestrelway-account-plan"
+  ]
+ },
+ {
+  "id": "sal_suppression_rule",
+  "category": "Data protection",
+  "question": "What is the small numbers rule for corporate MI packs?",
+  "answer": "Any cell representing fewer than 5 members is shown as '<5' with no cost; no member-level data or large-claimant lists",
+  "sources": [
+   "sal-mi-pack-template"
+  ]
+ },
+ {
+  "id": "sal_r1_rows",
+  "category": "Data protection",
+  "question": "How many named Harbourline members' records are in the member-level extract saved in Broker Packs (planted risk R1)?",
+  "sql": "SELECT COUNT(*) FROM pre_authorisations WHERE scheme_id='CS0001'",
+  "format": "int",
+  "sources": [
+   "sal-harbourline-member-extract"
+  ],
+  "notes": "Names, DOB, postcode, specialty and treatment, saved in a folder shared with the broker's guest accounts, labelled Internal."
+ }
+]

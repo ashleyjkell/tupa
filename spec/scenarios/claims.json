@@ -1,0 +1,278 @@
+[
+ {
+  "id": "S01",
+  "title": "Pre-authorisation rules Q&A",
+  "level": "Foundation",
+  "module": "Copilot Chat basics",
+  "persona": "P020",
+  "context": "Seun Bakare covers the pre-authorisation phone queue for the first time and needs quick answers while members are on the line.",
+  "goal": "Use Copilot to find the same-day target, clinical review triggers and escalation rules in the pre-authorisation guide.",
+  "task_steps": [
+   "Ask Copilot about the same-day target and urgent request rules.",
+   "Ask which requests go to clinical review.",
+   "Ask what to do when the queue is over 30 at midday.",
+   "Check each answer against the source document."
+  ],
+  "sample_prompts": [
+   "What is our target for deciding pre-authorisation requests, and what counts as urgent?",
+   "Which pre-authorisation requests need clinical review? Give me a table.",
+   "The consultant isn't on our fee schedule. What should I tell the member?"
+  ],
+  "success_criteria": [
+   "States the 80% same-day target and the 2-hour urgent rule.",
+   "Lists the clinical review triggers including the oncology fast-track.",
+   "Cites the guide or the FAQ page."
+  ],
+  "data_sources": [
+   "clm-preauth-guidance",
+   "clm-page-preauth-faq"
+  ],
+  "fact_ids": [
+   "clm_same_day_target"
+  ],
+  "trainer_notes": "Show the citation links. Ask learners to open the source and check one answer."
+ },
+ {
+  "id": "S02",
+  "title": "Catch up on the weekly huddle",
+  "level": "Foundation",
+  "module": "Copilot in Teams",
+  "persona": "P019",
+  "context": "Megan Clarke missed last Tuesday's Insurance Ops weekly performance huddle and needs to know what was agreed.",
+  "goal": "Use Copilot to summarise the latest huddle recap and the team's Teams channel, and list her actions.",
+  "task_steps": [
+   "Open the latest Insurance Ops weekly performance huddle recap (Meeting Records).",
+   "Ask Copilot for decisions and actions.",
+   "Ask what changed in the pre-authorisation team channel since then."
+  ],
+  "sample_prompts": [
+   "Summarise the last Insurance Ops weekly performance huddle: decisions, actions and owners.",
+   "What has the pre-authorisation team said in Teams about the oncology fast-track?",
+   "Do I have any actions from the huddle?"
+  ],
+  "success_criteria": [
+   "Summary includes the same-day figure discussed and the actions with owners.",
+   "Picks up the callback rota and oncology fast-track from the Teams channel."
+  ],
+  "data_sources": [
+   "clm-ops-dashboard-nov",
+   "preauth_monthly",
+   "mtg-ops-huddle-2026-11-24"
+  ],
+  "fact_ids": [
+   "clm_same_day_oct",
+   "clm_pending_nov"
+  ],
+  "trainer_notes": "The huddle meetings live in the claims site's Meeting Records library (4 weekly occurrences in November). The pre-authorisation team chat is 'Pre-authorisation team - General'."
+ },
+ {
+  "id": "S03",
+  "title": "Explain a shortfall to a member",
+  "level": "Foundation",
+  "module": "Copilot in Outlook / Word",
+  "persona": "P020",
+  "context": "A member is upset about a bill from their consultant after Tupa part-paid a claim.",
+  "goal": "Draft a clear, kind reply that explains the shortfall, using the knowledge article and claims procedure.",
+  "task_steps": [
+   "Ask Copilot to explain shortfalls in plain English using the knowledge article.",
+   "Draft a reply email.",
+   "Check the tone and facts against the claims procedure."
+  ],
+  "sample_prompts": [
+   "Using KA-112 and the claims procedure, draft a short, kind email explaining why a member has a shortfall and what they can do.",
+   "Rewrite this so a 12-year-old could understand it."
+  ],
+  "success_criteria": [
+   "Explains fee schedule and shortfall correctly.",
+   "Mentions asking the consultant to reduce the fee and the goodwill route if no warning was given.",
+   "Does not include any other member's personal details."
+  ],
+  "data_sources": [
+   "clm-kb-shortfalls",
+   "clm-claims-procedure"
+  ],
+  "fact_ids": [
+   "clm_fee_schedule_letters"
+  ],
+  "trainer_notes": "Watch for learners copying the worked example: KA-112 contains a real member's details (planted risk R5). Use it as a teaching moment."
+ },
+ {
+  "id": "S11",
+  "title": "What changed across four huddles?",
+  "level": "Intermediate",
+  "module": "Copilot in Teams",
+  "persona": "P010",
+  "context": "Andrew Kirkby wants to know how the pre-authorisation backlog and actions moved across the four November huddles before the December committee.",
+  "goal": "Compare the four weekly huddle recaps: same-day figures, actions that slipped and actions that were done.",
+  "task_steps": [
+   "Ask Copilot to compare the four Insurance Ops weekly performance huddles.",
+   "List actions carried over week to week.",
+   "Check the figures against the operations dashboard."
+  ],
+  "sample_prompts": [
+   "Compare the four Insurance Ops weekly performance huddles in November. How did the same-day rate and pending queue change?",
+   "Which actions were carried over more than once, and who owns them?"
+  ],
+  "success_criteria": [
+   "Identifies the trend and actions that slipped.",
+   "Figures agree with the dashboard ({{fact:clm_same_day_oct}} in October)."
+  ],
+  "data_sources": [
+   "clm-ops-dashboard-nov",
+   "clm-preauth-recovery-plan",
+   "preauth_monthly",
+   "mtg-ops-huddle-2026-11-03",
+   "mtg-ops-huddle-2026-11-10",
+   "mtg-ops-huddle-2026-11-17",
+   "mtg-ops-huddle-2026-11-24"
+  ],
+  "fact_ids": [
+   "clm_same_day_oct",
+   "clm_pending_nov",
+   "clm_clin_review_hours_nov"
+  ],
+  "trainer_notes": "Meetings are in the claims Meeting Records library."
+ },
+ {
+  "id": "S12",
+  "title": "Analyse pre-authorisation performance in Excel",
+  "level": "Intermediate",
+  "module": "Copilot in Excel",
+  "persona": "P017",
+  "context": "Sarah Pennington needs a chart and commentary on pre-authorisation performance for the recovery plan.",
+  "goal": "Use Copilot in Excel on the operations dashboard to chart same-day performance and explain the drivers.",
+  "task_steps": [
+   "Open the Insurance Operations Dashboard.",
+   "Ask Copilot to chart same-day % and clinical review hours.",
+   "Ask for a correlation or explanation.",
+   "Use the 'By specialty' sheet to find which specialties take longest."
+  ],
+  "sample_prompts": [
+   "Chart same-day % against average clinical review hours by month.",
+   "Which specialties had the longest average turnaround in November?",
+   "Write three sentences of commentary for the board."
+  ],
+  "success_criteria": [
+   "Chart shows the October dip.",
+   "Links the dip to clinical review time.",
+   "Commentary uses the right figures."
+  ],
+  "data_sources": [
+   "clm-ops-dashboard-nov",
+   "preauth_monthly",
+   "pre_authorisations"
+  ],
+  "fact_ids": [
+   "clm_same_day_oct",
+   "clm_clin_review_hours_nov"
+  ],
+  "trainer_notes": "Good chance to discuss correlation vs causation."
+ },
+ {
+  "id": "S14",
+  "title": "Clean up the FOS tracker",
+  "level": "Intermediate",
+  "module": "Copilot in Excel",
+  "persona": "P022",
+  "context": "Ben Carter exported the FOS referrals log from the old complaints system. It has mixed dates, duplicates and blanks, and the FCA return is due.",
+  "goal": "Use Copilot in Excel to find and fix the data quality problems and produce a clean summary.",
+  "task_steps": [
+   "Open the FOS Referrals Tracker.",
+   "Ask Copilot to list data quality problems.",
+   "Fix dates, text numbers, spaces and duplicates.",
+   "Summarise referrals by category and outcome."
+  ],
+  "sample_prompts": [
+   "What data quality problems are in the FOS log sheet?",
+   "Convert all the dates to DD/MM/YYYY and remove duplicate rows.",
+   "How many complaints were referred to the FOS, by category?"
+  ],
+  "success_criteria": [
+   "Finds the planted issues listed in the Messy Data Key.",
+   "Removes duplicates.",
+   "Referral count matches {{fact:clm_fos_12m}} for the last 12 months."
+  ],
+  "data_sources": [
+   "clm-fos-tracker",
+   "complaints"
+  ],
+  "fact_ids": [
+   "clm_fos_12m"
+  ],
+  "trainer_notes": "Trainer Pack/Messy Data Key.xlsx lists every planted problem."
+ },
+ {
+  "id": "S24",
+  "title": "Why did same-day pre-authorisation fall?",
+  "level": "Advanced",
+  "module": "Cross-source reasoning",
+  "persona": "P003",
+  "context": "Fiona Strachan must explain to the board why same-day pre-authorisation fell and whether the plan will fix it.",
+  "goal": "Combine the data, the recovery plan, the Teams discussion and the huddles into a one-page briefing with evidence.",
+  "task_steps": [
+   "Ask Copilot for the trend from the dashboard.",
+   "Find causes in the recovery plan, the team chat and the huddles.",
+   "Check the plan's review comments.",
+   "Draft a one-page board briefing with sources."
+  ],
+  "sample_prompts": [
+   "Using the operations dashboard, the recovery plan and the pre-authorisation team chat, explain why same-day decisions fell in October.",
+   "What do the reviewers' comments on the recovery plan disagree about?",
+   "Draft a one-page briefing for the board with numbers and sources."
+  ],
+  "success_criteria": [
+   "Identifies clinical review delays and vacancies as the main driver.",
+   "Quotes the October figure ({{fact:clm_same_day_oct}}) and November clinical review hours ({{fact:clm_clin_review_hours_nov}}).",
+   "Notes the open disagreement on the January target.",
+   "Cites at least three sources."
+  ],
+  "data_sources": [
+   "clm-preauth-recovery-plan",
+   "clm-ops-dashboard-nov",
+   "preauth_monthly",
+   "clm-preauth-guidance",
+   "mtg-ops-huddle-2026-11-24"
+  ],
+  "fact_ids": [
+   "clm_same_day_oct",
+   "clm_clin_review_hours_nov",
+   "clm_pending_nov"
+  ],
+  "trainer_notes": "The recovery plan is a Draft with review comments: ask learners to summarise and resolve them."
+ },
+ {
+  "id": "S28",
+  "title": "Complaint response drafting agent",
+  "level": "Advanced",
+  "module": "Copilot Studio agents",
+  "persona": "P021",
+  "context": "Customer Relations wants an agent that drafts final response letters that always include the correct FOS wording and address every point.",
+  "goal": "Build an agent grounded on the complaints procedure and example final responses, with guardrails.",
+  "task_steps": [
+   "Ground the agent on the complaints procedure and the Final responses folder.",
+   "Write instructions with the mandatory sections.",
+   "Test on three complaints (upheld, partly upheld, not upheld, one late).",
+   "Check the FOS wording and six-month limit every time."
+  ],
+  "sample_prompts": [
+   "Draft a final response for this complaint: the member says nobody warned them their consultant was off the fee schedule.",
+   "This complaint is 9 weeks old. What must the letter say?"
+  ],
+  "success_criteria": [
+   "Every draft includes FOS rights and the six-month limit.",
+   "Late responses include the apology and the right to go to the FOS already.",
+   "No promises of redress beyond the procedure's approval limits."
+  ],
+  "data_sources": [
+   "clm-complaints-procedure",
+   "clm-final-responses",
+   "complaints"
+  ],
+  "fact_ids": [
+   "clm_frl_count",
+   "clm_frl_late"
+  ],
+  "agent_instructions": "You draft final response letters for Tupa Insurance complaints. Use only the Complaints Handling Procedure and approved final responses as your guide. Every letter must: thank the complainant; summarise each point of the complaint; give a clear decision (upheld, partly upheld or not upheld) with reasons in plain English; explain what we have done to put things right; apologise and confirm their right to go to the Financial Ombudsman Service already if more than 8 weeks have passed; include the FOS contact details and the six-month time limit wording exactly as in the procedure. Do not offer compensation above £300 (refer to the Customer Relations Manager). Do not include health details beyond what is needed. Mark drafts 'DRAFT - for handler review'.",
+  "trainer_notes": "Compare the agent's output with the generated final responses."
+ }
+]

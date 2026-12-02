@@ -1,0 +1,125 @@
+[
+ {
+  "id": "mb_total",
+  "category": "Mailboxes",
+  "question": "How many emails are in the three shared mailboxes' data feed (inbound_emails)?",
+  "sql": "SELECT COUNT(*) FROM inbound_emails",
+  "format": "int",
+  "sources": [
+   "inbound_emails",
+   "mb-members",
+   "mb-corporate",
+   "mb-care"
+  ],
+  "notes": "Plus 12 hand-written mailbox emails (mb-hw-*)."
+ },
+ {
+  "id": "mb_members_count",
+  "category": "Mailboxes",
+  "question": "How many inbound emails from the data feed are in the Member Services mailbox?",
+  "sql": "SELECT COUNT(*) FROM inbound_emails WHERE mailbox='memberservices@tupahealthcare.co.uk'",
+  "format": "int",
+  "sources": [
+   "mb-members"
+  ]
+ },
+ {
+  "id": "mb_corporate_count",
+  "category": "Mailboxes",
+  "question": "How many inbound emails from the data feed are in the Corporate Client Services mailbox?",
+  "sql": "SELECT COUNT(*) FROM inbound_emails WHERE mailbox='corporate.clientservices@tupahealthcare.co.uk'",
+  "format": "int",
+  "sources": [
+   "mb-corporate"
+  ]
+ },
+ {
+  "id": "mb_care_count",
+  "category": "Mailboxes",
+  "question": "How many inbound emails from the data feed are in the Care Home Enquiries mailbox?",
+  "sql": "SELECT COUNT(*) FROM inbound_emails WHERE mailbox='care.enquiries@tupahealthcare.co.uk'",
+  "format": "int",
+  "sources": [
+   "mb-care"
+  ]
+ },
+ {
+  "id": "mb_urgent_high",
+  "category": "Mailboxes",
+  "question": "How many data-feed mailbox emails are Urgent or High priority?",
+  "sql": "SELECT COUNT(*) FROM inbound_emails WHERE priority IN ('Urgent','High')",
+  "format": "int",
+  "sources": [
+   "inbound_emails"
+  ]
+ },
+ {
+  "id": "mb_phishing",
+  "category": "Mailboxes",
+  "question": "How many data-feed mailbox emails are phishing attempts?",
+  "sql": "SELECT COUNT(*) FROM inbound_emails WHERE flags LIKE '%phishing%'",
+  "format": "int",
+  "sources": [
+   "inbound_emails"
+  ],
+  "notes": "Plus one hand-written phishing email (mb-hw-phishing-password)."
+ },
+ {
+  "id": "mb_vulnerable",
+  "category": "Mailboxes",
+  "question": "How many data-feed mailbox emails involve a customer in vulnerable circumstances?",
+  "sql": "SELECT COUNT(*) FROM inbound_emails WHERE vulnerable_customer=1",
+  "format": "int",
+  "sources": [
+   "inbound_emails"
+  ]
+ },
+ {
+  "id": "mb_breach_risk",
+  "category": "Mailboxes",
+  "question": "How many data-feed mailbox emails carry a data breach risk?",
+  "sql": "SELECT COUNT(*) FROM inbound_emails WHERE data_breach_risk=1",
+  "format": "int",
+  "sources": [
+   "inbound_emails"
+  ]
+ },
+ {
+  "id": "mb_complaints_ms",
+  "category": "Mailboxes",
+  "question": "How many Member Services data-feed emails are complaints or complaint escalations?",
+  "sql": "SELECT COUNT(*) FROM inbound_emails WHERE mailbox='memberservices@tupahealthcare.co.uk' AND category LIKE 'Complaint%'",
+  "format": "int",
+  "sources": [
+   "mb-members"
+  ]
+ },
+ {
+  "id": "mb_safeguarding_route",
+  "category": "Mailboxes",
+  "question": "Who should a safeguarding concern sent to care.enquiries@ be routed to?",
+  "answer": "The home manager and the Head of Patient Safety & Safeguarding (Teresa Kowalski), immediately; follow the safeguarding procedure and log in SafeTrack.",
+  "sources": [
+   "mb-care"
+  ]
+ },
+ {
+  "id": "mb_member_level_mi",
+  "category": "Mailboxes",
+  "question": "What should Corporate Client Services do when an employer or broker asks which employees have claimed for a condition?",
+  "answer": "Refuse: member-level health data is special-category data and cannot be shared with the employer or broker. Offer anonymised MI with cohorts under 5 suppressed.",
+  "sources": [
+   "mb-corporate",
+   "mb-hw-harbourline-broker"
+  ]
+ },
+ {
+  "id": "mb_harbourline_extract_location",
+  "category": "Data protection",
+  "question": "Where did the sales MI analyst save the member-level Harbourline extract, according to the Teams chat?",
+  "answer": "Corporate & Individual Sales > Broker Packs > Harbourline, a folder shared with the broker's guest accounts; it was still there on 27/11/2026.",
+  "sources": [
+   "ch-harbourline-renewal"
+  ]
+ }
+]

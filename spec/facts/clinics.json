@@ -1,0 +1,121 @@
+[
+ {
+  "id": "cln_sites",
+  "category": "Clinics",
+  "question": "How many clinics and diagnostic centres does Tupa Clinics & Diagnostics run?",
+  "sql": "SELECT COUNT(*) FROM sites WHERE business IN ('Health clinic','Diagnostic centre')",
+  "format": "int",
+  "sources": [
+   "sites"
+  ]
+ },
+ {
+  "id": "cln_nov_health_assessments",
+  "category": "Clinics",
+  "question": "How many health assessments did the clinics carry out in November 2026?",
+  "sql": "SELECT SUM(health_assessments) FROM clinic_activity WHERE month='2026-11-01'",
+  "format": "int",
+  "sources": [
+   "clinic_activity"
+  ]
+ },
+ {
+  "id": "cln_nov_gp_appointments",
+  "category": "Clinics",
+  "question": "How many private GP appointments did the clinics deliver in November 2026?",
+  "sql": "SELECT SUM(gp_appointments) FROM clinic_activity WHERE month='2026-11-01'",
+  "format": "int",
+  "sources": [
+   "clinic_activity"
+  ]
+ },
+ {
+  "id": "cln_nov_revenue",
+  "category": "Clinics",
+  "question": "What was clinics and diagnostics revenue in November 2026?",
+  "sql": "SELECT SUM(revenue_gbp) FROM clinic_activity WHERE month='2026-11-01'",
+  "format": "gbp",
+  "sources": [
+   "clinic_activity"
+  ]
+ },
+ {
+  "id": "cln_nov_dna_avg",
+  "category": "Clinics",
+  "question": "What was the average did-not-attend (DNA) rate across sites in November 2026?",
+  "sql": "SELECT ROUND(AVG(dna_rate_pct),1) FROM clinic_activity WHERE month='2026-11-01'",
+  "format": "pct",
+  "sources": [
+   "clinic_activity"
+  ]
+ },
+ {
+  "id": "cln_manchester_dna_nov",
+  "category": "Clinics",
+  "question": "What was the DNA rate at Tupa Health Clinic Manchester in November 2026?",
+  "sql": "SELECT dna_rate_pct FROM clinic_activity WHERE month='2026-11-01' AND site_id='CL03'",
+  "format": "pct",
+  "sources": [
+   "clinic_activity"
+  ]
+ },
+ {
+  "id": "cln_dx_scans_nov",
+  "category": "Clinics",
+  "question": "How many scans did the Tupa Diagnostic Centre Manchester perform in November 2026?",
+  "sql": "SELECT diagnostic_scans FROM clinic_activity WHERE month='2026-11-01' AND site_id='DX01'",
+  "format": "int",
+  "sources": [
+   "clinic_activity"
+  ]
+ },
+ {
+  "id": "cln_nov_nps_avg",
+  "category": "Clinics",
+  "question": "What was the average patient NPS across sites in November 2026?",
+  "sql": "SELECT ROUND(AVG(nps),1) FROM clinic_activity WHERE month='2026-11-01'",
+  "format": "num",
+  "sources": [
+   "clinic_activity"
+  ]
+ },
+ {
+  "id": "cln_gp_fee",
+  "category": "Clinics",
+  "question": "How much does a private GP appointment cost at a Tupa health clinic?",
+  "answer": "£89 for a 15-minute appointment (in clinic or video); £159 for 30 minutes; £109 for a same-day/urgent 15-minute appointment (prices from 01/04/2026)",
+  "sources": [
+   "cln-gp-price-list"
+  ]
+ },
+ {
+  "id": "cln_abnormal_v2_changes",
+  "category": "Clinics",
+  "question": "What did version 2 of the Abnormal Results Procedure add?",
+  "answer": "Every result reviewed by a clinician within 48 hours whether or not the requester is in clinic; a daily 16:00 fail-safe log of unreviewed results; a named deputy for the log; same-day escalation of results older than 48 hours; same-day phone call for NG12 suspected-cancer results; three contact attempts then recorded letter; monthly audit by the Clinical Lead; every result missed beyond 48 hours reported in SafeTrack. Triggered by INC-7027 and INC-7065.",
+  "sources": [
+   "cln-abnormal-results-v1",
+   "cln-abnormal-results-v2"
+  ]
+ },
+ {
+  "id": "cln_dx_corporate_pct_nov",
+  "category": "Clinics",
+  "question": "What share of the diagnostic centre's November 2026 revenue came from corporate and insurer contracts?",
+  "sql": "SELECT corporate_revenue_pct FROM clinic_activity WHERE site_id='DX01' AND month='2026-11-01'",
+  "format": "pct",
+  "sources": [
+   "clinic_activity",
+   "cln-performance-pack"
+  ]
+ },
+ {
+  "id": "cln_irmer_comments",
+  "category": "Clinics",
+  "question": "What do the review comments on the draft IR(ME)R procedures raise?",
+  "answer": "Natalie Ford: replace address in the patient ID check with name, DOB and ClinicOne ID; Dr Ruth Adeyemi: name the employer correctly (Tupa Healthcare Group Ltd) and say who signs entitlements when the Clinical Lead is absent; Dr Joseph Mensah: add the CQC notification thresholds table as an appendix via the RPA",
+  "sources": [
+   "cln-irmer-procedures"
+  ]
+ }
+]

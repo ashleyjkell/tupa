@@ -1,0 +1,72 @@
+[
+ {
+  "id": "SA-29",
+  "title": "Explain the claims reconciliation differences",
+  "level": "Intermediate",
+  "module": "Copilot in Excel",
+  "persona": "P041",
+  "context": "Arjun Patel must explain to the CFO why Halcyon and the ledger don't agree for some months before the forecast is finalised.",
+  "goal": "Use Copilot in Excel to summarise the reconciliation, explain each difference and check the draft forecast commentary.",
+  "task_steps": [
+   "Open the claims cost reconciliation.",
+   "Ask Copilot which months don't reconcile and why.",
+   "Check the November cut-off amount against the 'By decision' sheet.",
+   "Open the draft forecast commentary and answer the Financial Controller's comment."
+  ],
+  "sample_prompts": [
+   "Which months in the reconciliation have differences and what explains each one?",
+   "Total the differences and tell me which must be cleared before year end.",
+   "Summarise the review comments on the Q4 forecast commentary and suggest how to resolve each one."
+  ],
+  "success_criteria": [
+   "Identifies July, September and November differences with reasons.",
+   "November cut-off amount matches {{fact:fin_recon_nov_diff}}.",
+   "Lists the three review comments, including the warning about the absence workbook."
+  ],
+  "data_sources": [
+   "fin-claims-cost-recon-nov",
+   "fin-forecast-commentary-draft",
+   "claims_monthly"
+  ],
+  "fact_ids": [
+   "fin_recon_nov_diff",
+   "fin_recon_total_paid"
+  ],
+  "trainer_notes": "The Financial Controller's comment points at planted risk R2 (fin-care-absence-cost)."
+ },
+ {
+  "id": "SA-30",
+  "title": "Clean the supplier export for the ESG review",
+  "level": "Intermediate",
+  "module": "Copilot in Excel",
+  "persona": "P040",
+  "context": "Rebecca Sutton needs a clean supplier list to report how many high-risk suppliers have not signed the ESG and modern slavery clause.",
+  "goal": "Use Copilot in Excel to clean the raw Northstar export and report suppliers without the clause by category.",
+  "task_steps": [
+   "Open the supplier master export.",
+   "Ask Copilot to find duplicates, text numbers and inconsistent categories.",
+   "Clean the data.",
+   "Count suppliers without the ESG clause by category and highlight high-risk categories from the ESG clause guidance."
+  ],
+  "sample_prompts": [
+   "What data quality problems are in the Suppliers sheet?",
+   "Remove duplicate suppliers and convert AnnualSpend to numbers.",
+   "Which suppliers in high-risk categories (agency staffing, cleaning, laundry, consumables) have not signed the ESG clause?"
+  ],
+  "success_criteria": [
+   "Duplicates removed so each SupplierID appears once.",
+   "Correct count: {{fact:fin_esg_not_signed_suppliers}}.",
+   "Flags cleaning and laundry suppliers as high-risk without the clause."
+  ],
+  "data_sources": [
+   "fin-supplier-export",
+   "fin-supplier-esg-clause",
+   "fin-procurement-policy"
+  ],
+  "fact_ids": [
+   "fin_esg_not_signed_suppliers",
+   "fin_tender_threshold"
+  ],
+  "trainer_notes": "Planted problems are listed in Trainer Pack/Messy Data Key.xlsx."
+ }
+]

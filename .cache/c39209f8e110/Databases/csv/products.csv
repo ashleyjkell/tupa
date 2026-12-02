@@ -1,0 +1,9 @@
+﻿product_code,product_name,segment,description,lives_in_force,policies,avg_annual_premium_gbp,fair_value_outcome,last_fva_date,launched
+TC-COMP,Tupa Complete,Individual,"Comprehensive individual cover: full outpatient, therapies and mental health.",84500,52300,1890,Fair value - monitor renewal pricing for older customers,2026-03-31,2014
+TC-ESS,Tupa Essentials,Individual,"Treatment and care cover with a £1,000 outpatient limit and day-patient/outpatient mental health only.",51200,33100,1120,Fair value,2026-03-31,2016
+TC-GP,Tupa Guided Pathway,Individual,Lower-premium option where Tupa chooses consultant and hospital from a shortlist.,22800,15900,860,Fair value,2026-03-31,2020
+TB-SME,Tupa Business Health,SME,"Small business cover for 2-249 employees, sold mainly through brokers.",98600,11400,1240,Fair value - action: clearer broker explanation of moratorium,2026-05-29,2011
+TC-CORP,Tupa Corporate Care,Corporate,"Fully insured cover for schemes with 100+ employees, medical history disregarded.",153520,141,1320,Not in scope (commercial customers) - employee outcomes monitored,2026-05-29,1998
+TC-TRUST,Tupa Health Trust,Corporate,"Administrative services only: large employers fund claims, Tupa administers.",43436,9,1348,Not in scope (commercial customers),2026-05-29,2002
+TD-DEN,Tupa Dental Cover,Individual & corporate,"Dental insurance: routine, restorative and emergency dental cover.",41300,24600,210,Fair value,2026-07-31,2017
+TC-CASH,Tupa Cash Plan,Individual & corporate,"Health cash plan: money back on optical, dental, physio and consultations.",26700,14900,165,Fair value - action: low claims ratio on Level 1,2026-07-31,2019

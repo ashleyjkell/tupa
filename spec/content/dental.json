@@ -1,0 +1,1651 @@
+[
+ {
+  "id": "den-compliance-handbook",
+  "type": "docx",
+  "title": "Tupa Dental Practice Compliance Handbook",
+  "site": "dental",
+  "library": "Clinical Standards",
+  "category": "Handbook",
+  "author": "P033",
+  "owner": "P033",
+  "created": "2025-01-20",
+  "modified": "2026-06-02",
+  "version": "5.0",
+  "approved_by": "P032",
+  "review_date": "2027-06-30",
+  "summary": "The compliance standards every Tupa Dental practice must meet: CQC fundamental standards, HTM 01-05 decontamination, IR(ME)R 2017 and IRR17 radiography, medical emergencies, GDC registration and indemnity, fire safety, records and data protection.",
+  "tags": [
+   "HTM 01-05",
+   "IR(ME)R",
+   "IRR17",
+   "GDC",
+   "medical emergencies",
+   "compliance"
+  ],
+  "blocks": [
+   {
+    "h1": "1. About this handbook"
+   },
+   {
+    "p": "This handbook is the single reference for compliance in our {{fact:den_centres}} dental centres. Practice managers use it with the annual practice compliance audit, which is carried out by the Dental Compliance Lead, the Clinical Director or our contract auditor. Each section lists the standard, what 'good' looks like and the evidence an auditor will ask for."
+   },
+   {
+    "h1": "2. Decontamination (HTM 01-05)"
+   },
+   {
+    "p": "All practices must meet the **essential quality requirements** of HTM 01-05 and work towards best practice."
+   },
+   {
+    "bullets": [
+     "A clear dirty-to-clean workflow, in a separate decontamination room where available",
+     "Washer-disinfector and autoclave daily tests (automatic control test, steam penetration/Helix test for vacuum autoclaves) recorded every day the equipment is used",
+     "Weekly protein residue test; quarterly and annual validation by a competent person",
+     "Instruments wrapped and dated if not used the same day; storage up to 60 days (best practice: 1 year if packaged)",
+     "Logbooks kept for two years"
+    ]
+   },
+   {
+    "callout": "An autoclave without a complete daily test record is treated as 'not validated'. Stop using it until the test is done and recorded.",
+    "title": "Stop rule"
+   },
+   {
+    "h1": "3. Radiography (IR(ME)R 2017 and IRR17)"
+   },
+   {
+    "bullets": [
+     "Employer's written procedures in place; named referrers, practitioners and operators with entitlements",
+     "Every exposure justified and authorised; justification recorded in SmileTrack",
+     "Radiographs graded for quality and clinically evaluated (reported) in the notes",
+     "Rectangular collimation on intra-oral sets; local rules displayed at every X-ray set",
+     "Radiation Protection Adviser appointed; Radiation Protection Supervisor named in each practice",
+     "Equipment critical examination and 3-yearly routine testing"
+    ]
+   },
+   {
+    "h1": "4. Medical emergencies"
+   },
+   {
+    "p": "Each practice keeps the drugs and equipment recommended by the Resuscitation Council UK for primary dental care: oxygen, adrenaline 1:1000, glucagon, midazolam (buccal), aspirin, glyceryl trinitrate spray, salbutamol inhaler, glucose, an AED and airway adjuncts. Checks:"
+   },
+   {
+    "table": {
+     "columns": [
+      "Check",
+      "Frequency",
+      "By"
+     ],
+     "rows": [
+      [
+       "Oxygen level and AED status",
+       "Daily",
+       "Nurse opening the practice"
+      ],
+      [
+       "Full kit and expiry dates",
+       "Weekly",
+       "Lead nurse"
+      ],
+      [
+       "Scenario training (whole team)",
+       "Every 6 months",
+       "Practice manager"
+      ],
+      [
+       "Glucagon out of fridge: reduced 18-month expiry written on the box",
+       "When removed",
+       "Lead nurse"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "5. Registration, indemnity and training"
+   },
+   {
+    "bullets": [
+     "GDC registration checked for every registrant monthly; anyone lapsed is removed from the clinical rota until restored",
+     "Indemnity evidence on file for every associate (their own) and covered by group policy for employed staff",
+     "Enhanced DBS for all clinical staff",
+     "Mandatory training: CPR and medical emergencies (annual), safeguarding level 2, IPC, radiography (for operators), information governance (annual)"
+    ]
+   },
+   {
+    "h1": "6. Records and data protection"
+   },
+   {
+    "p": "Clinical records, medical histories and recall data are kept **in SmileTrack only**. Medical history must be updated at every course of treatment and signed by the patient. Do not export patient lists to spreadsheets, personal drives or messaging apps; use the SmileTrack recall module (see the Recall Procedure v2)."
+   },
+   {
+    "h1": "7. Fire safety"
+   },
+   {
+    "p": "Fire risk assessment reviewed annually by a competent person; fire drill every 6 months and recorded; extinguishers serviced annually; alarm tested weekly."
+   },
+   {
+    "h1": "8. Audit ratings"
+   },
+   {
+    "table": {
+     "columns": [
+      "Rating",
+      "Meaning",
+      "Follow-up"
+     ],
+     "rows": [
+      [
+       "Green",
+       "Meets standards; minor actions only",
+       "Next annual audit"
+      ],
+      [
+       "Amber",
+       "One or more significant findings, no immediate risk",
+       "Follow-up within 3 months"
+      ],
+      [
+       "Red",
+       "Immediate risk or a regulatory breach (e.g. unvalidated autoclave, lapsed registration, records/data failures)",
+       "Follow-up within 30 days; Clinical Director informed the same day"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "In 2026 so far: {{fact:den_green_2026}} Green, {{fact:den_amber_2026}} Amber and {{fact:den_red_2026}} Red of {{fact:den_audits_2026}} audits."
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "den-audit-summary-2026",
+  "type": "xlsx",
+  "title": "Dental compliance audit summary 2026",
+  "site": "dental",
+  "library": "Compliance & Audits",
+  "category": "Report",
+  "author": "P033",
+  "owner": "P033",
+  "created": "2026-11-18",
+  "modified": "2026-11-26",
+  "version": "3.2",
+  "summary": "All 2026 practice compliance audits with scores, RAG, open actions and findings; RAG counts and region view.",
+  "tags": [
+   "dental audit",
+   "RAG",
+   "HTM 01-05",
+   "2026"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Practice compliance audits 2026 - Rhys Morgan, Dental Compliance Lead.",
+     "Scores are percentages for infection prevention and control (IPC), radiography and records. RAG rules: see the Compliance Handbook section 8."
+    ]
+   },
+   {
+    "name": "Audits 2026",
+    "sql": "SELECT audit_id AS Audit, site_name AS Practice, region AS Region, nhs_contract AS Contract, audit_date AS Date, auditor AS Auditor, ipc_score_pct AS 'IPC %', radiography_score_pct AS 'Radiography %', records_score_pct AS 'Records %', medical_emergency_kit AS 'Emergency kit', gdc_registration_check AS 'GDC/indemnity', fire_safety AS 'Fire safety', training_compliance_pct AS 'Training %', overall_rag AS RAG, actions_raised AS 'Actions raised', actions_open AS 'Actions open', top_finding AS 'Top finding', follow_up_due AS 'Follow-up due' FROM dental_audits WHERE audit_date LIKE '2026%' ORDER BY audit_date"
+   },
+   {
+    "name": "RAG summary",
+    "sql": "SELECT overall_rag AS RAG, COUNT(*) AS Audits FROM dental_audits WHERE audit_date LIKE '2026%' GROUP BY 1 ORDER BY CASE overall_rag WHEN 'Red' THEN 1 WHEN 'Amber' THEN 2 ELSE 3 END",
+    "chart": {
+     "type": "pie",
+     "cat_col": "RAG",
+     "val_cols": [
+      "Audits"
+     ],
+     "title": "2026 audits by RAG"
+    }
+   },
+   {
+    "name": "By region",
+    "sql": "SELECT region AS Region, COUNT(*) AS Audits, ROUND(AVG(ipc_score_pct),1) AS 'Avg IPC %', ROUND(AVG(radiography_score_pct),1) AS 'Avg radiography %', ROUND(AVG(records_score_pct),1) AS 'Avg records %', SUM(overall_rag='Red') AS Red, SUM(actions_open) AS 'Open actions' FROM dental_audits WHERE audit_date LIKE '2026%' GROUP BY region ORDER BY 1"
+   },
+   {
+    "name": "Trend 2025 v 2026",
+    "sql": "SELECT site_name AS Practice, MAX(CASE WHEN audit_date LIKE '2025%' THEN overall_rag END) AS 'RAG 2025', MAX(CASE WHEN audit_date LIKE '2026%' THEN overall_rag END) AS 'RAG 2026', MAX(CASE WHEN audit_date LIKE '2025%' THEN records_score_pct END) AS 'Records 2025 %', MAX(CASE WHEN audit_date LIKE '2026%' THEN records_score_pct END) AS 'Records 2026 %' FROM dental_audits GROUP BY site_id ORDER BY site_id"
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "den-swindon-recall-export",
+  "type": "xlsx",
+  "title": "Swindon recall list export 02-11-2026",
+  "site": "dental",
+  "library": "Practice Operations",
+  "category": "Data export",
+  "author": "P033",
+  "owner": "P033",
+  "created": "2026-11-18",
+  "modified": "2026-11-18",
+  "version": "1.0",
+  "classification": "Internal",
+  "folder": "Swindon",
+  "filename": "Swindon recall list export 02-11-2026 (copy)",
+  "summary": "Copy of the SmileTrack recall export for Tupa Dental Swindon, used for the locum recall clinics in November.",
+  "tags": [
+   "Swindon",
+   "recall",
+   "SmileTrack export",
+   "locum"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "SmileTrack export - Tupa Dental Swindon - all patients overdue or due recall Nov 2026 to Apr 2027.",
+     "Exported 02/11/2026 for the locum recall clinics (Saturdays in November).",
+     "Copy saved here 18/11/2026 for evidence - area manager."
+    ]
+   },
+   {
+    "name": "Recall list",
+    "sql": "WITH RECURSIVE n(i) AS (SELECT 1 UNION ALL SELECT i+1 FROM n WHERE i < 1486) SELECT 'SMT-' || printf('%05d', 40000 + i*3) AS 'Patient ID', CASE (i % 24) WHEN 0 THEN 'Amelia' WHEN 1 THEN 'Oliver' WHEN 2 THEN 'Isla' WHEN 3 THEN 'Harry' WHEN 4 THEN 'Sophie' WHEN 5 THEN 'Jack' WHEN 6 THEN 'Grace' WHEN 7 THEN 'Thomas' WHEN 8 THEN 'Chloe' WHEN 9 THEN 'George' WHEN 10 THEN 'Megan' WHEN 11 THEN 'Daniel' WHEN 12 THEN 'Ruby' WHEN 13 THEN 'Samuel' WHEN 14 THEN 'Ellie' WHEN 15 THEN 'Joseph' WHEN 16 THEN 'Hannah' WHEN 17 THEN 'Lewis' WHEN 18 THEN 'Freya' WHEN 19 THEN 'Ethan' WHEN 20 THEN 'Lucy' WHEN 21 THEN 'Ryan' WHEN 22 THEN 'Holly' WHEN 23 THEN 'Callum' END AS 'First name', CASE ((i*7) % 29) WHEN 0 THEN 'Ashworth-Pyke' WHEN 1 THEN 'Brindley' WHEN 2 THEN 'Carrow' WHEN 3 THEN 'Dunmore' WHEN 4 THEN 'Elsworth' WHEN 5 THEN 'Fairley' WHEN 6 THEN 'Garside' WHEN 7 THEN 'Hebden' WHEN 8 THEN 'Inchley' WHEN 9 THEN 'Jarrold' WHEN 10 THEN 'Kitteridge' WHEN 11 THEN 'Lanyon' WHEN 12 THEN 'Marlow-Hart' WHEN 13 THEN 'Nethercott' WHEN 14 THEN 'Ormerod' WHEN 15 THEN 'Penhallow' WHEN 16 THEN 'Quarrie' WHEN 17 THEN 'Rowbotham' WHEN 18 THEN 'Stannard' WHEN 19 THEN 'Tolley' WHEN 20 THEN 'Upcott' WHEN 21 THEN 'Venning' WHEN 22 THEN 'Whitlock' WHEN 23 THEN 'Yardley' WHEN 24 THEN 'Zennor' WHEN 25 THEN 'Blackmore' WHEN 26 THEN 'Cheverton' WHEN 27 THEN 'Dimmock' WHEN 28 THEN 'Eggleton' END AS Surname, CASE WHEN (i % 24) IN (0,2,4,6,8,10,12,14,16,18,20,22) THEN 'F' ELSE 'M' END AS Sex, strftime('%d/%m/%Y', date('1938-03-01', '+' || ((i*397) % 29000) || ' days')) AS DOB, '07700 900' || printf('%03d', (i*13) % 1000) AS Mobile, strftime('%d/%m/%Y', date('2025-05-01', '+' || ((i*31) % 180) || ' days')) AS 'Last exam', strftime('%d/%m/%Y', date('2025-11-01', '+' || ((i*31) % 180) || ' days')) AS 'Recall due', CASE WHEN i % 4 = 0 THEN 'NHS (exempt)' WHEN i % 4 = 1 THEN 'NHS' ELSE 'Private' END AS 'NHS/Private', CASE WHEN i % 11 = 0 THEN 'Anticoagulant (warfarin) - INR before extractions' WHEN i % 13 = 0 AND (i % 24) IN (2,6,10,14,18,22) THEN 'Pregnant' WHEN i % 17 = 0 THEN 'Bisphosphonates - MRONJ risk' WHEN i % 9 = 0 THEN 'Type 2 diabetes' WHEN i % 23 = 0 THEN 'Latex allergy' WHEN i % 29 = 0 THEN 'Epilepsy' WHEN i % 31 = 0 THEN 'Anticoagulant (apixaban)' ELSE '' END AS 'Medical flags', CASE WHEN i % 37 = 0 THEN 'Anxious - longer appt' WHEN i % 41 = 0 THEN 'Needs ground-floor surgery' ELSE '' END AS Notes FROM n"
+   }
+  ],
+  "status": "Approved"
+ },
+ {
+  "id": "den-recall-procedure-v1",
+  "type": "docx",
+  "title": "Patient Recall Procedure",
+  "site": "dental",
+  "library": "Practice Operations",
+  "category": "Procedure",
+  "author": "P033",
+  "owner": "P033",
+  "created": "2025-03-10",
+  "modified": "2025-03-10",
+  "version": "1.0",
+  "approved_by": "P032",
+  "review_date": "2026-03-31",
+  "summary": "Version 1 (March 2025): how practices run patient recalls from SmileTrack, including exporting recall lists for campaigns.",
+  "tags": [
+   "recall",
+   "SmileTrack",
+   "procedure",
+   "v1"
+  ],
+  "blocks": [
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "Regular recalls keep patients' oral health on track and protect practice income and NHS contract delivery. Recall intervals are set by the dentist for each patient in line with NICE guideline CG19 (between 3 and 24 months)."
+   },
+   {
+    "h1": "2. Monthly recall run"
+   },
+   {
+    "numbered": [
+     "On the first working day of each month the practice manager runs the 'Recalls due' report in SmileTrack.",
+     "SmileTrack sends text reminders automatically to patients with a mobile number and consent.",
+     "Reception phones patients without a mobile number.",
+     "Patients who do not respond after two reminders are marked 'recall lapsed'."
+    ]
+   },
+   {
+    "h1": "3. Recall campaigns"
+   },
+   {
+    "p": "Where a practice has a backlog (for example after a dentist leaves), the practice manager may run a recall campaign. The recall list can be exported from SmileTrack to Excel to help plan extra clinics and share with the team running the campaign. Keep exported lists on the practice OneDrive and delete them when the campaign ends."
+   },
+   {
+    "h1": "4. Locum clinics"
+   },
+   {
+    "p": "When locum dentists are booked for recall clinics, the practice manager shares the list of booked patients with the locum before the session so they can prepare."
+   },
+   {
+    "h1": "5. Records"
+   },
+   {
+    "p": "Recall outcomes are recorded in SmileTrack against the patient record."
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "den-recall-procedure-v2",
+  "type": "docx",
+  "title": "Patient Recall Procedure",
+  "site": "dental",
+  "library": "Practice Operations",
+  "category": "Procedure",
+  "author": "P033",
+  "owner": "P033",
+  "created": "2026-11-27",
+  "modified": "2026-11-27",
+  "version": "2.0",
+  "approved_by": "P032",
+  "review_date": "2027-05-31",
+  "summary": "Version 2 (27/11/2026), rewritten after DPI-146: recalls run only in the SmileTrack recall module; no exports, no 'anyone' links, DPO sign-off for bulk extracts, locum booking without patient data.",
+  "tags": [
+   "recall",
+   "SmileTrack",
+   "procedure",
+   "v2",
+   "DPI-146",
+   "data protection"
+  ],
+  "version_history": [
+   {
+    "version": "1.0",
+    "date": "2025-03-10",
+    "by": "P033",
+    "change": "First issue"
+   },
+   {
+    "version": "2.0",
+    "date": "2026-11-27",
+    "by": "P033",
+    "change": "Rewritten after DPI-146 (Swindon): exports and 'anyone' links banned; locum booking via the agency portal; DPO sign-off for bulk extracts; evidence handling"
+   }
+  ],
+  "blocks": [
+   {
+    "callout": "What has changed: you must not export recall lists from SmileTrack, and you must never share patient data with an 'anyone with the link' link. This version replaces version 1.0 with immediate effect.",
+    "title": "Read this first"
+   },
+   {
+    "h1": "1. Why we changed this procedure"
+   },
+   {
+    "p": "On 18/11/2026 we found that a recall list for {{fact:den_dpi146_individuals}} Swindon patients (names, dates of birth, mobile numbers and medical-history flags) had been exported from SmileTrack on 02/11/2026 and shared with an 'anyone with the link' link in a messaging group used to book locum dentists (incident DPI-146). The link was disabled the same day and the incident was reported to the ICO on {{fact:den_dpi146_ico_date}}. Version 1 of this procedure allowed exports for campaigns; that was a gap."
+   },
+   {
+    "h1": "2. Rules"
+   },
+   {
+    "numbered": [
+     "Recalls are run **only in the SmileTrack recall module**: reminders, call lists and outcomes stay in SmileTrack.",
+     "**No exports** of patient lists to Excel, CSV, PDF or screenshots. The export permission has been removed from practice manager roles.",
+     "**No 'anyone with the link' sharing** of any file containing patient data. External sharing is turned off on dental OneDrives (since 19/11/2026).",
+     "Locums are booked through the agency portal with session times only. Locums see their patient list in SmileTrack on the day, using their own login.",
+     "If a bulk extract is genuinely needed (e.g. an NHS contract query), the Clinical Director requests it and the **Data Protection Officer signs it off** first; it is stored in a restricted library and deleted on a set date.",
+     "If you find patient data in the wrong place, do not copy it 'for evidence'. Report it to the DPO, who will preserve what is needed in the restricted breach case folder."
+    ]
+   },
+   {
+    "h1": "3. Monthly recall run"
+   },
+   {
+    "numbered": [
+     "First working day: run 'Recalls due' in the SmileTrack recall module.",
+     "Automatic texts go to patients with consent; the module creates a call list for the rest.",
+     "Reception works the call list inside SmileTrack and records outcomes.",
+     "After two unanswered reminders the patient is marked 'recall lapsed'."
+    ]
+   },
+   {
+    "h1": "4. Backlog campaigns"
+   },
+   {
+    "p": "Request extra sessions from the Area Manager. Extra clinics are created as SmileTrack sessions; patients are booked from the recall module. If the module times out (a known issue at Swindon and two other practices), log a ticket with IT. Do not work around it with spreadsheets."
+   },
+   {
+    "h1": "5. Responsibilities"
+   },
+   {
+    "table": {
+     "columns": [
+      "Role",
+      "Responsibility"
+     ],
+     "rows": [
+      [
+       "Practice manager",
+       "Runs recalls in SmileTrack; no exports"
+      ],
+      [
+       "Dental Compliance Lead",
+       "Checks for exports at every audit; owns this procedure"
+      ],
+      [
+       "Clinical Director",
+       "Approves bulk extract requests before DPO sign-off"
+      ],
+      [
+       "Data Protection Officer",
+       "Signs off extracts; holds breach evidence"
+      ],
+      [
+       "Head of IT & Information Security",
+       "Sharing settings; searches for stray exports"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "6. Breaches of this procedure"
+   },
+   {
+    "p": "Exporting or externally sharing patient data contrary to this procedure is a data protection incident and must be reported in SafeTrack and to the DPO within 24 hours."
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "den-nhs-uda-delivery",
+  "type": "xlsx",
+  "title": "NHS UDA delivery tracker 2026-27",
+  "site": "dental",
+  "library": "NHS Contracts",
+  "category": "Tracker",
+  "author": "P005",
+  "owner": "P005",
+  "created": "2026-04-07",
+  "modified": "2026-11-28",
+  "version": "8.0",
+  "classification": "Confidential",
+  "summary": "NHS units of dental activity (UDAs) contracted and delivered to the end of November for every practice with an NHS contract, with risk of clawback.",
+  "tags": [
+   "NHS",
+   "UDA",
+   "contract",
+   "clawback"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "NHS contract year 01/04/2026 to 31/03/2027. Delivery from SmileTrack FP17 submissions to the end of November (8 of 12 months = 66.7% expected).",
+     "Practices delivering below 96% at year end risk clawback; those above 102% are not paid for the excess.",
+     "UDA bands: Band 1 = 1 UDA; Band 2 = 3 UDAs; Band 3 = 12 UDAs; urgent = 1.2 UDAs."
+    ]
+   },
+   {
+    "name": "Delivery",
+    "sql": "SELECT site_name AS Practice, nhs_contract AS Contract, nhs_udas_contracted AS 'UDAs contracted 2026-27', ROUND(nhs_udas_contracted * 8.0/12) AS 'Expected to end Nov', ROUND(nhs_udas_contracted * (0.50 + (CAST(substr(site_id,3) AS INTEGER) % 7) * 0.035)) AS 'Delivered to end Nov', ROUND((nhs_udas_contracted * (0.50 + (CAST(substr(site_id,3) AS INTEGER) % 7) * 0.035)) / nhs_udas_contracted, 3) AS 'Delivered %', CASE WHEN (0.50 + (CAST(substr(site_id,3) AS INTEGER) % 7) * 0.035) < 0.56 THEN 'At risk (<96% year-end)' WHEN (0.50 + (CAST(substr(site_id,3) AS INTEGER) % 7) * 0.035) < 0.63 THEN 'Watch' ELSE 'On track' END AS Status FROM sites WHERE business='Dental centre' AND nhs_udas_contracted IS NOT NULL ORDER BY 6",
+    "format": {
+     "Delivered %": "pct"
+    },
+    "totals": [
+     "UDAs contracted 2026-27",
+     "Expected to end Nov",
+     "Delivered to end Nov"
+    ],
+    "chart": {
+     "type": "bar",
+     "cat_col": "Practice",
+     "val_cols": [
+      "Delivered %"
+     ],
+     "title": "UDA delivery to end of November"
+    }
+   }
+  ],
+  "status": "Approved"
+ },
+ {
+  "id": "den-associate-recruitment",
+  "type": "pptx",
+  "title": "Associate Dentist Recruitment Plan 2027",
+  "site": "dental",
+  "library": "Practice Operations",
+  "category": "Plan",
+  "author": "P005",
+  "owner": "P005",
+  "created": "2026-10-15",
+  "modified": "2026-11-24",
+  "version": "1.1",
+  "summary": "Plan to fill associate dentist vacancies across Tupa Dental in 2027: where the gaps are, the offer, overseas registration and the locum bridge.",
+  "tags": [
+   "recruitment",
+   "associates",
+   "NHS",
+   "locum"
+  ],
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Associate Dentist Recruitment 2027",
+    "subtitle": "Tupa Dental leadership team",
+    "meta": "Priya Venkatesan, MD Tupa Dental - October 2026"
+   },
+   {
+    "layout": "chart",
+    "title": "Clinical vacancies by practice (FTE)",
+    "chart": {
+     "type": "bar",
+     "sql": "SELECT site_name, vacancies_fte AS 'Vacancies FTE' FROM sites WHERE business='Dental centre' AND vacancies_fte >= 1.5 ORDER BY 2 DESC"
+    }
+   },
+   {
+    "layout": "bullets",
+    "title": "Why it matters",
+    "bullets": [
+     "Mainly-NHS practices with gaps are most at risk of UDA under-delivery",
+     "Locum costs are 30-40% higher than associates",
+     "Patients wait longer for routine appointments and complain"
+    ]
+   },
+   {
+    "layout": "two_column",
+    "title": "Our offer",
+    "left": {
+     "heading": "For associates",
+     "bullets": [
+      "Guaranteed minimum for first 6 months",
+      "Mixed NHS/private lists",
+      "Digital workflow and modern equipment",
+      "Funded postgraduate courses"
+     ]
+    },
+    "right": {
+     "heading": "For overseas dentists",
+     "bullets": [
+      "Support with ORE / GDC registration",
+      "Performer list support with NHS England",
+      "Mentor in first year"
+     ]
+    }
+   },
+   {
+    "layout": "steps",
+    "title": "Plan",
+    "steps": [
+     {
+      "label": "Nov",
+      "text": "Refresh adverts and referral bonus"
+     },
+     {
+      "label": "Dec",
+      "text": "Dental school foundation trainee open evenings"
+     },
+     {
+      "label": "Jan",
+      "text": "Overseas pipeline (8 candidates)"
+     },
+     {
+      "label": "Ongoing",
+      "text": "Locum bridge via the agency portal - no patient data shared"
+     }
+    ]
+   },
+   {
+    "layout": "bullets",
+    "title": "Locums: lessons from Swindon",
+    "bullets": [
+     "Locums are booked through the agency portal only",
+     "Never share patient lists with locums or agencies",
+     "Locums use their own SmileTrack login on the day"
+    ],
+    "notes": "Added after DPI-146 (November 2026)."
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "den-patient-fees-guide",
+  "type": "pdf",
+  "title": "Private Dental Fees Guide 2026",
+  "site": "dental",
+  "library": "Patient Communications",
+  "category": "Guide",
+  "author": "P005",
+  "owner": "P005",
+  "created": "2026-04-01",
+  "modified": "2026-04-01",
+  "version": "2026.1",
+  "classification": "Public",
+  "summary": "Patient-facing guide to private dental fees at Tupa Dental from 01/04/2026, how NHS charges work, payment and estimates.",
+  "tags": [
+   "fees",
+   "private dentistry",
+   "patients",
+   "price list"
+  ],
+  "blocks": [
+   {
+    "h1": "Our private fees"
+   },
+   {
+    "p": "These are our standard private fees from 01/04/2026. Your dentist will always give you a written treatment plan and estimate before any treatment, and you can ask questions before you agree."
+   },
+   {
+    "table": {
+     "columns": [
+      "Treatment",
+      "Fee from"
+     ],
+     "rows": [
+      [
+       "New patient examination (including any X-rays needed)",
+       "£75"
+      ],
+      [
+       "Routine examination",
+       "£55"
+      ],
+      [
+       "Hygienist appointment (30 minutes)",
+       "£72"
+      ],
+      [
+       "Emergency appointment",
+       "£85"
+      ],
+      [
+       "White filling (small / large)",
+       "£150 / £240"
+      ],
+      [
+       "Root canal treatment (front / molar)",
+       "£450 / £895"
+      ],
+      [
+       "Extraction (simple)",
+       "£150"
+      ],
+      [
+       "Porcelain crown",
+       "£650"
+      ],
+      [
+       "Dentures (full upper or lower)",
+       "£850"
+      ],
+      [
+       "Tooth whitening (home kit)",
+       "£350"
+      ],
+      [
+       "Dental implant (including crown)",
+       "£2,650"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "NHS treatment"
+   },
+   {
+    "p": "Many of our practices also provide NHS dentistry. NHS charges are set nationally by the government each April and are the same at every NHS practice. There are three charge bands depending on the treatment you need; current charges are shown in reception and on the NHS website. Some patients are exempt (for example if you are under 18, pregnant or have had a baby in the last 12 months, or receive certain benefits)."
+   },
+   {
+    "callout": "Hygienist appointments are private at all our practices, including NHS practices. We will always tell you before booking.",
+    "title": "Please note"
+   },
+   {
+    "h1": "Paying"
+   },
+   {
+    "bullets": [
+     "Pay at each appointment by card",
+     "Treatment over £500 can be spread over 3-12 months with our interest-free plan (subject to status)",
+     "Tupa Dental Cover members: show your membership card; we will claim directly where possible"
+    ]
+   },
+   {
+    "h1": "Guarantees"
+   },
+   {
+    "p": "Crowns, bridges and fillings are guaranteed for 12 months (crowns and bridges for 3 years if you attend your regular check-ups and hygienist visits)."
+   },
+   {
+    "h1": "Questions or concerns"
+   },
+   {
+    "p": "Speak to your practice manager. If you are unhappy, our complaints leaflet explains how to complain and the Dental Complaints Service route for private treatment."
+   }
+  ],
+  "status": "Approved"
+ },
+ {
+  "id": "den-treatment-plan-template",
+  "type": "docx",
+  "title": "Treatment Plan and Estimate - template",
+  "site": "dental",
+  "library": "Clinical Standards",
+  "category": "Template",
+  "author": "P032",
+  "owner": "P032",
+  "created": "2025-06-01",
+  "modified": "2026-02-10",
+  "version": "2.0",
+  "summary": "Template for a patient treatment plan and estimate showing NHS and private options, consent and payment terms.",
+  "tags": [
+   "template",
+   "treatment plan",
+   "estimate",
+   "consent"
+  ],
+  "doc_control": false,
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Patient name",
+      "[Name]"
+     ],
+     [
+      "Patient ID",
+      "[SmileTrack ID]"
+     ],
+     [
+      "Practice",
+      "[Practice]"
+     ],
+     [
+      "Dentist",
+      "[Name, GDC number]"
+     ],
+     [
+      "Date",
+      "[DD/MM/YYYY]"
+     ]
+    ]
+   },
+   {
+    "h2": "1. What we found"
+   },
+   {
+    "p": "[Plain-English description of the clinical findings.]"
+   },
+   {
+    "h2": "2. Your options"
+   },
+   {
+    "table": {
+     "columns": [
+      "Option",
+      "Treatment",
+      "NHS or private",
+      "Cost",
+      "Benefits and risks"
+     ],
+     "rows": [
+      [
+       "A",
+       "[e.g. NHS amalgam filling]",
+       "NHS Band 2",
+       "[Current Band 2 charge]",
+       "[...]"
+      ],
+      [
+       "B",
+       "[e.g. White composite filling]",
+       "Private",
+       "[£]",
+       "[...]"
+      ],
+      [
+       "C",
+       "No treatment",
+       "-",
+       "£0",
+       "[What may happen]"
+      ]
+     ]
+    }
+   },
+   {
+    "callout": "If any part of your treatment is private (including hygienist visits at an NHS practice), it must be shown here as private with its cost before you agree.",
+    "title": "Mixing NHS and private"
+   },
+   {
+    "h2": "3. Consent"
+   },
+   {
+    "bullets": [
+     "I have been told about my options, including no treatment, and their risks and benefits",
+     "I understand which parts are NHS and which are private, and the costs",
+     "I know I can change my mind before treatment starts"
+    ]
+   },
+   {
+    "h2": "4. Signatures"
+   },
+   {
+    "kv": [
+     [
+      "Patient signature",
+      ""
+     ],
+     [
+      "Dentist signature",
+      ""
+     ],
+     [
+      "Estimate valid until",
+      "[DD/MM/YYYY - 3 months]"
+     ]
+    ]
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "den-pm-briefing",
+  "type": "pptx",
+  "title": "Practice Managers' Briefing - November 2026",
+  "site": "dental",
+  "library": "Practice Operations",
+  "category": "Presentation",
+  "author": "P005",
+  "owner": "P005",
+  "created": "2026-11-24",
+  "modified": "2026-11-25",
+  "version": "1.0",
+  "summary": "Monthly practice managers' briefing: the Swindon data breach (DPI-146) and recall procedure v2, audit results, UDA delivery and winter rotas.",
+  "tags": [
+   "practice managers",
+   "DPI-146",
+   "recalls",
+   "audits",
+   "UDA"
+  ],
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Practice Managers' Briefing",
+    "subtitle": "November 2026",
+    "meta": "Priya Venkatesan and Rhys Morgan"
+   },
+   {
+    "layout": "bullets",
+    "title": "Swindon recall list (DPI-146)",
+    "bullets": [
+     "Recall list of {{fact:den_dpi146_individuals}} patients exported and shared with an 'anyone' link",
+     "Link disabled 18/11; reported to the ICO {{fact:den_dpi146_ico_date}}",
+     "Letters to every patient; clinician callback line for sensitive flags",
+     "External sharing switched off on all dental OneDrives"
+    ],
+    "notes": "Be calm and factual with patients who call. Use the approved phone script. Do not speculate about who opened the link."
+   },
+   {
+    "layout": "steps",
+    "title": "Recall procedure v2 - what changes",
+    "steps": [
+     {
+      "label": "SmileTrack only",
+      "text": "Recalls run in the recall module"
+     },
+     {
+      "label": "No exports",
+      "text": "Export permission removed"
+     },
+     {
+      "label": "No 'anyone' links",
+      "text": "Ever, for patient data"
+     },
+     {
+      "label": "Locums",
+      "text": "Booked in the agency portal; own SmileTrack login"
+     },
+     {
+      "label": "Evidence",
+      "text": "Never keep copies - the DPO holds evidence"
+     }
+    ]
+   },
+   {
+    "layout": "kpis",
+    "title": "Audits 2026",
+    "kpis": [
+     {
+      "value": "{{fact:den_green_2026}}",
+      "label": "Green"
+     },
+     {
+      "value": "{{fact:den_amber_2026}}",
+      "label": "Amber"
+     },
+     {
+      "value": "{{fact:den_red_2026}}",
+      "label": "Red"
+     },
+     {
+      "value": "{{sql:SELECT SUM(actions_open) FROM dental_audits WHERE audit_date LIKE '2026%'}}",
+      "label": "Actions still open"
+     }
+    ]
+   },
+   {
+    "layout": "table",
+    "title": "Open audit actions",
+    "table": {
+     "sql": "SELECT site_name AS Practice, audit_date AS Audited, overall_rag AS RAG, actions_open AS 'Open actions', follow_up_due AS 'Follow-up due' FROM dental_audits WHERE audit_date LIKE '2026%' AND actions_open > 0 ORDER BY actions_open DESC"
+    }
+   },
+   {
+    "layout": "bullets",
+    "title": "Housekeeping",
+    "bullets": [
+     "Check your practice folders for any old exports and tell Rhys - do not delete or move them yourself",
+     "Winter rota: emergency slots every morning",
+     "Copilot pilot from January for area managers - it can see anything you can see"
+    ]
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "den-page-sharing-lists",
+  "type": "page",
+  "site": "dental",
+  "news": true,
+  "title": "Patient lists: links and sharing",
+  "author": "P033",
+  "created": "2026-11-26",
+  "summary": "After the Swindon incident, three simple rules for anyone who handles patient lists in a dental practice.",
+  "blocks": [
+   {
+    "p": "On 18/11 we discovered that a recall list for {{fact:den_dpi146_individuals}} patients at our Swindon practice had been shared using an 'anyone with the link' link in a messaging group used to book locum dentists. The list included names, dates of birth, mobile numbers and medical-history flags. We have reported the incident to the ICO and are writing to every patient."
+   },
+   {
+    "p": "Nobody set out to do anything wrong. The practice was trying to clear a recall backlog because the SmileTrack recall module kept timing out. But a workaround with patient data can quickly become a serious breach."
+   },
+   {
+    "h2": "Three rules"
+   },
+   {
+    "numbered": [
+     "**Patient lists live in SmileTrack.** Don't export them to Excel, PDF or screenshots.",
+     "**Never use 'anyone with the link'** for anything containing patient information. External sharing is now switched off on dental OneDrives.",
+     "**Don't keep copies 'for evidence'.** If you find patient data in the wrong place, tell the Data Protection Officer, who will keep what's needed securely."
+    ]
+   },
+   {
+    "h2": "What else is changing"
+   },
+   {
+    "bullets": [
+     "The new Recall Procedure (v2) is in Practice Operations",
+     "Locums are booked through the agency portal and see patients only in SmileTrack",
+     "IT is fixing the recall module timeouts at the affected practices"
+    ]
+   },
+   {
+    "p": "Questions? Contact Rhys Morgan (Dental Compliance Lead) or Aisha Rahman (Data Protection Officer)."
+   }
+  ]
+ },
+ {
+  "id": "den-page-smiletrack-recalls",
+  "type": "page",
+  "site": "dental",
+  "news": false,
+  "title": "How to run recalls in SmileTrack",
+  "author": "P033",
+  "created": "2026-11-27",
+  "summary": "Step-by-step guide to the SmileTrack recall module for practice managers and reception teams, in line with Recall Procedure v2.",
+  "blocks": [
+   {
+    "h2": "Before you start"
+   },
+   {
+    "p": "You need the 'Recall manager' role in SmileTrack. Reception staff need 'Recall caller'. Ask IT if you don't see the Recalls tab."
+   },
+   {
+    "h2": "Monthly run"
+   },
+   {
+    "numbered": [
+     "Go to **Recalls > Due this month** and choose your practice.",
+     "Select **Send reminders**. Patients with text consent get an automatic message.",
+     "Open **Call list** for patients without a mobile or text consent.",
+     "Record each outcome: booked, declined, no answer, wrong number.",
+     "After two reminders with no reply, choose **Mark lapsed**."
+    ]
+   },
+   {
+    "h2": "Extra clinics"
+   },
+   {
+    "p": "Ask your Area Manager to add sessions. They appear in **Diary > Sessions**; book patients from the call list. Locums log in with their own account on the day."
+   },
+   {
+    "h2": "If the module times out"
+   },
+   {
+    "bullets": [
+     "Try again outside 09:00-10:00 (peak time)",
+     "Log a ticket with IT quoting 'SmileTrack recall timeout' and your practice",
+     "Do **not** export the list as a workaround"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "den-scan-autoclave-log",
+  "type": "scan",
+  "title": "Autoclave daily test log - Harrogate, surgery 2 (October 2026)",
+  "site": "dental",
+  "library": "Compliance & Audits",
+  "category": "Log",
+  "author": "P034",
+  "owner": "P034",
+  "created": "2026-11-04",
+  "modified": "2026-11-04",
+  "format": "pdf",
+  "quality": "poor",
+  "folder": "Harrogate",
+  "summary": "Scanned handwritten autoclave daily test log for Harrogate (October 2026), showing three days with no recorded Helix test - photographed at the mock inspection.",
+  "tags": [
+   "scan",
+   "autoclave",
+   "HTM 01-05",
+   "Harrogate"
+  ],
+  "letterhead": true,
+  "show_title": true,
+  "blocks": [
+   {
+    "h2": "Vacuum autoclave - daily test record. Unit: AC-2 (decontamination room). Month: October 2026"
+   },
+   {
+    "table": {
+     "columns": [
+      "Date",
+      "ACT pass",
+      "Helix pass",
+      "Initials"
+     ],
+     "rows": [
+      [
+       "01/10",
+       "Y",
+       "Y",
+       "GW"
+      ],
+      [
+       "02/10",
+       "Y",
+       "Y",
+       "KB"
+      ],
+      [
+       "05/10",
+       "Y",
+       "Y",
+       "KB"
+      ],
+      [
+       "06/10",
+       "Y",
+       "",
+       ""
+      ],
+      [
+       "07/10",
+       "Y",
+       "Y",
+       "LM"
+      ],
+      [
+       "08/10",
+       "Y",
+       "Y",
+       "LM"
+      ],
+      [
+       "09/10",
+       "Y",
+       "Y",
+       "KB"
+      ],
+      [
+       "12/10",
+       "Y",
+       "Y",
+       "KB"
+      ],
+      [
+       "13/10",
+       "Y",
+       "",
+       "LM"
+      ],
+      [
+       "14/10",
+       "Y",
+       "Y",
+       "LM"
+      ],
+      [
+       "15/10",
+       "Y",
+       "Y",
+       "GW"
+      ],
+      [
+       "16/10",
+       "Y",
+       "Y",
+       "KB"
+      ],
+      [
+       "19/10",
+       "Y",
+       "Y",
+       "KB"
+      ],
+      [
+       "20/10",
+       "Y",
+       "Y",
+       "LM"
+      ],
+      [
+       "21/10",
+       "",
+       "",
+       ""
+      ],
+      [
+       "22/10",
+       "Y",
+       "Y",
+       "LM"
+      ],
+      [
+       "23/10",
+       "Y",
+       "Y",
+       "KB"
+      ],
+      [
+       "26/10",
+       "Y",
+       "Y",
+       "KB"
+      ],
+      [
+       "27/10",
+       "Y",
+       "Y",
+       "GW"
+      ],
+      [
+       "28/10",
+       "Y",
+       "Y",
+       "LM"
+      ],
+      [
+       "29/10",
+       "Y",
+       "Y",
+       "LM"
+      ],
+      [
+       "30/10",
+       "Y",
+       "Y",
+       "KB"
+      ]
+     ]
+    }
+   },
+   {
+    "hand": "21/10 - unit used? check day list",
+    "ink": "red"
+   },
+   {
+    "hand": "Helix missing 06/10, 13/10, 21/10 - RM 04/11",
+    "ink": "red"
+   },
+   {
+    "stamp": "Mock inspection",
+    "date": "2026-11-04"
+   }
+  ],
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "den-uda-whiteboard",
+  "type": "image",
+  "title": "Whiteboard - Sheffield UDA huddle",
+  "site": "dental",
+  "library": "NHS Contracts",
+  "category": "Whiteboard",
+  "author": "P005",
+  "owner": "P005",
+  "created": "2026-11-12",
+  "modified": "2026-11-12",
+  "kind": "whiteboard",
+  "folder": "Huddles",
+  "summary": "Photo of the Sheffield practice huddle whiteboard: UDA position, gaps and actions for December.",
+  "tags": [
+   "whiteboard",
+   "UDA",
+   "Sheffield"
+  ],
+  "heading": "Sheffield - UDA huddle 12/11",
+  "columns": [
+   {
+    "heading": "Where we are",
+    "items": [
+     "~62% delivered (target 67% by end Nov)",
+     "!Associate leaving 19/12",
+     "Band 3 waiting list 140"
+    ]
+   },
+   {
+    "heading": "Fixes",
+    "items": [
+     "Saturday clinics x4 (Dec/Jan)",
+     "Hygienist to do scale & polish only",
+     "~Export recall list for locum",
+     "Use SmileTrack recall module + agency portal"
+    ]
+   },
+   {
+    "heading": "Owners",
+    "items": [
+     "PM - rota",
+     "Area mgr - locum via portal",
+     "RM - recall module timeout ticket"
+    ]
+   }
+  ],
+  "footer": "Next huddle 26/11 - JB",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "den-complaints-guide",
+  "type": "docx",
+  "title": "Handling Complaints in Dental Practices - Quick Guide",
+  "site": "dental",
+  "library": "Patient Communications",
+  "category": "Guide",
+  "author": "P032",
+  "owner": "P032",
+  "created": "2025-10-06",
+  "modified": "2026-07-20",
+  "version": "1.3",
+  "approved_by": "P005",
+  "summary": "Practical guide for practice managers: resolving complaints early, timescales, NHS versus private routes (PHSO or Dental Complaints Service) and common themes.",
+  "tags": [
+   "complaints",
+   "Dental Complaints Service",
+   "PHSO",
+   "NHS dental"
+  ],
+  "blocks": [
+   {
+    "h1": "Resolve it early"
+   },
+   {
+    "p": "Most dental complaints are about a crown or filling that failed, a misunderstanding about NHS and private charges, or how someone was spoken to. A quick call from the practice manager, a sincere apology and a clear offer often resolves it on the same day."
+   },
+   {
+    "h1": "Timescales"
+   },
+   {
+    "bullets": [
+     "Acknowledge within 3 working days",
+     "Final response within 20 working days (never more than 8 weeks)",
+     "Log every complaint in SafeTrack, even if resolved on the phone"
+    ]
+   },
+   {
+    "h1": "Which route?"
+   },
+   {
+    "table": {
+     "columns": [
+      "Treatment",
+      "Route if still unhappy"
+     ],
+     "rows": [
+      [
+       "Private (including hygienist at an NHS practice)",
+       "Dental Complaints Service"
+      ],
+      [
+       "NHS",
+       "Parliamentary and Health Service Ombudsman (or the patient may complain to NHS England instead of the practice)"
+      ],
+      [
+       "Mixed",
+       "Split the response; give both routes"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "Common themes this year"
+   },
+   {
+    "table": {
+     "sql": "SELECT category AS Theme, COUNT(*) AS Complaints, SUM(outcome IN ('Upheld','Partially upheld')) AS 'Upheld or partly' FROM complaints WHERE business='Dental' AND received_date >= '2026-01-01' GROUP BY 1 ORDER BY 2 DESC"
+    }
+   },
+   {
+    "h1": "Tips"
+   },
+   {
+    "bullets": [
+     "Crown failures in the guarantee period: offer a free assessment and replacement where the guarantee applies",
+     "Charges: show the treatment plan the patient signed; if it wasn't clear, refund the difference",
+     "Never discuss a complaint about one patient with another patient, or in a public area"
+    ]
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "den-harrogate-action-plan",
+  "type": "docx",
+  "title": "Tupa Dental Harrogate - Mock Inspection Action Plan",
+  "site": "dental",
+  "library": "Compliance & Audits",
+  "category": "Plan",
+  "author": "P034",
+  "owner": "P034",
+  "created": "2026-11-06",
+  "modified": "2026-11-25",
+  "version": "0.3",
+  "status": "Draft",
+  "classification": "Internal",
+  "folder": "Harrogate",
+  "review_date": "2027-01-31",
+  "summary": "DRAFT action plan for Harrogate after Rhys Morgan's mock CQC inspection on 04/11/2026: autoclave tests, emergency drugs, radiography, fire drill and records. Contains review comments.",
+  "tags": [
+   "Harrogate",
+   "mock inspection",
+   "action plan",
+   "draft",
+   "HTM 01-05"
+  ],
+  "blocks": [
+   {
+    "callout": "DRAFT v0.3 - Gemma Watts. For review by Rhys Morgan and Dr Sian Llewellyn before it goes on the practice noticeboard.",
+    "title": "Draft"
+   },
+   {
+    "kv": [
+     [
+      "Practice",
+      "Tupa Dental Harrogate (6 surgeries, mixed NHS and private)"
+     ],
+     [
+      "Mock inspection",
+      "04/11/2026 by Rhys Morgan, Dental Compliance Lead"
+     ],
+     [
+      "Last formal audit",
+      "{{sql:SELECT strftime('%d/%m/%Y', audit_date) || ' - ' || overall_rag FROM dental_audits WHERE site_id='DC01' ORDER BY audit_date DESC LIMIT 1}}"
+     ],
+     [
+      "Practice manager",
+      "Gemma Watts"
+     ]
+    ]
+   },
+   {
+    "h1": "1. Summary"
+   },
+   {
+    "p": "The practice is friendly and patients are positive, but the mock inspection found gaps that CQC would pick up, mainly in decontamination records and the emergency kit. None put patients at immediate risk, but the autoclave records must be fixed straight away.",
+    "comment": {
+     "by": "P033",
+     "text": "I'd be careful saying 'none put patients at immediate risk' - three missing Helix tests means we can't prove AC-2 was working on those days. Suggest 'no evidence of harm, but...'."
+    }
+   },
+   {
+    "h1": "2. Findings and actions"
+   },
+   {
+    "table": {
+     "columns": [
+      "No.",
+      "Finding",
+      "Action",
+      "Owner",
+      "Due",
+      "Status"
+     ],
+     "rows": [
+      [
+       "1",
+       "Autoclave AC-2: Helix test not recorded on 06/10, 13/10 and 21/10",
+       "Daily test sign-off by the nurse opening; practice manager checks the log every Friday",
+       "Gemma Watts",
+       "08/11/2026",
+       "Done"
+      ],
+      [
+       "2",
+       "Glucagon kept out of the fridge with no reduced expiry date",
+       "Replace and write the 18-month expiry on the box; add to the weekly check",
+       "Lead nurse",
+       "11/11/2026",
+       "Done"
+      ],
+      [
+       "3",
+       "Rectangular collimator not fitted in surgery 4",
+       "Fit collimator; RPS to check all surgeries",
+       "Practice RPS",
+       "30/11/2026",
+       "In progress"
+      ],
+      [
+       "4",
+       "Local rules not displayed at the OPG",
+       "Print and display the current local rules",
+       "Practice RPS",
+       "11/11/2026",
+       "Done"
+      ],
+      [
+       "5",
+       "Fire drill not recorded since April",
+       "Hold and record a drill",
+       "Gemma Watts",
+       "30/11/2026",
+       "Open"
+      ],
+      [
+       "6",
+       "Two dental nurses' CPD records missing from PeopleFirst",
+       "Upload certificates",
+       "Dental nurses",
+       "15/12/2026",
+       "Open"
+      ],
+      [
+       "7",
+       "Medical history not re-signed at 4 of 20 courses of treatment sampled",
+       "Remind dentists; reception to prompt on arrival",
+       "Associate dentists",
+       "Ongoing",
+       "Open"
+      ]
+     ]
+    },
+    "comment": {
+     "by": "P032",
+     "text": "Finding 7 is the same as Swindon's records finding. Please add 'audit 20 records again in January' so we can show improvement. And make sure nobody is keeping any recall spreadsheets - check the shared drive."
+    }
+   },
+   {
+    "h1": "3. What went well"
+   },
+   {
+    "bullets": [
+     "Excellent patient feedback (all 12 patients spoken to were positive)",
+     "Clean, well-organised decontamination room with a clear dirty-to-clean flow",
+     "All GDC registrations and indemnity current"
+    ]
+   },
+   {
+    "h1": "4. Next steps"
+   },
+   {
+    "p": "Rhys will re-visit in January. The plan goes to the Dental Clinical Governance Group in December.",
+    "comment": {
+     "by": "P005",
+     "text": "Can we also share the autoclave log fix with the other Yorkshire practices? Same nurses rotate between Harrogate and York."
+    }
+   }
+  ]
+ },
+ {
+  "id": "den-audit-reports",
+  "type": "series",
+  "site": "dental",
+  "library": "Compliance & Audits",
+  "folder": "Audit reports 2026/{{row.region}}",
+  "sql": "SELECT a.*, s.manager AS practice_manager, s.town AS town, s.nhs_udas_contracted AS udas,\n CASE a.overall_rag WHEN 'Red' THEN 'The practice is rated **Red**: there is an immediate risk or regulatory breach. The Clinical Director has been informed and a follow-up visit is required within 30 days.'\n   WHEN 'Amber' THEN 'The practice is rated **Amber**: there are significant findings but no immediate risk. A follow-up is due within 3 months.'\n   ELSE 'The practice is rated **Green**: it meets our standards, with minor actions only.' END AS rag_text,\n CASE a.medical_emergency_kit WHEN 'Complete' THEN 'All recommended medical emergency drugs and equipment were present and in date.'\n   WHEN 'Item expired' THEN 'An item in the medical emergency kit had expired. It must be replaced today and the weekly expiry check reinstated.'\n   ELSE 'An item was missing from the medical emergency kit. It must be replaced today; until then the practice must borrow from a neighbouring practice or stop sedation and extractions.' END AS kit_text,\n CASE a.gdc_registration_check WHEN 'All current' THEN 'All registrants'' GDC registrations and indemnity were current.'\n   WHEN '1 registration lapsed' THEN 'One registrant''s GDC registration had lapsed. They have been removed from the clinical rota until it is restored, and the monthly registration check must be evidenced.'\n   ELSE 'Indemnity evidence was missing for at least one associate. Obtain it within 7 days or suspend their clinical sessions.' END AS gdc_text,\n CASE a.fire_safety WHEN 'Compliant' THEN 'Fire safety arrangements were compliant.' WHEN 'Fire risk assessment overdue' THEN 'The fire risk assessment is overdue and must be renewed by a competent person within 30 days.' ELSE 'No fire drill had been recorded in the last 6 months; hold and record one within 14 days.' END AS fire_text,\n CASE a.top_finding\n   WHEN 'Decontamination: autoclave validation logs incomplete and the dirty-to-clean flow compromised' THEN 'Stop using any autoclave without a complete validation record until it is retested; redesign the decontamination room layout to restore a one-way dirty-to-clean flow.'\n   WHEN 'Records: medical history updates not recorded at every course of treatment; recall data exported outside SmileTrack' THEN 'Medical history to be updated and signed at every course of treatment; stop exporting recall data and run recalls only in SmileTrack; any exported files to be reported to the Data Protection Officer.'\n   WHEN 'Registrant GDC registration lapsed - removed from clinical rota until restored' THEN 'Monthly GDC check for every registrant, evidenced by the practice manager; cover the lapsed registrant''s sessions.'\n   WHEN 'Radiography: justification and grading of X-rays not recorded consistently' THEN 'Dentists to record justification, grade and report for every radiograph; RPS to audit 20 radiographs per dentist.'\n   WHEN 'Fire risk assessment overdue' THEN 'Commission the fire risk assessment and hold a fire drill.'\n   WHEN 'Fire drill not recorded' THEN 'Hold and record a fire drill; add drills to the practice calendar every 6 months.'\n   WHEN 'Medical emergency kit: item expired (adrenaline / oxygen checks)' THEN 'Replace expired items; weekly check by the lead nurse, signed in the log.'\n   WHEN 'Medical emergency kit: item missing (adrenaline / oxygen checks)' THEN 'Replace the missing item today; weekly check by the lead nurse, signed in the log.'\n   ELSE 'Continue current good practice; share the consent records approach with other practices.' END AS finding_action,\n COALESCE(strftime('%d/%m/%Y', a.follow_up_due), 'Next annual audit') AS follow_txt\nFROM dental_audits a JOIN sites s ON s.site_id=a.site_id WHERE a.audit_date >= '2026-05-01' ORDER BY a.audit_date, a.site_id",
+  "filename": "{{row.audit_id}} Compliance audit - {{row.site_name}}",
+  "author": "P033",
+  "classification": "Internal",
+  "category": "Audit report",
+  "doc_type_label": "Practice compliance audit",
+  "tags": [
+   "dental audit",
+   "{{row.overall_rag}}",
+   "{{row.site_name}}"
+  ],
+  "template": {
+   "type": "docx",
+   "title": "Practice Compliance Audit: {{row.site_name}} ({{row.audit_date|date}})",
+   "created": "{{row.audit_date}}",
+   "modified": "{{row.audit_date}}",
+   "version": "1.0",
+   "status": "Final",
+   "summary": "{{row.audit_id}} at {{row.site_name}} on {{row.audit_date|date}} by {{row.auditor}}: {{row.overall_rag}}. IPC {{row.ipc_score_pct}}%, radiography {{row.radiography_score_pct}}%, records {{row.records_score_pct}}%. Top finding: {{row.top_finding}}.",
+   "blocks": [
+    {
+     "kv": [
+      [
+       "Audit",
+       "{{row.audit_id}}"
+      ],
+      [
+       "Practice",
+       "{{row.site_name}}, {{row.town}} ({{row.region}})"
+      ],
+      [
+       "Contract",
+       "{{row.nhs_contract}} - {{row.surgeries}} surgeries"
+      ],
+      [
+       "Practice manager",
+       "{{row.practice_manager}}"
+      ],
+      [
+       "Date",
+       "{{row.audit_date|date}}"
+      ],
+      [
+       "Auditor",
+       "{{row.auditor}}"
+      ],
+      [
+       "Overall RAG",
+       "**{{row.overall_rag}}**"
+      ],
+      [
+       "Follow-up due",
+       "{{row.follow_txt}}"
+      ]
+     ]
+    },
+    {
+     "h1": "1. Summary"
+    },
+    {
+     "p": "{{row.rag_text}} The top finding was: **{{row.top_finding}}**."
+    },
+    {
+     "h1": "2. Scores"
+    },
+    {
+     "table": {
+      "columns": [
+       "Area",
+       "Score",
+       "Standard"
+      ],
+      "rows": [
+       [
+        "Infection prevention and decontamination (HTM 01-05)",
+        "{{row.ipc_score_pct}}%",
+        "90%"
+       ],
+       [
+        "Radiography (IR(ME)R 2017 / IRR17)",
+        "{{row.radiography_score_pct}}%",
+        "90%"
+       ],
+       [
+        "Clinical records",
+        "{{row.records_score_pct}}%",
+        "90%"
+       ],
+       [
+        "Mandatory training",
+        "{{row.training_compliance_pct}}%",
+        "95%"
+       ]
+      ]
+     }
+    },
+    {
+     "h1": "3. Safety checks"
+    },
+    {
+     "bullets": [
+      "**Medical emergencies:** {{row.kit_text}}",
+      "**Registration and indemnity:** {{row.gdc_text}}",
+      "**Fire safety:** {{row.fire_text}}"
+     ]
+    },
+    {
+     "h1": "4. Actions"
+    },
+    {
+     "table": {
+      "columns": [
+       "Action",
+       "Owner",
+       "Due"
+      ],
+      "rows": [
+       [
+        "{{row.finding_action}}",
+        "{{row.practice_manager}}",
+        "{{row.follow_txt}}"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "{{row.actions_raised}} actions were raised at this audit; {{row.actions_open}} remained open at the last update."
+    },
+    {
+     "h1": "5. Audit history for this practice"
+    },
+    {
+     "table": {
+      "sql": "SELECT audit_id AS Audit, audit_date AS Date, auditor AS Auditor, overall_rag AS RAG, ipc_score_pct AS 'IPC %', radiography_score_pct AS 'Radiography %', records_score_pct AS 'Records %', top_finding AS 'Top finding' FROM dental_audits WHERE site_id='{{row.site_id}}' ORDER BY audit_date"
+     }
+    },
+    {
+     "p": "Audit carried out against the Tupa Dental Practice Compliance Handbook (v5.0)."
+    }
+   ]
+  }
+ }
+]

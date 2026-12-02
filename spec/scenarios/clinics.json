@@ -1,0 +1,102 @@
+[
+ {
+  "id": "S-CLN-01",
+  "title": "How much is a GP appointment?",
+  "level": "Foundation",
+  "module": "Copilot Chat basics",
+  "persona": "P031",
+  "context": "A receptionist has a self-pay patient on the phone asking what a GP appointment costs and what happens if they cancel.",
+  "goal": "Use Copilot to find the self-pay GP fees and cancellation terms.",
+  "task_steps": [
+   "Ask Copilot the question in plain words",
+   "Check the answer cites the 2026 price list",
+   "Ask a follow-up about cancellations"
+  ],
+  "sample_prompts": [
+   "How much is a private GP appointment at our clinics?",
+   "And a 30-minute one?",
+   "What if the patient cancels the morning of the appointment?"
+  ],
+  "success_criteria": [
+   "£89 for 15 minutes; £159 for 30 minutes; £109 same-day",
+   "Late cancellations (under 24 hours) charged in full",
+   "Cites the Private GP and Clinic Price List 2026"
+  ],
+  "data_sources": [
+   "cln-gp-price-list"
+  ],
+  "fact_ids": [
+   "cln_gp_fee"
+  ],
+  "trainer_notes": "Plan scenario 7."
+ },
+ {
+  "id": "S-CLN-02",
+  "title": "What changed in the abnormal results procedure?",
+  "level": "Intermediate",
+  "module": "Copilot in Word",
+  "persona": "P030",
+  "context": "After INC-7308 at Canary Wharf, a new clinic manager asks why the procedure looks the way it does and what they personally must do.",
+  "goal": "Compare v1 and v2 and explain the changes, the incidents behind them, and the manager's daily duty.",
+  "task_steps": [
+   "Open both versions in Clinical Protocols",
+   "Ask Copilot to compare them",
+   "Ask what the clinic manager must do each day",
+   "Check against the fail-safe checklist page"
+  ],
+  "sample_prompts": [
+   "Compare version 1 and 2 of the Abnormal Results Management Procedure.",
+   "Which incidents led to version 2?",
+   "What must I do every day as a clinic manager?"
+  ],
+  "success_criteria": [
+   "48-hour review, daily fail-safe log, named deputy, escalation, monthly audit",
+   "INC-7027 and INC-7065 named",
+   "16:00 log routine described"
+  ],
+  "data_sources": [
+   "cln-abnormal-results-v1",
+   "cln-abnormal-results-v2",
+   "cln-page-failsafe-checklist"
+  ],
+  "fact_ids": [
+   "cln_abnormal_v2_changes",
+   "cg_abnormal_results_incidents"
+  ]
+ },
+ {
+  "id": "S-CLN-03",
+  "title": "Clean the ClinicOne export",
+  "level": "Intermediate",
+  "module": "Copilot in Excel",
+  "persona": "P031",
+  "context": "Natalie has pulled raw activity data from ClinicOne for the board pack and it is full of formatting problems.",
+  "goal": "Use Copilot in Excel to find and fix the data quality issues, then compare totals with the clean performance pack.",
+  "task_steps": [
+   "Open the ClinicOne activity export",
+   "Ask Copilot to list the data quality problems",
+   "Fix dates, text numbers, site names and duplicates",
+   "Check November totals against the performance pack"
+  ],
+  "sample_prompts": [
+   "What data quality problems can you see in this sheet?",
+   "Standardise the Month column as dates.",
+   "Find duplicate rows using Row ID.",
+   "Total November health assessments."
+  ],
+  "success_criteria": [
+   "Finds mixed date formats, numbers as text, inconsistent names, duplicates",
+   "November health assessments total {{fact:cln_nov_health_assessments}} after cleaning",
+   "Uses Row ID to de-duplicate"
+  ],
+  "data_sources": [
+   "cln-clinicone-export",
+   "cln-performance-pack"
+  ],
+  "fact_ids": [
+   "cln_nov_health_assessments",
+   "cln_nov_revenue"
+  ],
+  "trainer_notes": "The planted issues are listed in Trainer Pack/Messy Data Key.xlsx."
+ }
+]

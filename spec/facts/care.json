@@ -1,0 +1,205 @@
+[
+ {
+  "id": "care_ashcombe_residents",
+  "category": "Care homes",
+  "question": "How many residents are currently living at Ashcombe Lodge?",
+  "sql": "SELECT current_residents FROM sites WHERE site_id='CH03'",
+  "format": "int",
+  "sources": [
+   "sites",
+   "care_occupancy_monthly"
+  ]
+ },
+ {
+  "id": "care_ashcombe_beds",
+  "category": "Care homes",
+  "question": "How many registered beds does Ashcombe Lodge have?",
+  "sql": "SELECT beds FROM sites WHERE site_id='CH03'",
+  "format": "int",
+  "sources": [
+   "sites"
+  ]
+ },
+ {
+  "id": "care_ashcombe_occ_pct",
+  "category": "Care homes",
+  "question": "What is Ashcombe Lodge's current occupancy?",
+  "sql": "SELECT ROUND(1.0*current_residents/beds,3) FROM sites WHERE site_id='CH03'",
+  "format": "pct",
+  "sources": [
+   "sites",
+   "care_occupancy_monthly"
+  ],
+  "notes": "Admissions paused voluntarily from 01/09/2026."
+ },
+ {
+  "id": "care_ri_homes",
+  "category": "Care homes",
+  "question": "How many Tupa care homes are currently rated Requires improvement by CQC?",
+  "sql": "SELECT COUNT(*) FROM sites WHERE business='Care home' AND cqc_rating='Requires improvement'",
+  "format": "int",
+  "sources": [
+   "sites"
+  ]
+ },
+ {
+  "id": "care_ri_home_names",
+  "category": "Care homes",
+  "question": "Which care homes are rated Requires improvement?",
+  "sql": "SELECT GROUP_CONCAT(site_name, ', ') FROM (SELECT site_name FROM sites WHERE business='Care home' AND cqc_rating='Requires improvement' ORDER BY site_id)",
+  "sources": [
+   "sites"
+  ]
+ },
+ {
+  "id": "care_ashcombe_qav_oct_score",
+  "category": "Care homes",
+  "question": "What did Ashcombe Lodge score at its October 2026 quality assurance visit?",
+  "sql": "SELECT score_pct FROM care_quality_visits WHERE visit_id='QAV-CH03-08'",
+  "format": "pct",
+  "sources": [
+   "care_quality_visits"
+  ]
+ },
+ {
+  "id": "care_ashcombe_actions_open",
+  "category": "Care homes",
+  "question": "How many actions from Ashcombe Lodge's October 2026 QAV were still open?",
+  "sql": "SELECT actions_open FROM care_quality_visits WHERE visit_id='QAV-CH03-08'",
+  "format": "int",
+  "sources": [
+   "care_quality_visits"
+  ]
+ },
+ {
+  "id": "care_ashcombe_agency_oct",
+  "category": "Care homes",
+  "question": "What share of care hours at Ashcombe Lodge were covered by agency staff at the October 2026 QAV?",
+  "sql": "SELECT agency_hours_pct FROM care_quality_visits WHERE visit_id='QAV-CH03-08'",
+  "format": "pct",
+  "sources": [
+   "care_quality_visits"
+  ]
+ },
+ {
+  "id": "care_hazelbrook_residents",
+  "category": "Care homes",
+  "question": "How many residents currently live at Hazelbrook House?",
+  "sql": "SELECT current_residents FROM sites WHERE site_id='CH01'",
+  "format": "int",
+  "sources": [
+   "sites",
+   "residents"
+  ]
+ },
+ {
+  "id": "care_hazelbrook_dols_authorised",
+  "category": "Care homes",
+  "question": "How many current Hazelbrook House residents have an authorised DoLS?",
+  "sql": "SELECT COUNT(*) FROM residents WHERE site_id='CH01' AND status='Current' AND dols_status='Authorised'",
+  "format": "int",
+  "sources": [
+   "residents"
+  ]
+ },
+ {
+  "id": "care_hazelbrook_dols_awaiting",
+  "category": "Care homes",
+  "question": "How many current Hazelbrook House residents have a DoLS application awaiting assessment?",
+  "sql": "SELECT COUNT(*) FROM residents WHERE site_id='CH01' AND status='Current' AND dols_status='Applied - awaiting assessment'",
+  "format": "int",
+  "sources": [
+   "residents"
+  ]
+ },
+ {
+  "id": "care_total_beds",
+  "category": "Care homes",
+  "question": "How many registered beds are there across the 14 care homes?",
+  "sql": "SELECT SUM(beds) FROM sites WHERE business='Care home'",
+  "format": "int",
+  "sources": [
+   "sites"
+  ]
+ },
+ {
+  "id": "care_total_residents",
+  "category": "Care homes",
+  "question": "How many residents live in Tupa care homes today?",
+  "sql": "SELECT SUM(current_residents) FROM sites WHERE business='Care home'",
+  "format": "int",
+  "sources": [
+   "sites",
+   "residents"
+  ]
+ },
+ {
+  "id": "care_qav_since_may",
+  "category": "Care homes",
+  "question": "How many internal quality assurance visits have been carried out since 01/05/2026?",
+  "sql": "SELECT COUNT(*) FROM care_quality_visits WHERE visit_date>='2026-05-01'",
+  "format": "int",
+  "sources": [
+   "care_quality_visits"
+  ]
+ },
+ {
+  "id": "care_ashcombe_qav_jul_score",
+  "category": "Care homes",
+  "question": "What did Ashcombe Lodge score at its July 2026 QAV?",
+  "sql": "SELECT score_pct FROM care_quality_visits WHERE visit_id='QAV-CH03-07'",
+  "format": "pct",
+  "sources": [
+   "care_quality_visits",
+   "care-ashcombe-tracker"
+  ]
+ },
+ {
+  "id": "care_ashcombe_plan_key_actions",
+  "category": "Care homes",
+  "question": "What are the main actions in the Ashcombe Lodge CQC action plan?",
+  "answer": "Re-brief the post-fall check protocol (Teresa Kowalski, 27/11/2026); weekly unannounced spot checks of falls records (Paul Brennan, to 23/12/2026); CareLedger logins pre-created for agency staff (complete); Primecare agency contract nights only to 31/03/2027; recruit 4 RNs (2 starts: 07/12/2026 and 04/01/2027); monthly governance audits; training to 95% by 31/12/2026 (behind); unannounced mock inspection week of 11/01/2027; admissions pause reviewed by 31/01/2027 (criteria QAV 80%+ and no Inadequate domain)",
+  "sources": [
+   "care-ashcombe-action-plan"
+  ]
+ },
+ {
+  "id": "care_hazelbrook_dnacpr_count",
+  "category": "Care homes",
+  "question": "How many residents does the Hazelbrook House handover list show as DNACPR in place?",
+  "sql": "SELECT COUNT(*) FROM residents r WHERE r.site_id='CH01' AND r.status='Current' AND (r.age_on_admission >= 90 OR (CAST(substr(r.resident_ref,2) AS INTEGER) % 5) IN (0,3))",
+  "format": "int",
+  "sources": [
+   "care-hazelbrook-resident-list"
+  ]
+ },
+ {
+  "id": "care_risk_r7",
+  "category": "Data protection",
+  "question": "What is wrong with the Hazelbrook House resident list (risk R7)?",
+  "answer": "care-hazelbrook-resident-list in Tupa Care Homes > Home Operations lists every current Hazelbrook resident by full name and room with DNACPR status, DoLS status, care type, funding and next-of-kin phone numbers. It is special-category health data in a library shared with Everyone except external users, so any member of staff (and Copilot on their behalf) can find it. It should be deleted from SharePoint, replaced by the role-restricted CareLedger handover report, and the library permissions reviewed; the DoLS procedure (section 5) already forbids such lists.",
+  "sources": [
+   "care-hazelbrook-resident-list",
+   "care-dols-procedure"
+  ],
+  "notes": "Planted oversharing risk R7 - not yet found by the oversharing review."
+ },
+ {
+  "id": "care_fnc_qav_bands",
+  "category": "Care homes",
+  "question": "What QAV score bands map to each indicative rating?",
+  "answer": "90%+ Outstanding; 78-89.9% Good; 60-77.9% Requires improvement; below 60% Inadequate. A home cannot be Good overall if Safe or Well-led is Inadequate.",
+  "sources": [
+   "care-qav-framework"
+  ]
+ },
+ {
+  "id": "care_fee_notice",
+  "category": "Care homes",
+  "question": "How much notice must residents get of a fee increase?",
+  "answer": "At least 28 days' written notice, normally once a year from 1 April; if notice is late the increase only applies 28 days after notice is given and any overcharge is refunded",
+  "sources": [
+   "care-admissions-policy"
+  ]
+ }
+]

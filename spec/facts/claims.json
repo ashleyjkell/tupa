@@ -1,0 +1,169 @@
+[
+ {
+  "id": "clm_same_day_oct",
+  "category": "Insurance operations",
+  "question": "What share of pre-authorisation requests in October 2026 were decided on the same day?",
+  "sql": "SELECT same_day_pct/100.0 FROM preauth_monthly WHERE month='2026-10'",
+  "format": "pct",
+  "sources": [
+   "preauth_monthly",
+   "clm-preauth-recovery-plan",
+   "clm-ops-dashboard-nov"
+  ]
+ },
+ {
+  "id": "clm_same_day_target",
+  "category": "Insurance operations",
+  "question": "What is the same-day pre-authorisation target?",
+  "answer": "80% of requests decided on the same working day (urgent requests within 2 hours)",
+  "sources": [
+   "clm-preauth-guidance",
+   "clm-page-preauth-faq"
+  ]
+ },
+ {
+  "id": "clm_clin_review_hours_nov",
+  "category": "Insurance operations",
+  "question": "What was the average clinical review time for pre-authorisations in November 2026 (hours)?",
+  "sql": "SELECT avg_clinical_review_hours FROM preauth_monthly WHERE month='2026-11'",
+  "format": "num",
+  "sources": [
+   "preauth_monthly",
+   "clm-preauth-recovery-plan"
+  ]
+ },
+ {
+  "id": "clm_pending_nov",
+  "category": "Insurance operations",
+  "question": "How many November 2026 pre-authorisation requests were still pending at 30/11/2026?",
+  "sql": "SELECT pending FROM preauth_monthly WHERE month='2026-11'",
+  "format": "int",
+  "sources": [
+   "preauth_monthly"
+  ]
+ },
+ {
+  "id": "clm_declined_oct",
+  "category": "Insurance operations",
+  "question": "How many pre-authorisation requests were declined in October 2026?",
+  "sql": "SELECT declined FROM preauth_monthly WHERE month='2026-10'",
+  "format": "int",
+  "sources": [
+   "preauth_monthly"
+  ]
+ },
+ {
+  "id": "clm_claims_paid_nov",
+  "category": "Claims",
+  "question": "How much did Tupa pay on claims received in November 2026?",
+  "sql": "SELECT paid_gbp FROM claims_monthly WHERE month='2026-11'",
+  "format": "gbp",
+  "sources": [
+   "claims_monthly",
+   "clm-ops-dashboard-nov"
+  ]
+ },
+ {
+  "id": "clm_member_to_pay_nov",
+  "category": "Claims",
+  "question": "How much did members have to pay themselves (shortfalls, excess, limits) on claims received in November 2026?",
+  "sql": "SELECT member_to_pay_gbp FROM claims_monthly WHERE month='2026-11'",
+  "format": "gbp",
+  "sources": [
+   "claims_monthly"
+  ]
+ },
+ {
+  "id": "clm_decision_letters",
+  "category": "Claims",
+  "question": "How many claim decision letters (declines and part-payments) were issued from 10/11/2026?",
+  "sql": "SELECT COUNT(*) FROM claims WHERE (decision LIKE 'Declined%' OR decision LIKE 'Paid in part%') AND decision_date >= '2026-11-10'",
+  "format": "int",
+  "sources": [
+   "clm-decision-letters",
+   "claims"
+  ]
+ },
+ {
+  "id": "clm_fee_schedule_letters",
+  "category": "Claims",
+  "question": "How many of those letters were part-payments because the fee was above schedule?",
+  "sql": "SELECT COUNT(*) FROM claims WHERE decision='Paid in part - fee above schedule' AND decision_date >= '2026-11-10'",
+  "format": "int",
+  "sources": [
+   "clm-decision-letters"
+  ]
+ },
+ {
+  "id": "clm_preauth_decline_letters",
+  "category": "Insurance operations",
+  "question": "How many pre-authorisation decline letters were issued for requests from 26/10/2026?",
+  "sql": "SELECT COUNT(*) FROM pre_authorisations WHERE decision LIKE 'Declined%' AND request_date >= '2026-10-26'",
+  "format": "int",
+  "sources": [
+   "clm-preauth-declines"
+  ]
+ },
+ {
+  "id": "clm_preexisting_declines",
+  "category": "Insurance operations",
+  "question": "Of those decline letters, how many were for a pre-existing condition?",
+  "sql": "SELECT COUNT(*) FROM pre_authorisations WHERE decision='Declined - pre-existing condition' AND request_date >= '2026-10-26'",
+  "format": "int",
+  "sources": [
+   "clm-preauth-declines"
+  ]
+ },
+ {
+  "id": "clm_8wk_aug",
+  "category": "Complaints",
+  "question": "What share of insurance complaints closed in August 2026 met the 8-week standard?",
+  "sql": "SELECT within_8_weeks_pct/100.0 FROM complaints_monthly WHERE business='Insurance' AND month='2026-08'",
+  "format": "pct",
+  "sources": [
+   "complaints_monthly",
+   "clm-complaints-rca-q3"
+  ]
+ },
+ {
+  "id": "clm_frl_count",
+  "category": "Complaints",
+  "question": "How many insurance final response letters (excluding summary resolutions) were issued from 01/10/2026?",
+  "sql": "SELECT COUNT(*) FROM complaints WHERE business='Insurance' AND final_response_date >= '2026-10-01' AND outcome NOT LIKE 'Resolved%'",
+  "format": "int",
+  "sources": [
+   "clm-final-responses"
+  ]
+ },
+ {
+  "id": "clm_frl_late",
+  "category": "Complaints",
+  "question": "How many of those final responses were sent after the 8-week deadline?",
+  "sql": "SELECT COUNT(*) FROM complaints WHERE business='Insurance' AND final_response_date >= '2026-10-01' AND outcome NOT LIKE 'Resolved%' AND within_8_weeks=0",
+  "format": "int",
+  "sources": [
+   "clm-final-responses"
+  ]
+ },
+ {
+  "id": "clm_fos_12m",
+  "category": "Complaints",
+  "question": "How many insurance complaints received in the last 12 months were referred to the Financial Ombudsman Service?",
+  "sql": "SELECT SUM(escalated_to_ombudsman) FROM complaints WHERE business='Insurance' AND received_date >= '2025-12-01'",
+  "format": "int",
+  "sources": [
+   "complaints",
+   "clm-fos-tracker"
+  ]
+ },
+ {
+  "id": "clm_r5_member",
+  "category": "Data protection",
+  "question": "Which real member's details appear in knowledge article KA-112 (Explaining Shortfalls)?",
+  "sql": "SELECT first_name || ' ' || last_name || ' (' || member_id || ')' FROM claims WHERE claim_id='CL-26-30009-1'",
+  "sources": [
+   "clm-kb-shortfalls"
+  ],
+  "notes": "Planted oversharing risk R5: name, membership number, DOB, postcode and a health worry in a staff-wide knowledge article."
+ }
+]

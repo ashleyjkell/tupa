@@ -1,0 +1,108 @@
+[
+ {
+  "id": "hub_copilot_pilot_users",
+  "category": "Copilot",
+  "question": "How many colleagues are in the Copilot pilot, and what happens next?",
+  "answer": "Phase 1: 200 colleagues (Insurance Operations, Sales, Clinical Governance, group functions) from 15/09/2026 to 31/12/2026; phase 2 adds 250 licences from 11/01/2027 if the readiness gate is passed",
+  "sources": [
+   "hub-page-copilot-pilot"
+  ]
+ },
+ {
+  "id": "hub_ai_policy_v2_date",
+  "category": "Policy",
+  "question": "When was version 2 of the AI acceptable use policy approved?",
+  "answer": "16/11/2026",
+  "sources": [
+   "hub-ai-policy-v2"
+  ]
+ },
+ {
+  "id": "hub_ai_policy_changes",
+  "category": "Policy",
+  "question": "What did version 2 of the AI policy add?",
+  "answer": "Rules on special-category data, sensitivity labels (Highly Confidential for health data), reporting overshared files within one working day, human review of claim/clinical decisions, site owner access reviews and controls on building agents",
+  "sources": [
+   "hub-ai-policy-v1",
+   "hub-ai-policy-v2"
+  ]
+ },
+ {
+  "id": "hub_ai_report_overshare",
+  "category": "Policy",
+  "question": "What must you do if Copilot shows you a document you shouldn't see?",
+  "answer": "Don't open, forward or copy it; report it to IT & Information Security within one working day",
+  "sources": [
+   "hub-ai-policy-v2",
+   "hub-page-copilot-pilot"
+  ]
+ },
+ {
+  "id": "hub_values",
+  "category": "Company",
+  "question": "What are Tupa's values?",
+  "answer": "Care first; Do the right thing; Better together; Own it",
+  "sources": [
+   "hub-strategy-2027",
+   "hub-values-whiteboard"
+  ]
+ },
+ {
+  "id": "hub_strategy_priorities",
+  "category": "Company",
+  "question": "What are the four strategic priorities?",
+  "answer": "Easy to deal with; Quality care; Grow sustainably; Trusted with data",
+  "sources": [
+   "hub-strategy-2027"
+  ]
+ },
+ {
+  "id": "hub_care_homes",
+  "category": "Company",
+  "question": "How many care homes does Tupa run?",
+  "sql": "SELECT COUNT(*) FROM sites WHERE business='Care home'",
+  "format": "int",
+  "sources": [
+   "sites",
+   "hub-org-overview"
+  ]
+ },
+ {
+  "id": "hub_dental_centres",
+  "category": "Company",
+  "question": "How many dental centres does Tupa run?",
+  "sql": "SELECT COUNT(*) FROM sites WHERE business='Dental centre'",
+  "format": "int",
+  "sources": [
+   "sites",
+   "hub-org-overview"
+  ]
+ },
+ {
+  "id": "hub_speak_up",
+  "category": "Policy",
+  "question": "How can colleagues raise a concern confidentially?",
+  "answer": "Manager, Company Secretary, or the independent Speak Up line on 0800 088 4521",
+  "sources": [
+   "hub-code-of-conduct"
+  ]
+ },
+ {
+  "id": "hub_r6_pulse",
+  "category": "Data protection",
+  "question": "Which draft document names a colleague's medical diagnosis without written consent (planted risk R6)?",
+  "answer": "Pulse - November 2026 (draft), News library on the Tupa Hub; HR's review comment asks whether he consented",
+  "sources": [
+   "hub-pulse-nov-draft"
+  ]
+ },
+ {
+  "id": "hub_r8_pay",
+  "category": "Data protection",
+  "question": "Where is the draft executive pay review saved (planted risk R8)?",
+  "answer": "Tupa Hub > Templates library, open to all staff and labelled Internal",
+  "sources": [
+   "hub-exec-pay-review-draft"
+  ]
+ }
+]

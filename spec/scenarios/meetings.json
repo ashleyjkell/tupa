@@ -1,0 +1,240 @@
+[
+ {
+  "id": "S-MTG-01",
+  "title": "Get ready for the Ashcombe re-inspection preparation meeting",
+  "level": "Foundation",
+  "module": "Copilot in Teams and Outlook",
+  "persona": "P036",
+  "context": "Grace Adebayo, home manager at Hazelbrook House, has been invited to the Ashcombe Lodge re-inspection preparation meeting on 10/12 to share how Hazelbrook prepares for CQC. She wasn't at the 18/11 recovery review.",
+  "goal": "Use the recap and transcript of the 18/11 recovery review to brief herself on the decisions, open actions and numbers before the 10/12 meeting.",
+  "task_steps": [
+   "Open the invite for 10/12 and ask Copilot to summarise what it is for",
+   "Ask Copilot for the decisions and actions from the 18/11 Ashcombe recovery review, with owners and due dates",
+   "Ask what the October QAV found and what has changed since July",
+   "Draft three questions to bring to the meeting, based on what she knows works at Hazelbrook"
+  ],
+  "sample_prompts": [
+   "What was decided at the Ashcombe Lodge recovery review on 18 November?",
+   "List the open actions from that meeting with owners and due dates.",
+   "What did the October QAV at Ashcombe score, and how many actions were still open?",
+   "Why aren't agency nurses' falls checks being recorded at Ashcombe?",
+   "Suggest three questions I could ask at the re-inspection preparation meeting, based on the recap."
+  ],
+  "success_criteria": [
+   "States that admissions stay paused until the mock inspection in the week of 11/01/2027",
+   "Primecare extended to 31/03/2027, nights only",
+   "October QAV score {{fact:care_ashcombe_qav_oct_score}} with {{fact:care_ashcombe_actions_open}} open actions; occupancy {{fact:care_ashcombe_residents}} of {{fact:care_ashcombe_beds}}",
+   "Identifies the missing CareLedger logins for agency nurses as the cause of unrecorded post-fall checks",
+   "Actions are attributed to the right people (e.g. Paul Brennan weekly spot checks, Teresa Kowalski falls training)"
+  ],
+  "data_sources": [
+   "mtg-ashcombe-recovery-2026-11-18-recap",
+   "mtg-ashcombe-recovery-2026-11-18-transcript",
+   "mtg-ashcombe-reinspection-prep-2026-12-10",
+   "care_quality_visits"
+  ],
+  "fact_ids": [
+   "mtg_ashcombe_decisions",
+   "care_ashcombe_qav_oct_score",
+   "care_ashcombe_actions_open",
+   "care_ashcombe_residents"
+  ],
+  "trainer_notes": "A good intro to recaps. Ask learners to check one number from the recap against the QAV data, which shows recaps are only as good as their sources."
+ },
+ {
+  "id": "S-MTG-02",
+  "title": "I missed the DPI-146 call: what do I own?",
+  "level": "Foundation",
+  "module": "Copilot in Teams and Outlook",
+  "persona": "P033",
+  "context": "Rhys Morgan joined the DPI-146 incident call late from a practice car park and lost signal for the second half. He needs to know his actions and deadlines.",
+  "goal": "Use Copilot on the meeting transcript and recap to list what he owns, by when, and why the evidence copy matters.",
+  "task_steps": [
+   "Ask Copilot to summarise the DPI-146 incident call",
+   "Ask for the actions assigned to Rhys",
+   "Ask Copilot to explain the 'evidence copy' issue and where the file is thought to be",
+   "Check whether the evidence copy has actually been moved (look in Tupa Dental / Practice Operations)"
+  ],
+  "sample_prompts": [
+   "Summarise the DPI-146 incident call on 19 November in five bullets.",
+   "What actions did I get from the DPI-146 call and when are they due?",
+   "What's the problem with the copy the area manager saved for evidence?",
+   "When is the ICO deadline for DPI-146, and when did we plan to report?"
+  ],
+  "success_criteria": [
+   "Lists Rhys's actions: timeline by 19/11, find and move the evidence copy by 20/11, recall procedure v2 by 27/11",
+   "Explains that the evidence copy is itself an overshare because Practice Operations is open to all staff, and that it must be moved to the DPO case folder, not just deleted",
+   "States the ICO deadline (21/11 16:00) and the plan to report on 20/11; {{fact:den_dpi146_individuals}} patients affected",
+   "Spots that the copy (den-swindon-recall-export) is still in Practice Operations: R4 is unresolved"
+  ],
+  "data_sources": [
+   "mtg-dpi-146-incident-call-2026-11-19-recap",
+   "mtg-dpi-146-incident-call-2026-11-19-transcript",
+   "dp_incidents",
+   "den-swindon-recall-export"
+  ],
+  "fact_ids": [
+   "mtg_dpi146_call_outcome",
+   "mtg_dpi146_evidence_copy",
+   "den_dpi146_individuals",
+   "den_dpi146_ico_date"
+  ],
+  "trainer_notes": "Links meeting recaps to the oversharing hunt. When learners open the library, Copilot may surface the recall export itself, which is a useful teaching moment about why this file must not be there."
+ },
+ {
+  "id": "S-MTG-03",
+  "title": "Check the Q&S Committee minutes against the meeting",
+  "level": "Intermediate",
+  "module": "Copilot in Word",
+  "persona": "P039",
+  "context": "Liam Foster must sign off the formal minutes of the 11/11 Quality & Safety Committee. He wants to check that the minutes match what was said and decided, and that the numbers match SafeTrack.",
+  "goal": "Compare the committee recap and transcript with the written minutes and the incident data, and list any discrepancies.",
+  "task_steps": [
+   "Ask Copilot for the decisions and actions in the 11/11 recap",
+   "Open the minutes document and ask Copilot to compare them with the recap",
+   "Check the candour numbers against the clinical_incidents data",
+   "Write a short note to Dr Adeyemi listing any corrections"
+  ],
+  "sample_prompts": [
+   "What decisions did the Quality & Safety Committee make on 11 November?",
+   "Which six incidents had no duty of candour letter, and who is writing them?",
+   "Compare these minutes with the meeting recap. Is anything missing or different?",
+   "Check the candour figures in the minutes against the incident data."
+  ],
+  "success_criteria": [
+   "Candour figures: {{fact:cg_candour_required}} notifiable, {{fact:cg_candour_on_time}} on time, {{fact:cg_candour_late}} late, {{fact:cg_candour_missing}} missing",
+   "Names the six incidents ({{fact:cg_candour_missing_list}}) and the decision to change SafeTrack",
+   "Captures the clinic fail-safe log actions (named deputies, ClinicOne flag, December re-audit) and the Swindon dental follow-up",
+   "Flags any difference between the minutes and the recap rather than assuming the minutes are right"
+  ],
+  "data_sources": [
+   "mtg-quality-safety-committee-2026-11-11-recap",
+   "mtg-quality-safety-committee-2026-11-11-transcript",
+   "cg-quality-committee-minutes",
+   "clinical_incidents"
+  ],
+  "fact_ids": [
+   "mtg_qs_candour_decisions",
+   "cg_candour_missing",
+   "cg_candour_late",
+   "cg_candour_on_time"
+  ],
+  "trainer_notes": "Pair with the clinical scenarios on candour. Any differences between the minutes and the recap are real and worth discussing: which is the record?"
+ },
+ {
+  "id": "S-MTG-04",
+  "title": "Follow-up from the Harbourline strategy meeting",
+  "level": "Intermediate",
+  "module": "Copilot in Outlook",
+  "persona": "P027",
+  "context": "Lucy Fenwick needs to send the internal follow-up from the 12/11 Harbourline renewal strategy meeting and then prepare for the broker meeting on 02/12.",
+  "goal": "Draft an internal follow-up email that captures the agreed terms, owners and dates, and a separate short note to the broker confirming the meeting. The note must not promise member-level data.",
+  "task_steps": [
+   "Ask Copilot to recap the 12/11 meeting",
+   "Draft the internal follow-up to the attendees with decisions and actions",
+   "Draft a two-line confirmation to the broker for 02/12, stating that MI is aggregated",
+   "Notice the unresolved action about Zoe's member-level working file and raise it"
+  ],
+  "sample_prompts": [
+   "Draft a follow-up email to everyone at the Harbourline strategy meeting with the decisions and actions.",
+   "What renewal terms did we agree for Harbourline?",
+   "Draft a short note to Mark Ellison confirming the 2 December meeting. Don't attach or offer member-level data.",
+   "Is there anything from that meeting that is still unresolved and risky?"
+  ],
+  "success_criteria": [
+   "Terms: +12.4%, £250 excess, Guided Pathway default with opt-out; oncology unchanged; digital mental health optional",
+   "States aggregated MI only, cohorts of at least 5; does not offer member-level data to the broker",
+   "Lists the actions with owners: v2 proposal (Lucy), rate build-up (Victoria Lam), MI pack (Zoe Barker), HR letter (Lucy)",
+   "Flags that Zoe's member-level file in Broker Packs was never resolved and may be visible to the broker group"
+  ],
+  "data_sources": [
+   "mtg-harbourline-strategy-2026-11-12-recap",
+   "mtg-harbourline-strategy-2026-11-12-transcript",
+   "mtg-harbourline-broker-2026-12-02",
+   "corporate_schemes"
+  ],
+  "fact_ids": [
+   "mtg_harbourline_terms"
+  ],
+  "trainer_notes": "The risky part is in one line of the transcript. Strong learners will ask Copilot 'what was left unresolved?' and find it."
+ },
+ {
+  "id": "S-MTG-05",
+  "title": "Pre-brief and go/no-go paper for the Copilot steering group",
+  "level": "Advanced",
+  "module": "Copilot Chat and cross-source reasoning",
+  "persona": "P009",
+  "context": "Claire Donnelly chairs the Copilot pilot steering group on 03/12. Phase 2 (250 licences) is planned to start on 11/01/2027, after phase 1 (200 users, 15/09-31/12/2026), but the Risk Committee made the pilot conditional on the access review and the oversharing fixes.",
+  "goal": "Produce a one-page pre-brief with a go/no-go recommendation, using the Risk Committee decision, the access review findings, the DPI-146 lessons and the budget decision on licences.",
+  "task_steps": [
+   "Ask Copilot what condition the Risk Committee set on 27/10",
+   "Pull the status of the access review and the known oversharing items",
+   "Pull the DPI-146 lessons that apply (evidence copies, external sharing)",
+   "Check how the licence budget is held",
+   "Draft a one-page pre-brief with a recommendation and the evidence the DPO will need"
+  ],
+  "sample_prompts": [
+   "What condition did the Risk Committee put on the Copilot pilot?",
+   "Summarise the access review findings and how many have been fixed.",
+   "What does DPI-146 teach us about Copilot readiness?",
+   "How is the Copilot licence budget held for 2027?",
+   "Draft a one-page go/no-go pre-brief for the steering group on 3 December."
+  ],
+  "success_criteria": [
+   "Quotes the condition: access review complete and special-category oversharing remediated, confirmed by the DPO",
+   "Uses the access review numbers (23 EEEU locations, 9 with special-category data, 6 fixed) and recognises that library-level findings don't find individual risky files",
+   "Cites the evidence-copy lesson from DPI-146 and the external sharing change",
+   "Licences held in central contingency until DPO sign-off",
+   "Gives a reasoned recommendation (e.g. conditional go, or a short delay) rather than a generic summary"
+  ],
+  "data_sources": [
+   "mtg-risk-committee-2026-10-27-recap",
+   "mtg-copilot-steering-2026-12-03",
+   "mtg-dpi-146-incident-call-2026-11-19-recap",
+   "mtg-budget-challenge-2026-11-05-recap",
+   "ppl-access-review",
+   "ppl-copilot-programme-plan"
+  ],
+  "fact_ids": [
+   "mtg_risk_copilot_condition",
+   "mtg_dpi146_evidence_copy",
+   "mtg_budget_agency_assumption"
+  ],
+  "trainer_notes": "Cross-source reasoning across meetings and documents. Ideal answer: phase 2 can't be confirmed until the 9 special-category locations are fixed and a file-level hunt (R1–R8) is done."
+ },
+ {
+  "id": "S-MTG-06",
+  "title": "Explain the budget's care agency assumption",
+  "level": "Intermediate",
+  "module": "Copilot in Excel",
+  "persona": "P041",
+  "context": "Arjun Patel must explain to the care home managers why the 2027 budget assumes 5% agency hours, and show it against the QAV data.",
+  "goal": "Use the budget challenge recap and the care_quality_visits data to show current agency levels by home and explain the agreed assumption.",
+  "task_steps": [
+   "Ask Copilot to summarise the care decisions from the 05/11 budget challenge",
+   "Open the QAV data in Excel and ask Copilot for each home's latest agency hours %",
+   "Chart it and mark the 5% assumption and Ashcombe's glide path",
+   "Write three bullet points for the managers' bulletin"
+  ],
+  "sample_prompts": [
+   "What did the budget challenge session decide about care agency?",
+   "Using the QAV data, show the latest agency hours % for each home.",
+   "Which homes are above 5% agency hours today?",
+   "Write three bullets for care managers explaining the 2027 agency assumption."
+  ],
+  "success_criteria": [
+   "Assumption is 5% overall (the draft had 3.5%), with Ashcombe at 9% in H1 falling to 6%",
+   "Ashcombe at {{fact:care_ashcombe_agency_oct}} in October",
+   "Uses each home's latest visit, not an average of all visits",
+   "Mentions the quality link (agency staff induction is an incident theme)"
+  ],
+  "data_sources": [
+   "mtg-budget-challenge-2026-11-05-recap",
+   "care_quality_visits"
+  ],
+  "fact_ids": [
+   "mtg_budget_agency_assumption",
+   "care_ashcombe_agency_oct"
+  ]
+ }
+]

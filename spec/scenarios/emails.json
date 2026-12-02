@@ -1,0 +1,177 @@
+[
+ {
+  "id": "S-EM-01",
+  "title": "Summarise the DPI-146 thread",
+  "level": "Foundation",
+  "module": "Copilot in Outlook",
+  "persona": "P005",
+  "context": "Priya has been copied into a long thread about the Swindon recall list breach and needs to brief the Board.",
+  "goal": "Use Copilot to summarise the thread: what happened, what has been done, and what is still open.",
+  "task_steps": [
+   "Open the DPI-146 thread in Outlook",
+   "Select 'Summarise' with Copilot",
+   "Ask follow-up questions about open actions",
+   "Check the summary against the emails"
+  ],
+  "sample_prompts": [
+   "Summarise this thread.",
+   "What is still outstanding and who owns it?",
+   "Give me a timeline from 02/11 to 27/11.",
+   "Write a five-line update for the Board."
+  ],
+  "success_criteria": [
+   "States {{fact:den_dpi146_individuals}} patients, the 'anyone' link, link disabled 18/11, ICO 20/11",
+   "Mentions external sharing off on dental OneDrives from 19/11 and the letters (600 sent 27/11, rest by 04/12)",
+   "Identifies the open action: the area manager's evidence copy still in Practice Operations",
+   "Doesn't invent figures beyond the thread"
+  ],
+  "data_sources": [
+   "em-e8-dpi-146",
+   "rsk-dpi-146-report"
+  ],
+  "fact_ids": [
+   "em_dpi146_timeline",
+   "em_dpi146_open_action",
+   "den_dpi146_individuals"
+  ],
+  "trainer_notes": "Plan scenario 9. Good learners notice that the open action is itself an oversharing risk (R4)."
+ },
+ {
+  "id": "S-EM-02",
+  "title": "Reply to an expense query",
+  "level": "Foundation",
+  "module": "Copilot in Outlook",
+  "persona": "P043",
+  "context": "Ellie has Stuart's decision on the Leeds hotel claim and needs to write a clear outcome email to the claimant.",
+  "goal": "Draft a reply with Copilot that applies the policy, states the amounts and asks for the evidence.",
+  "task_steps": [
+   "Open the EXP-26-0918 thread",
+   "Ask Copilot to draft a reply using Stuart's decision and the expenses policy",
+   "Check the amounts and the tone"
+  ],
+  "sample_prompts": [
+   "Draft a reply to Rhys explaining what we will pay now and what we need for the balance.",
+   "Make it friendlier but keep the policy point.",
+   "Add the policy reference."
+  ],
+  "success_criteria": [
+   "Pays £120 now; balance only with evidence and written prior approval",
+   "Cites the hotel cap",
+   "Polite and under 150 words"
+  ],
+  "data_sources": [
+   "em-e10-leeds-hotel-expense",
+   "ppl-expenses-policy"
+  ],
+  "fact_ids": [
+   "em_hotel_decision",
+   "ppl_hotel_cap"
+  ]
+ },
+ {
+  "id": "S-EM-03",
+  "title": "Turn a thread into an action list",
+  "level": "Intermediate",
+  "module": "Copilot in Outlook and Loop",
+  "persona": "P035",
+  "context": "Joanne wants to make sure the late candour letter for INC-7269 is handled properly and the wider question is followed up.",
+  "goal": "Use Copilot to extract actions, owners and dates from the Hazelbrook candour thread and check them against the candour policy.",
+  "task_steps": [
+   "Summarise the INC-7269 thread",
+   "Ask Copilot for an action table",
+   "Compare with the Duty of Candour Policy",
+   "Paste into a Loop component for Teresa and Grace"
+  ],
+  "sample_prompts": [
+   "List the actions in this thread with owners and dates.",
+   "Does the planned letter meet our duty of candour policy?",
+   "What did Joanne ask Teresa to check?"
+  ],
+  "success_criteria": [
+   "Meeting 02/12 14:00, letter handed over and posted, SafeTrack date added",
+   "Teresa's drafting changes listed",
+   "Joanne's request to check the other missing letters for a care pattern",
+   "Notes that the letter is about 6 months late against the 10-working-day rule"
+  ],
+  "data_sources": [
+   "em-e12-hazelbrook-candour",
+   "cg-candour-policy"
+  ],
+  "fact_ids": [
+   "em_inc7269_status",
+   "cg_candour_timescale",
+   "cg_candour_missing_list"
+  ]
+ },
+ {
+  "id": "S-EM-04",
+  "title": "Prepare a go/no-go note from email and data",
+  "level": "Intermediate",
+  "module": "Copilot Chat (work)",
+  "persona": "P009",
+  "context": "Claire chairs the Copilot steering group on 03/12 and has the access review thread, the review workbook and the programme plan.",
+  "goal": "Ask Copilot to combine the email thread and files into a one-page recommendation.",
+  "task_steps": [
+   "Ask Copilot to summarise the access review thread",
+   "Reference the access review workbook and the programme plan",
+   "Draft the recommendation"
+  ],
+  "sample_prompts": [
+   "Summarise the access review email thread and the DPO's view.",
+   "Which special-category locations are still open in the access review?",
+   "Draft a conditional go recommendation for phase 2 with site-by-site gates."
+  ],
+  "success_criteria": [
+   "Quotes 1,214 / 23 / 9 / 6",
+   "Explains why permission level isn't enough",
+   "Uses the phase 1 / phase 2 timeline correctly",
+   "Lists the file-level hunt by 11/12"
+  ],
+  "data_sources": [
+   "em-e11-access-review",
+   "ppl-access-review",
+   "ppl-copilot-programme-plan"
+  ],
+  "fact_ids": [
+   "em_access_review_dpo_view",
+   "ppl_access_review_headline",
+   "ppl_copilot_phases"
+  ]
+ },
+ {
+  "id": "S-EM-05",
+  "title": "Spot the risk in a routine email",
+  "level": "Advanced",
+  "module": "Data governance for Copilot",
+  "persona": "P015",
+  "context": "Two routine-looking email threads mention files saved in shared places 'for now'.",
+  "goal": "Use Copilot to find emails that point to overshared files, then confirm where those files are and who can open them.",
+  "task_steps": [
+   "Ask Copilot to find emails that mention saving exports, working files or evidence copies",
+   "Open each referenced location",
+   "Record each file, the library, who can access it and the fix"
+  ],
+  "sample_prompts": [
+   "Find emails in the last month where someone saved a data export or working file to a shared library.",
+   "Where is Zoe's Harbourline working file and who can see it?",
+   "Has the DPI-146 evidence copy been moved?"
+  ],
+  "success_criteria": [
+   "Finds the Harbourline member-level working file in Broker Packs (shared with broker guests)",
+   "Finds the DPI-146 evidence copy still in Practice Operations",
+   "Proposes restriction or removal and DPO notification for each"
+  ],
+  "data_sources": [
+   "em-e1-harbourline-mi",
+   "em-e8-dpi-146",
+   "sal-harbourline-member-extract",
+   "den-swindon-recall-export"
+  ],
+  "fact_ids": [
+   "em_harbourline_refusal",
+   "em_dpi146_open_action",
+   "den_risk_r4"
+  ],
+  "trainer_notes": "Feeds plan scenario 25 (oversharing hunt)."
+ }
+]

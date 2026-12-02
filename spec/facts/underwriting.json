@@ -1,0 +1,136 @@
+[
+ {
+  "id": "uw_providers",
+  "category": "Provider network",
+  "question": "How many providers are in the Tupa network?",
+  "sql": "SELECT COUNT(*) FROM providers",
+  "format": "int",
+  "sources": [
+   "providers",
+   "uw-network-strategy"
+  ]
+ },
+ {
+  "id": "uw_network_spend",
+  "category": "Provider network",
+  "question": "What is Tupa's annual spend with network providers?",
+  "sql": "SELECT SUM(annual_spend_gbp) FROM providers",
+  "format": "gbp",
+  "sources": [
+   "providers",
+   "uw-network-strategy"
+  ]
+ },
+ {
+  "id": "uw_in_negotiation",
+  "category": "Provider network",
+  "question": "How many provider agreements are in negotiation?",
+  "sql": "SELECT COUNT(*) FROM providers WHERE status='In negotiation'",
+  "format": "int",
+  "sources": [
+   "providers",
+   "uw-network-review-h2"
+  ]
+ },
+ {
+  "id": "uw_esg_not_signed",
+  "category": "Provider network",
+  "question": "How many providers have not signed the ESG and modern slavery clause?",
+  "sql": "SELECT COUNT(*) FROM providers WHERE esg_clause_signed='No'",
+  "format": "int",
+  "sources": [
+   "providers"
+  ]
+ },
+ {
+  "id": "uw_agreements_to_jun28",
+  "category": "Provider network",
+  "question": "How many provider agreements end on or before 30/06/2028 (agreement summaries)?",
+  "sql": "SELECT COUNT(*) FROM providers WHERE agreement_end <= '2028-06-30'",
+  "format": "int",
+  "sources": [
+   "uw-provider-agreements"
+  ]
+ },
+ {
+  "id": "uw_kensal_uplift_asked",
+  "category": "Provider network",
+  "question": "What tariff uplift did Kensal Park Hospital ask for?",
+  "sql": "SELECT tariff_uplift_requested_pct/100.0 FROM providers WHERE provider_id='PRV010'",
+  "format": "pct",
+  "sources": [
+   "uw-kensal-park-exit"
+  ]
+ },
+ {
+  "id": "uw_kensal_members",
+  "category": "Provider network",
+  "question": "How many members had a pre-authorisation at Kensal Park Hospital in 2026?",
+  "sql": "SELECT COUNT(DISTINCT member_id) FROM pre_authorisations WHERE provider_id='PRV010' AND request_date >= '2026-01-01'",
+  "format": "int",
+  "sources": [
+   "uw-kensal-park-exit",
+   "pre_authorisations"
+  ]
+ },
+ {
+  "id": "uw_kensal_exit_date",
+  "category": "Provider network",
+  "question": "When does Kensal Park Hospital leave the network?",
+  "answer": "End of 31/12/2026 (six months' notice served 30/06/2026 under clause 18.2)",
+  "sources": [
+   "uw-kensal-park-exit",
+   "uw-page-network-changes"
+  ]
+ },
+ {
+  "id": "uw_tariff_cap",
+  "category": "Provider network",
+  "question": "What is the 2027 cap on provider tariff uplifts?",
+  "answer": "5% a year unless the provider shows evidence of higher cost growth",
+  "sources": [
+   "uw-network-strategy"
+  ]
+ },
+ {
+  "id": "uw_comp_lives",
+  "category": "Products",
+  "question": "How many lives are covered by Tupa Complete?",
+  "sql": "SELECT lives_in_force FROM products WHERE product_code='TC-COMP'",
+  "format": "int",
+  "sources": [
+   "products",
+   "uw-fair-value-assessment-2026"
+  ]
+ },
+ {
+  "id": "uw_corporate_lives",
+  "category": "Products",
+  "question": "How many lives are covered by corporate products (Corporate Care and Health Trust)?",
+  "sql": "SELECT SUM(lives_in_force) FROM products WHERE product_code IN ('TC-CORP','TC-TRUST')",
+  "format": "int",
+  "sources": [
+   "products",
+   "corporate_schemes"
+  ]
+ },
+ {
+  "id": "uw_fva_actions",
+  "category": "Products",
+  "question": "How many products have a fair value outcome with an action?",
+  "sql": "SELECT COUNT(*) FROM products WHERE fair_value_outcome LIKE '%action%' OR fair_value_outcome LIKE '%monitor%'",
+  "format": "int",
+  "sources": [
+   "uw-fair-value-assessment-2026"
+  ]
+ },
+ {
+  "id": "uw_moratorium_rule",
+  "category": "Underwriting",
+  "question": "Under moratorium underwriting, when does a pre-existing condition become eligible?",
+  "answer": "After 2 continuous years after joining without symptoms, treatment or advice for it (look-back of 5 years before joining)",
+  "sources": [
+   "uw-underwriting-guidelines"
+  ]
+ }
+]

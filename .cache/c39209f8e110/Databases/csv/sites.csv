@@ -1,0 +1,74 @@
+﻿site_id,site_name,business,town,region,postcode,opened_year,manager,regulator,beds,care_type,current_residents,surgeries,nhs_contract,nhs_udas_contracted,cqc_rating,cqc_last_inspected,headcount,vacancies_fte,agency_use
+OFF01,Tupa House (group HQ),Office,Bristol,South West,BS1 6NB,1998,Helena Marsh,,,,,,,,,,420,9.0,
+OFF02,Leeds operations centre,Office,Leeds,Yorkshire & Humber,LS1 4BN,2004,Andrew Kirkby,,,,,,,,,,520,14.5,
+OFF03,London office,Office,London,London,EC4A 3BB,2011,James Whitfield,,,,,,,,,,95,3.0,
+CH01,Hazelbrook House,Care home,Bath,South West,BA2 5RT,1994,Grace Adebayo,CQC,64,Nursing & dementia,60,,,,Good,2025-03-18,87,2.6,Medium
+CH02,The Larches,Care home,Cheltenham,South West,GL52 6HN,1989,Adam White,CQC,48,Residential,46,,,,Good,2024-11-05,77,2.1,Medium
+CH03,Ashcombe Lodge,Care home,Exeter,South West,EX2 8QD,1998,Ryan Foster,CQC,58,Nursing,44,,,,Requires improvement,2026-06-11,84,9.9,High
+CH04,Willowmere Court,Care home,Taunton,South West,TA1 4LW,2003,Matthew Fisher,CQC,52,Dementia nursing,48,,,,Good,2025-07-22,81,4.8,Medium
+CH05,Kingfisher View,Care home,Reading,South East,RG4 7BS,2008,Tom Morris,CQC,70,Nursing,66,,,,Good,2024-09-17,95,4.1,Low
+CH06,Oakhurst Grange,Care home,Guildford,South East,GU1 2PL,1996,Aisha Walker,CQC,54,Residential & dementia,50,,,,Good,2025-10-01,79,1.1,Medium
+CH07,Rowan Bank,Care home,Harrogate,Yorkshire & Humber,HG2 0QE,2001,James Mills,CQC,60,Nursing,58,,,,Outstanding,2025-02-12,86,2.1,Low
+CH08,Meadowsweet House,Care home,York,Yorkshire & Humber,YO24 3BW,1992,Nicola Price,CQC,46,Residential,43,,,,Good,2025-05-28,72,2.9,Medium
+CH09,Elmstead Park,Care home,Chester,North West,CH2 1LQ,2005,Daniel Campbell,CQC,66,Nursing,60,,,,Good,2024-12-10,90,4.6,Low
+CH10,Heatherfield,Care home,Stockport,North West,SK4 3EA,2010,Matthew Singh,CQC,50,Dementia nursing,45,,,,Requires improvement,2025-01-29,70,2.4,High
+CH11,Thornleigh Hall,Care home,Leicester,East Midlands,LE2 3FG,1999,Hannah Matthews,CQC,72,Nursing,68,,,,Good,2025-09-09,109,4.6,Low
+CH12,Brookvale House,Care home,Norwich,East of England,NR4 6TY,1987,Sophie Butler,CQC,44,Residential,40,,,,Good,2024-08-20,62,2.8,Low
+CH13,Saltmarsh House,Care home,Southport,North West,PR8 2JU,2004,Chloe Cook,CQC,56,Nursing,51,,,,Good,2025-11-13,89,3.9,Low
+CH14,Linden Court,Care home,Solihull,West Midlands,B91 3RN,2012,Rachel Bailey,CQC,62,Nursing & dementia,58,,,,Good,2026-02-24,91,5.0,Medium
+CL01,Tupa Health Clinic London City,Health clinic,London,London,EC2V 7AN,2012,James Kelly,CQC,,,,,,,Good,2024-06-21,30,2.5,
+CL02,Tupa Health Clinic Canary Wharf,Health clinic,London,London,E14 5AB,2015,Chris Richards,CQC,,,,,,,Good,2024-06-09,38,2.4,
+CL03,Tupa Health Clinic Manchester,Health clinic,Manchester,North West,M2 4WU,2012,Natalie Ford,CQC,,,,,,,Good,2024-08-12,29,2.3,
+CL04,Tupa Health Clinic Birmingham,Health clinic,Birmingham,West Midlands,B3 2BJ,2014,Amelia Butler,CQC,,,,,,,Good,2024-06-19,25,2.2,
+CL05,Tupa Health Clinic Leeds,Health clinic,Leeds,Yorkshire & Humber,LS1 5AB,2013,Donna Cox,CQC,,,,,,,Good,2023-05-26,37,2.7,
+CL06,Tupa Health Clinic Bristol,Health clinic,Bristol,South West,BS1 4ST,2013,Rachel Hussain,CQC,,,,,,,Good,2024-12-18,36,2.0,
+CL07,Tupa Health Clinic Glasgow,Health clinic,Glasgow,Scotland,G2 1QX,2017,Ravi Begum,Healthcare Improvement Scotland,,,,,,,,,30,1.7,
+CL08,Tupa Health Clinic Edinburgh,Health clinic,Edinburgh,Scotland,EH2 4AD,2016,Mohammed James,Healthcare Improvement Scotland,,,,,,,,,38,2.1,
+CL09,Tupa Health Clinic Cardiff,Health clinic,Cardiff,Wales,CF10 1EP,2018,Kerry Collins,Healthcare Inspectorate Wales,,,,,,,,,28,0.9,
+CL10,Tupa Health Clinic Reading,Health clinic,Reading,South East,RG1 1LZ,2019,Priya Jones,CQC,,,,,,,Good,2023-02-03,26,2.0,
+CL11,Tupa Health Clinic Newcastle,Health clinic,Newcastle upon Tyne,North East,NE1 6EE,2020,Ryan Murphy,CQC,,,,,,,Good,2025-04-02,38,2.8,
+DX01,Tupa Diagnostic Centre Manchester,Diagnostic centre,Manchester,North West,M3 3EB,2023,Natalie Ford,CQC,,,,,,,Good,2024-01-04,46,3.8,
+DC01,Tupa Dental Harrogate,Dental centre,Harrogate,Yorkshire & Humber,HG1 8SX,1998,Gemma Watts,CQC,,,,6,Mixed NHS & private,8119,Good,2024-01-16,22,1.0,
+DC02,Tupa Dental York,Dental centre,York,Yorkshire & Humber,YO1 9LT,2008,Donna Fisher,CQC,,,,4,Mixed NHS & private,5763,Good,2025-02-06,14,1.5,
+DC03,Tupa Dental Leeds Headingley,Dental centre,Leeds,Yorkshire & Humber,LS6 4SF,2019,Sophie Evans,CQC,,,,5,Mainly NHS,12252,Good,2022-06-01,20,2.0,
+DC04,Tupa Dental Sheffield,Dental centre,Sheffield,Yorkshire & Humber,S10 4JE,1998,Joseph Begum,CQC,,,,8,Mainly NHS,18111,Good,2023-12-02,28,1.0,
+DC05,Tupa Dental Doncaster,Dental centre,Doncaster,Yorkshire & Humber,DN1 8FX,2011,James Rogers,CQC,,,,3,Private only,,Good,2023-02-24,15,1.5,
+DC06,Tupa Dental Hull,Dental centre,Hull,Yorkshire & Humber,HU5 7GF,2014,Daniel Carter,CQC,,,,8,Private only,,Good,2024-08-08,27,1.0,
+DC07,Tupa Dental Lincoln,Dental centre,Lincoln,East Midlands,LN2 7DB,2016,Adam Price,CQC,,,,5,Mixed NHS & private,7627,Good,2022-07-23,17,1.0,
+DC08,Tupa Dental Nottingham,Dental centre,Nottingham,East Midlands,NG7 5TP,2003,James Miller,CQC,,,,7,Private only,,Good,2025-08-14,27,2.0,
+DC09,Tupa Dental Derby,Dental centre,Derby,East Midlands,DE22 9HS,2016,Tom Gray,CQC,,,,4,Private only,,Good,2023-09-21,14,1.0,
+DC10,Tupa Dental Leicester,Dental centre,Leicester,East Midlands,LE1 3BX,1998,Tom Matthews,CQC,,,,6,Private only,,Good,2023-06-22,23,1.5,
+DC11,Tupa Dental Northampton,Dental centre,Northampton,East Midlands,NN1 9HW,2008,Laura Palmer,CQC,,,,3,Private only,,Good,2023-06-16,14,0.5,
+DC12,Tupa Dental Milton Keynes,Dental centre,Milton Keynes,South East,MK9 7NG,2016,Laura Lee,CQC,,,,6,Mixed NHS & private,8962,Good,2025-01-06,23,2.0,
+DC13,Tupa Dental Bedford,Dental centre,Bedford,East of England,MK40 3PW,2019,Tom Green,CQC,,,,6,Private only,,Good,2025-05-15,24,2.0,
+DC14,Tupa Dental Cambridge,Dental centre,Cambridge,East of England,CB1 4AD,2019,Adam Watson,CQC,,,,5,Mainly NHS,13805,Good,2024-09-13,21,3.0,
+DC15,Tupa Dental Norwich,Dental centre,Norwich,East of England,NR2 3QX,2021,Emma Roberts,CQC,,,,4,Mainly NHS,9755,Good,2023-12-27,18,3.0,
+DC16,Tupa Dental Ipswich,Dental centre,Ipswich,East of England,IP1 5XF,2003,Priya Walker,CQC,,,,10,Mixed NHS & private,13894,Good,2024-11-10,33,0.0,
+DC17,Tupa Dental Colchester,Dental centre,Colchester,East of England,CO1 3EW,2016,Priya Rogers,CQC,,,,3,Mixed NHS & private,4328,Good,2022-10-09,13,0.5,
+DC18,Tupa Dental Chelmsford,Dental centre,Chelmsford,East of England,CM1 2AS,2014,Donna Jones,CQC,,,,4,Private only,,Good,2022-09-26,14,0.0,
+DC19,Tupa Dental Maidstone,Dental centre,Maidstone,South East,ME14 2XY,2016,Joanne Murphy,CQC,,,,3,Private only,,Good,2022-08-17,14,0.5,
+DC20,Tupa Dental Canterbury,Dental centre,Canterbury,South East,CT1 8SE,2016,Daniel Barnes,CQC,,,,10,Private only,,Good,2023-10-29,35,0.5,
+DC21,Tupa Dental Brighton,Dental centre,Brighton,South East,BN1 7AN,2016,Aisha Fisher,CQC,,,,6,Private only,,Good,2023-02-06,22,2.0,
+DC22,Tupa Dental Guildford,Dental centre,Guildford,South East,GU1 1XP,2011,Matthew Davies,CQC,,,,6,Private only,,Good,2023-01-17,21,1.0,
+DC23,Tupa Dental Reading,Dental centre,Reading,South East,RG1 3WQ,2014,Sophie Bailey,CQC,,,,4,Private only,,Good,2025-08-28,15,0.5,
+DC24,Tupa Dental Oxford,Dental centre,Oxford,South East,OX4 7JF,2008,Matthew Brown,CQC,,,,6,Mixed NHS & private,7642,Good,2025-06-13,24,1.0,
+DC25,Tupa Dental Swindon,Dental centre,Swindon,South West,SN1 1LX,2019,Donna Lee,CQC,,,,5,Mixed NHS & private,6349,Good,2024-03-06,18,1.5,
+DC26,Tupa Dental Bath,Dental centre,Bath,South West,BA1 3XB,2021,Priya Davis,CQC,,,,10,Private only,,Good,2025-05-01,34,0.0,
+DC27,Tupa Dental Bristol Clifton,Dental centre,Bristol,South West,BS8 1JW,2008,Femi Cook,CQC,,,,3,Mixed NHS & private,3824,Good,2024-06-07,12,1.0,
+DC28,Tupa Dental Gloucester,Dental centre,Gloucester,South West,GL1 6TT,2021,James Mills,CQC,,,,5,Mixed NHS & private,6301,Good,2025-09-02,19,0.0,
+DC29,Tupa Dental Cheltenham,Dental centre,Cheltenham,South West,GL50 1QW,2017,Amelia Campbell,CQC,,,,4,Mixed NHS & private,4975,Good,2023-05-20,14,0.5,
+DC30,Tupa Dental Exeter,Dental centre,Exeter,South West,EX4 2AX,2011,Ravi Webb,CQC,,,,6,Mixed NHS & private,7696,Good,2024-02-19,24,0.0,
+DC31,Tupa Dental Plymouth,Dental centre,Plymouth,South West,PL4 9GW,2003,Chloe Jackson,CQC,,,,6,Mixed NHS & private,9162,Good,2024-08-06,22,1.0,
+DC32,Tupa Dental Truro,Dental centre,Truro,South West,TR1 4GN,2014,Matthew Harrison,CQC,,,,5,Private only,,Good,2024-06-01,18,1.0,
+DC33,Tupa Dental Taunton,Dental centre,Taunton,South West,TA1 8SQ,2021,Laura Barker,CQC,,,,5,Mainly NHS,13096,Good,2025-04-23,17,1.0,
+DC34,Tupa Dental Bournemouth,Dental centre,Bournemouth,South West,BH1 2WA,2016,Chloe Young,CQC,,,,6,Mixed NHS & private,7484,Good,2024-02-10,21,1.0,
+DC35,Tupa Dental Southampton,Dental centre,Southampton,South East,SO15 2PU,2003,Femi Wright,CQC,,,,4,Mixed NHS & private,5107,Good,2024-07-20,16,1.0,
+DC36,Tupa Dental Cardiff,Dental centre,Cardiff,Wales,CF24 8EX,2021,Olivia Price,Healthcare Inspectorate Wales,,,,5,Mixed NHS & private,6558,,,20,1.0,
+DC37,Tupa Dental Swansea,Dental centre,Swansea,Wales,SA1 2UN,2014,Joseph Palmer,Healthcare Inspectorate Wales,,,,6,Private only,,,,21,0.0,
+DC38,Tupa Dental Chester,Dental centre,Chester,North West,CH1 6UR,2016,Laura Turner,CQC,,,,6,Mixed NHS & private,8319,Good,2025-01-04,21,2.0,
+DC39,Tupa Dental Liverpool,Dental centre,Liverpool,North West,L1 7HF,2019,Femi Chapman,CQC,,,,6,Mixed NHS & private,7875,Good,2023-02-17,23,0.5,
+DC40,Tupa Dental Manchester Didsbury,Dental centre,Manchester,North West,M20 8LF,2021,Adam King,CQC,,,,6,Mainly NHS,14508,Good,2023-09-23,22,1.0,
+DC41,Tupa Dental Preston,Dental centre,Preston,North West,PR1 8RR,1998,Matthew Russell,CQC,,,,8,Mixed NHS & private,10270,Good,2024-04-05,29,0.5,
+DC42,Tupa Dental Lancaster,Dental centre,Lancaster,North West,LA1 9WH,2017,Nicola Matthews,CQC,,,,4,Mixed NHS & private,6052,Good,2024-04-07,14,1.0,
+DC43,Tupa Dental Newcastle Jesmond,Dental centre,Newcastle,North East,NE2 9LF,2016,Chris Matthews,CQC,,,,4,Private only,,Good,2024-09-27,17,2.0,
+DC44,Tupa Dental Durham,Dental centre,Durham,North East,DH1 1JE,2014,Joanne Taylor,CQC,,,,7,Private only,,Good,2023-08-03,26,1.0,

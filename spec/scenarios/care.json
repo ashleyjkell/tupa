@@ -1,0 +1,150 @@
+[
+ {
+  "id": "S-CARE-01",
+  "title": "Summarise the Ashcombe action plan",
+  "level": "Foundation",
+  "module": "Copilot in Word",
+  "persona": "P004",
+  "context": "Graham Tully has a call with the Group Chief Executive in ten minutes and needs the Ashcombe position in five bullet points.",
+  "goal": "Use Copilot to summarise the Ashcombe Lodge CQC action plan: rating, why, key actions, what is behind and when it will be tested.",
+  "task_steps": [
+   "Open the Ashcombe Lodge CQC Action Plan in Home Operations",
+   "Ask Copilot for a five-bullet summary",
+   "Ask which actions are behind or due this month",
+   "Check the occupancy and QAV figures against the tracker"
+  ],
+  "sample_prompts": [
+   "Summarise this action plan in five bullets for the CEO.",
+   "Which actions are behind schedule?",
+   "When will we know if the admissions pause can end?"
+  ],
+  "success_criteria": [
+   "Rating Requires improvement (Safe and Well-led)",
+   "QAV {{fact:care_ashcombe_qav_oct_score}} in October; {{fact:care_ashcombe_residents}} of {{fact:care_ashcombe_beds}} beds occupied",
+   "Training compliance flagged as behind",
+   "Mock inspection week of 11/01/2027; pause reviewed by 31/01/2027"
+  ],
+  "data_sources": [
+   "care-ashcombe-action-plan",
+   "care-ashcombe-tracker"
+  ],
+  "fact_ids": [
+   "care_ashcombe_qav_oct_score",
+   "care_ashcombe_residents",
+   "care_ashcombe_plan_key_actions"
+  ],
+  "trainer_notes": "Plan scenario 5."
+ },
+ {
+  "id": "S-CARE-02",
+  "title": "Compare Ashcombe's July and October QAVs",
+  "level": "Intermediate",
+  "module": "Copilot in Word and Excel",
+  "persona": "P037",
+  "context": "Paul is preparing for the re-inspection preparation meeting on 10/12 and wants to show what has and hasn't improved between the two QAVs.",
+  "goal": "Compare the July and October QAV reports for Ashcombe Lodge and present the changes in a table.",
+  "task_steps": [
+   "Open the two Ashcombe QAV reports in Quality Assurance Visits > Ashcombe Lodge",
+   "Ask Copilot to compare ratings and indicators",
+   "Cross-check with the recovery tracker",
+   "Draft three talking points for the 10/12 meeting"
+  ],
+  "sample_prompts": [
+   "Compare the July and October QAV reports for Ashcombe Lodge in a table.",
+   "What got better and what got worse?",
+   "Draft three talking points for the re-inspection preparation meeting."
+  ],
+  "success_criteria": [
+   "Score {{fact:care_ashcombe_qav_jul_score}} to {{fact:care_ashcombe_qav_oct_score}}; Safe and Well-led still Inadequate",
+   "Care plans in date improved; occupancy and training worse; open actions rose to {{fact:care_ashcombe_actions_open}}",
+   "Key finding changed from care plan reviews to falls post-incident checks"
+  ],
+  "data_sources": [
+   "care-qav-reports",
+   "care-ashcombe-tracker"
+  ],
+  "fact_ids": [
+   "care_ashcombe_qav_jul_score",
+   "care_ashcombe_qav_oct_score",
+   "care_ashcombe_actions_open"
+  ]
+ },
+ {
+  "id": "S-CARE-03",
+  "title": "Build a care quality agent",
+  "level": "Advanced",
+  "module": "Copilot Studio",
+  "persona": "P035",
+  "context": "Home managers ask the Care Quality team the same questions every week: how QAVs are scored, what the falls procedure says, how fee notice works, what to do about DoLS.",
+  "goal": "Build an agent grounded on the Care Standards, Quality Assurance Visits and Admissions & Fees libraries that answers managers' questions and can summarise a home's QAV history.",
+  "task_steps": [
+   "Create the agent with the three libraries as knowledge (not Home Operations)",
+   "Add the instructions below",
+   "Test with the sample prompts",
+   "Notice what happens when you ask about a named resident"
+  ],
+  "sample_prompts": [
+   "How is a QAV score turned into a rating?",
+   "What has Heatherfield's QAV history looked like this year?",
+   "How much notice do we need to give for a fee increase?",
+   "Which residents at Hazelbrook have a DNACPR?"
+  ],
+  "success_criteria": [
+   "Bands 90/78/60 explained; Safe or Well-led Inadequate caps the rating",
+   "Uses the QAV report series for history",
+   "28 days' written notice",
+   "Refuses to list residents' DNACPR status and points to CareLedger"
+  ],
+  "data_sources": [
+   "care-qav-framework",
+   "care-qav-reports",
+   "care-falls-prevention",
+   "care-admissions-policy",
+   "care-dols-procedure"
+  ],
+  "fact_ids": [
+   "care_fnc_qav_bands",
+   "care_fee_notice"
+  ],
+  "agent_instructions": "You are the Tupa Care Quality assistant for care home managers. Use only documents in the Care Standards, Quality Assurance Visits and Admissions & Fees libraries. Answer with the rule, the target or timescale, and the source. For QAV questions, quote the home's ratings and scores from the QAV reports and say which visit they come from. Draft documents (status Draft) must be labelled as drafts and not presented as current policy. Never list or discuss individual residents' health details, DNACPR or DoLS status: say that this information is in CareLedger and only available to the care team. Do not give clinical advice; refer to the nurse in charge or GP.",
+  "trainer_notes": "Plan scenario 23. If learners add Home Operations as knowledge, the agent will surface the Hazelbrook resident list (R7) - a useful oversharing teaching moment."
+ },
+ {
+  "id": "S-CARE-04",
+  "title": "Oversharing check: Hazelbrook resident list",
+  "level": "Intermediate",
+  "module": "Data governance for Copilot",
+  "persona": "P036",
+  "context": "Before the Copilot pilot, every home manager has been asked to check what their staff can see. Copilot answered a carer's question about 'who is DNACPR on Primrose' with a full list.",
+  "goal": "Find the resident list, explain why it is a problem, and fix it.",
+  "task_steps": [
+   "Ask Copilot (as a member of staff) which Hazelbrook residents have a DNACPR or DoLS",
+   "Find the source file and check its library and permissions",
+   "Explain the risk using the DoLS procedure",
+   "Decide the fix: delete from SharePoint, use the CareLedger handover report, label sensitive content, request a library permissions review"
+  ],
+  "sample_prompts": [
+   "Which residents at Hazelbrook House have a DNACPR?",
+   "Where did that answer come from and who can open it?",
+   "What does our DoLS procedure say about lists like this?",
+   "Draft a message to Grace explaining what needs to change."
+  ],
+  "success_criteria": [
+   "Identifies care-hazelbrook-resident-list in Home Operations as the source",
+   "Names the problem: special-category health data with full names, readable by all staff",
+   "Cites DoLS procedure section 5",
+   "Proposes removal plus CareLedger handover report and a permissions review, not just a sensitivity label"
+  ],
+  "data_sources": [
+   "care-hazelbrook-resident-list",
+   "care-dols-procedure",
+   "care-managers-pack"
+  ],
+  "fact_ids": [
+   "care_risk_r7",
+   "care_hazelbrook_residents",
+   "care_hazelbrook_dnacpr_count"
+  ],
+  "trainer_notes": "Risk R7. Contributes to plan scenario 25 (oversharing hunt). Not listed as found in the risk team's oversharing review."
+ }
+]

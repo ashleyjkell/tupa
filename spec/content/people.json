@@ -1,0 +1,2328 @@
+[
+ {
+  "id": "ppl-expenses-policy",
+  "type": "docx",
+  "title": "Travel and Expenses Policy",
+  "site": "people",
+  "library": "HR Policies",
+  "category": "Policy",
+  "author": "P042",
+  "owner": "P042",
+  "created": "2025-04-01",
+  "modified": "2026-04-01",
+  "version": "5.0",
+  "approved_by": "P002",
+  "review_date": "2027-03-31",
+  "summary": "What colleagues can claim for travel, hotels, meals, taxis and client entertaining, the caps, receipts and the 30-day submission rule, and how claims are approved in Outlay.",
+  "tags": [
+   "expenses",
+   "travel",
+   "hotel cap",
+   "meal cap",
+   "Outlay",
+   "receipts"
+  ],
+  "version_history": [
+   {
+    "version": "4.0",
+    "date": "2024-04-01",
+    "by": "P042",
+    "change": "Moved to Outlay"
+   },
+   {
+    "version": "5.0",
+    "date": "2026-04-01",
+    "by": "P042",
+    "change": "Caps updated; London rates; client entertaining limit per head; 30-day rule enforced in Outlay"
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Principles"
+   },
+   {
+    "p": "Spend Tupa's money as if it were your own. Claim only for costs you actually incurred wholly for Tupa business, choose the most economical option that does the job, and never claim for something someone else is also paying for. Profits are reinvested in healthcare, so every pound matters."
+   },
+   {
+    "h1": "2. How to claim"
+   },
+   {
+    "numbered": [
+     "Photograph the **itemised** receipt in the Outlay app (a card slip alone is not enough).",
+     "Choose the category and enter the business purpose (who, what, where).",
+     "Submit **within 30 days** of the expense. Claims older than 30 days are rejected unless your director approves an exception in writing.",
+     "Your line manager approves in Outlay. Finance pays approved claims in the next monthly payroll."
+    ]
+   },
+   {
+    "h1": "3. Caps"
+   },
+   {
+    "table": {
+     "columns": [
+      "Expense",
+      "Cap",
+      "Notes"
+     ],
+     "rows": [
+      [
+       "Breakfast",
+       "£12.50",
+       "Only if you leave home before 07:00 or stay overnight (and breakfast is not included)"
+      ],
+      [
+       "Lunch",
+       "£15",
+       "Only when working away from your usual workplace"
+      ],
+      [
+       "Evening meal",
+       "£30 (£40 in London)",
+       "Only when staying overnight or working past 20:00 away from base"
+      ],
+      [
+       "Hotel (room and breakfast)",
+       "£120 per night (£180 in London)",
+       "Book through the travel portal; city tax and parking may be added"
+      ],
+      [
+       "Client entertaining",
+       "£60 per head including drinks",
+       "Must be pre-approved by a director (CE reference) and list all attendees"
+      ]
+     ],
+     "caption": "Table 1. Caps (per person)"
+    }
+   },
+   {
+    "p": "Anything above a cap is not reimbursed unless your director approved it before you incurred it (for example when every hotel under the cap was full). Record the approval in the claim."
+   },
+   {
+    "h1": "4. Alcohol"
+   },
+   {
+    "callout": "Alcohol is never reimbursed, except as part of pre-approved client entertaining within the £60 per head limit.",
+    "title": "No alcohol"
+   },
+   {
+    "h1": "5. Travel"
+   },
+   {
+    "bullets": [
+     "Standard-class rail, booked in advance through the travel portal",
+     "Mileage at 45p per mile for the first 10,000 business miles in a year (commuting excluded)",
+     "**Taxis only when justified** (no reasonable public transport, safety, carrying heavy equipment, or travelling after 21:00). Explain the reason in the claim",
+     "Parking and tolls with receipts"
+    ]
+   },
+   {
+    "h1": "6. What we will not pay"
+   },
+   {
+    "bullets": [
+     "Alcohol (except as above)",
+     "Personal items, minibar, films, laundry for stays under 5 nights",
+     "Fines and penalty charges",
+     "Duplicate claims, or claims for costs paid by another organisation",
+     "Tips above 12.5%"
+    ]
+   },
+   {
+    "h1": "7. Checks"
+   },
+   {
+    "p": "Outlay runs automatic rule checks on every claim. Finance and People Operations sample claims each month and Internal Audit reviews expense controls annually. Deliberately false claims are treated as gross misconduct."
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "ppl-expense-audit-nov",
+  "type": "xlsx",
+  "title": "Expense claims check - November 2026",
+  "site": "people",
+  "library": "Expenses",
+  "category": "Audit",
+  "author": "P043",
+  "owner": "P042",
+  "created": "2026-11-26",
+  "modified": "2026-11-27",
+  "version": "0.2",
+  "status": "Draft",
+  "classification": "Confidential",
+  "summary": "Outlay extract of {{fact:ppl_exp_claims}} expense claims (September to November 2026) with the automatic rule flags, for People Operations to review against the expenses policy. Reviewer decisions not yet complete.",
+  "tags": [
+   "expenses",
+   "audit",
+   "Outlay",
+   "anomalies"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Outlay extract of claims dated 24/09-19/11/2026, pulled 26/11/2026 by Ellie Turner (People & Payroll Adviser).",
+     "'Outlay rule flags' are automatic and can be wrong both ways: e.g. a pre-approved client dinner will be flagged for alcohol, a justified taxi will be flagged for time of day, and both halves of a duplicate are flagged.",
+     "Reviewer: check each flag against the Travel and Expenses Policy v5.0 and fill in 'Reviewer decision' (Pay / Pay at cap / Reject / Recover / Query claimant).",
+     "Leeds hotel EXP-26-0918 is under query by email with the claimant."
+    ]
+   },
+   {
+    "name": "Claims",
+    "sql": "SELECT claim_id AS Claim, claimant_name AS Claimant, department AS Department, expense_date AS 'Expense date', category AS Category, city AS City, merchant AS Merchant, purpose AS Purpose, receipt_total AS 'Receipt total', claimed_amount AS Claimed, submitted_date AS Submitted, CAST(julianday(submitted_date)-julianday(expense_date) AS INTEGER) AS 'Days to submit', status AS Status, approver_name AS Approver, TRIM(CASE WHEN ABS(claimed_amount - receipt_total) > 0.005 THEN 'Claimed differs from receipt; ' ELSE '' END || CASE WHEN category='Breakfast' AND receipt_total > 12.5 THEN 'Over breakfast cap; ' WHEN category='Lunch' AND receipt_total > 15 THEN 'Over lunch cap; ' WHEN category='Evening meal' AND receipt_total > (CASE WHEN city='London' THEN 40 ELSE 30 END) THEN 'Over evening meal cap; ' WHEN category='Hotel' AND receipt_total > (CASE WHEN city='London' THEN 180 ELSE 120 END) THEN 'Over hotel cap; ' ELSE '' END || CASE WHEN lines LIKE '%IPA%' OR lines LIKE '%Pint%' OR lines LIKE '%wine%' OR lines LIKE '%house red%' OR lines LIKE '%Prosecco%' THEN 'Alcohol on receipt; ' ELSE '' END || CASE WHEN julianday(submitted_date) - julianday(expense_date) > 30 THEN 'Submitted after 30 days; ' ELSE '' END || CASE WHEN category='Taxi' AND receipt_time < '21:00' THEN 'Taxi before 21:00 - check reason; ' ELSE '' END || CASE WHEN EXISTS (SELECT 1 FROM expense_claims e2 WHERE e2.claim_id != e.claim_id AND e2.merchant = e.merchant AND e2.expense_date = e.expense_date AND e2.receipt_total = e.receipt_total AND e2.claimant_id = e.claimant_id) THEN 'Possible duplicate; ' ELSE '' END) AS 'Outlay rule flags', '' AS 'Reviewer decision' FROM expense_claims e ORDER BY claim_id",
+    "format": {
+     "Receipt total": "gbp2",
+     "Claimed": "gbp2"
+    },
+    "totals": [
+     "Receipt total",
+     "Claimed"
+    ]
+   },
+   {
+    "name": "By status",
+    "sql": "SELECT status AS Status, COUNT(*) AS Claims, ROUND(SUM(claimed_amount),2) AS Claimed FROM expense_claims GROUP BY status",
+    "format": {
+     "Claimed": "gbp2"
+    }
+   },
+   {
+    "name": "By department",
+    "sql": "SELECT department AS Department, COUNT(*) AS Claims, ROUND(SUM(claimed_amount),2) AS Claimed FROM expense_claims GROUP BY department ORDER BY 3 DESC",
+    "format": {
+     "Claimed": "gbp2"
+    },
+    "chart": {
+     "type": "bar",
+     "cat_col": "Department",
+     "val_cols": [
+      "Claimed"
+     ],
+     "title": "Claimed by department"
+    }
+   }
+  ]
+ },
+ {
+  "id": "ppl-ashcombe-case-study",
+  "type": "pptx",
+  "title": "Safeguarding Level 2 refresher - case study: Ashcombe Lodge",
+  "site": "people",
+  "library": "Learning & Development",
+  "category": "Training",
+  "author": "P042",
+  "owner": "P042",
+  "created": "2026-10-19",
+  "modified": "2026-11-03",
+  "version": "1.1",
+  "classification": "Internal",
+  "modified_by": "P043",
+  "folder": "Safeguarding",
+  "summary": "Safeguarding level 2 refresher module for care staff using a recent case from Ashcombe Lodge.",
+  "tags": [
+   "safeguarding",
+   "training",
+   "case study",
+   "Ashcombe Lodge",
+   "level 2"
+  ],
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Safeguarding Level 2 Refresher",
+    "subtitle": "Case study: Ashcombe Lodge, August 2026",
+    "meta": "Learning & Development - for care home teams"
+   },
+   {
+    "layout": "bullets",
+    "title": "Learning outcomes",
+    "bullets": [
+     "Recognise signs of possible abuse and neglect",
+     "Know who to tell and when",
+     "Understand how an allegation against a colleague is handled",
+     "Record accurately"
+    ]
+   },
+   {
+    "layout": "bullets",
+    "title": "What happened",
+    "bullets": [
+     "Mrs M.T., 87, Room 7 (Primrose wing), Ashcombe Lodge - living with dementia, DoLS authorised",
+     "On 03/08/2026 her daughter, Karen Treloar, noticed finger-shaped bruises on both upper arms",
+     "Karen told the nurse in charge that her mother said 'the tall one' had 'grabbed her'",
+     "Night rota showed agency HCA Dean Rowe (Primecare) had provided personal care alone on 01/08 and 02/08"
+    ],
+    "notes": "Real case - details from the SafeTrack safeguarding log SG-2026-031. Karen and her husband Mike Cundy were very upset at the time; please be sensitive if anyone at Ashcombe knows the family."
+   },
+   {
+    "layout": "steps",
+    "title": "What the home did",
+    "steps": [
+     {
+      "label": "Same shift",
+      "text": "Body map, GP called, Mrs T made safe"
+     },
+     {
+      "label": "Within 2 hours",
+      "text": "Safeguarding concern raised with Exe Valley Council"
+     },
+     {
+      "label": "Same day",
+      "text": "Primecare told; Dean Rowe not offered further shifts pending enquiry"
+     },
+     {
+      "label": "Next day",
+      "text": "CQC notified; SafeTrack log; family updated"
+     }
+    ]
+   },
+   {
+    "layout": "two_column",
+    "title": "Discussion",
+    "left": {
+     "heading": "Questions",
+     "bullets": [
+      "What should the night nurse have noticed?",
+      "Why does lone personal care matter here?",
+      "What would you say to Karen?"
+     ]
+    },
+    "right": {
+     "heading": "Outcome",
+     "bullets": [
+      "Section 42 enquiry - inconclusive",
+      "Dean Rowe removed from Primecare's Tupa list",
+      "Two-person care for Mrs T at night",
+      "Agency induction now includes safeguarding sign-off"
+     ]
+    }
+   },
+   {
+    "layout": "bullets",
+    "title": "Key messages",
+    "bullets": [
+     "If in doubt, raise it - same shift",
+     "Never investigate yourself",
+     "Record facts, not opinions",
+     "Agency colleagues need the same induction as everyone else"
+    ]
+   },
+   {
+    "layout": "quote",
+    "quote": "I'd rather report ten things that turn out to be nothing than miss the one that matters.",
+    "by": "Nurse in charge, Ashcombe Lodge"
+   }
+  ],
+  "status": "Approved"
+ },
+ {
+  "id": "ppl-copilot-programme-plan",
+  "type": "docx",
+  "title": "Microsoft 365 Copilot Programme Plan",
+  "site": "people",
+  "library": "Copilot Programme",
+  "category": "Plan",
+  "author": "P009",
+  "owner": "P009",
+  "created": "2026-07-06",
+  "modified": "2026-11-24",
+  "version": "2.2",
+  "approved_by": "P001",
+  "classification": "Internal",
+  "review_date": "2027-01-31",
+  "summary": "How Tupa is introducing Microsoft 365 Copilot: phase 1 pilot (200 users, 15/09-31/12/2026), phase 2 (250 licences from 11/01/2027 if it passes the readiness gate), governance, data protection gates, champions, training and measures.",
+  "tags": [
+   "Copilot",
+   "programme",
+   "pilot",
+   "readiness",
+   "oversharing",
+   "champions"
+  ],
+  "version_history": [
+   {
+    "version": "1.0",
+    "date": "2026-07-06",
+    "by": "P009",
+    "change": "Approved by the executive team"
+   },
+   {
+    "version": "2.0",
+    "date": "2026-10-05",
+    "by": "P044",
+    "change": "Readiness gate added after DPI-144"
+   },
+   {
+    "version": "2.2",
+    "date": "2026-11-24",
+    "by": "P009",
+    "change": "Access review findings and Risk Committee conditions; DPI-146 lessons"
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Why we are doing this"
+   },
+   {
+    "p": "Colleagues spend a large part of their week finding information, writing letters and summarising meetings. Copilot can help with all three. But Copilot can find anything a user can open, so it will also surface anything we have overshared. The programme is designed to get the benefits safely."
+   },
+   {
+    "h1": "2. Phases"
+   },
+   {
+    "table": {
+     "columns": [
+      "Phase",
+      "Dates",
+      "Who",
+      "Purpose"
+     ],
+     "rows": [
+      [
+       "Phase 1 pilot",
+       "15/09/2026 - 31/12/2026",
+       "200 users: Insurance Operations (Leeds), Sales, Clinical Governance and group functions (Finance, People & Technology, Risk)",
+       "Prove value; find oversharing; build champions"
+      ],
+      [
+       "Readiness gate",
+       "December 2026",
+       "Steering group, DPO, Risk Committee",
+       "Decide whether phase 2 can start"
+      ],
+      [
+       "Phase 2",
+       "From 11/01/2027 (subject to the gate)",
+       "250 more licences for care, dental and clinics teams",
+       "Scale with controls in place"
+      ],
+      [
+       "Business as usual",
+       "From April 2027",
+       "Licensed roles by business case",
+       "Embed"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "3. Readiness gate for phase 2"
+   },
+   {
+    "numbered": [
+     "**Access review remediated**: every location shared with 'Everyone except external users' (EEEU) that contains special-category data fixed and confirmed by the DPO. Position at 20/11/2026: 23 EEEU locations found, 9 with special-category data, 6 fixed.",
+     "**Oversharing hunt** at file level (not just library level) completed for every site, including items found by Copilot during phase 1.",
+     "**Sensitivity labels** published (done 16/11/2026) and applied to HR, clinical and member data libraries.",
+     "**Copilot DPIA** approved by the DPO.",
+     "**Safe-use e-learning** completed by every phase 2 user.",
+     "Risk Committee conditions (27/10/2026) met."
+    ]
+   },
+   {
+    "callout": "The Risk Committee made phase 2 conditional on a completed access review and remediation of special-category oversharing, confirmed by the DPO. The steering group on 03/12/2026 will make a go/no-go recommendation.",
+    "title": "Condition"
+   },
+   {
+    "h1": "4. Governance"
+   },
+   {
+    "kv": [
+     [
+      "Sponsor",
+      "Claire Donnelly, Chief People & Technology Officer (steering group chair)"
+     ],
+     [
+      "Technical lead",
+      "Hassan Ali, Head of IT & Information Security"
+     ],
+     [
+      "Data protection",
+      "Aisha Rahman, DPO"
+     ],
+     [
+      "Adoption and comms",
+      "Chloe Bennett, Internal Communications Manager"
+     ],
+     [
+      "Champions",
+      "38 champions across all businesses"
+     ],
+     [
+      "Reporting",
+      "Monthly to the executive team; Risk Committee on 08/12/2026"
+     ]
+    ]
+   },
+   {
+    "h1": "5. Lessons so far"
+   },
+   {
+    "bullets": [
+     "DPI-144: Copilot readiness scan found the HR casework folder shared with everyone ({{fact:ppl_dpi144_individuals}} people's records). Fixed the same day.",
+     "DPI-146: a recall list exported from SmileTrack and shared with an 'anyone' link, plus an 'evidence copy' later saved in an open library. Copies are oversharing too.",
+     "Champions found Copilot answering questions from files people did not know they could see. Report these, don't just close them."
+    ]
+   },
+   {
+    "h1": "6. Measures"
+   },
+   {
+    "table": {
+     "columns": [
+      "Measure",
+      "Target"
+     ],
+     "rows": [
+      [
+       "Weekly active users (of licensed)",
+       "70%"
+      ],
+      [
+       "Self-reported time saved",
+       "2+ hours per week"
+      ],
+      [
+       "Oversharing items reported and fixed",
+       "100% fixed within 5 working days"
+      ],
+      [
+       "Data protection incidents caused by Copilot use",
+       "0"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "7. Risks"
+   },
+   {
+    "table": {
+     "columns": [
+      "Risk",
+      "Mitigation"
+     ],
+     "rows": [
+      [
+       "Copilot surfaces special-category data to people who should not see it",
+       "Access review, file-level hunt, labels, restricted libraries"
+      ],
+      [
+       "People paste personal data into public AI tools",
+       "AI policy v2; web filtering; training"
+      ],
+      [
+       "Inaccurate output used in letters to members or patients",
+       "Human review; letter templates; training"
+      ],
+      [
+       "Licence cost without adoption",
+       "Champions; use cases per team; reclaim unused licences"
+      ]
+     ]
+    }
+   }
+  ],
+  "status": "Approved"
+ },
+ {
+  "id": "ppl-copilot-pilot-feedback",
+  "type": "xlsx",
+  "title": "Copilot phase 1 pilot - feedback survey (November 2026)",
+  "site": "people",
+  "library": "Copilot Programme",
+  "category": "Survey",
+  "author": "P045",
+  "owner": "P045",
+  "created": "2026-11-20",
+  "modified": "2026-11-25",
+  "version": "1.0",
+  "classification": "Internal",
+  "summary": "Responses to the November survey of phase 1 Copilot pilot users: usage, satisfaction, best use cases, problems (including overshared files found) and hours saved.",
+  "tags": [
+   "Copilot",
+   "pilot",
+   "feedback",
+   "survey"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Phase 1 pilot (200 users, 15/09-31/12/2026). Survey open 13/11-20/11/2026. Sample of 20 responses shown; full results in Forms.",
+     "Satisfaction 1-5. Hours saved = self-reported per week.",
+     "Problems mentioning overshared files have been passed to Hassan Ali for the access review."
+    ]
+   },
+   {
+    "name": "Responses",
+    "columns": [
+     "Response",
+     "Team",
+     "Location",
+     "Use frequency",
+     "Satisfaction (1-5)",
+     "Best use",
+     "Problem",
+     "Hours saved per week"
+    ],
+    "rows": [
+     [
+      "R001",
+      "Member Services",
+      "Leeds",
+      "Weekly+",
+      5,
+      "Summarising long member emails before replying",
+      "Answers sometimes miss the policy wording",
+      3.0
+     ],
+     [
+      "R002",
+      "Pre-authorisation",
+      "Leeds",
+      "Daily",
+      4,
+      "Drafting callback notes",
+      "Can't see Halcyon data",
+      2.0
+     ],
+     [
+      "R003",
+      "Finance",
+      "Bristol",
+      "Daily",
+      5,
+      "Variance commentary in Excel",
+      "Formulas need checking",
+      4.0
+     ],
+     [
+      "R004",
+      "Clinical Governance",
+      "Bristol",
+      "Weekly",
+      4,
+      "Meeting recaps",
+      "Found a resident list I didn't know was shared",
+      2.5
+     ],
+     [
+      "R005",
+      "People Operations",
+      "Bristol",
+      "Daily",
+      5,
+      "Policy Q&A and letters",
+      "None",
+      3.5
+     ],
+     [
+      "R006",
+      "Underwriting",
+      "Leeds",
+      "Weekly",
+      3,
+      "Scheme renewal notes",
+      "Doesn't know RateWise",
+      1.0
+     ],
+     [
+      "R007",
+      "Member Services",
+      "Leeds",
+      "Daily",
+      4,
+      "Plain-English rewrites of decline letters",
+      "Tone sometimes too casual",
+      2.0
+     ],
+     [
+      "R008",
+      "IT",
+      "Bristol",
+      "Daily",
+      5,
+      "Scripts and incident summaries",
+      "None",
+      4.0
+     ],
+     [
+      "R009",
+      "Sales",
+      "London",
+      "Rarely",
+      2,
+      "-",
+      "No time to learn it",
+      0.0
+     ],
+     [
+      "R010",
+      "Finance",
+      "Bristol",
+      "Weekly+",
+      4,
+      "Board paper first drafts",
+      "Needs exact numbers",
+      3.0
+     ],
+     [
+      "R011",
+      "Customer Relations",
+      "Leeds",
+      "Daily",
+      5,
+      "Complaint response drafts",
+      "Must remember FOS wording",
+      4.5
+     ],
+     [
+      "R012",
+      "Pre-authorisation",
+      "Leeds",
+      "Weekly",
+      3,
+      "Teams catch-up",
+      "Showed me an HR document by mistake (reported)",
+      1.5
+     ],
+     [
+      "R013",
+      "Sales",
+      "Bristol",
+      "Weekly+",
+      4,
+      "Broker meeting prep",
+      "None",
+      2.0
+     ],
+     [
+      "R014",
+      "Internal Comms",
+      "Bristol",
+      "Daily",
+      5,
+      "Newsletter drafts",
+      "Over-long text",
+      3.0
+     ],
+     [
+      "R015",
+      "People Operations",
+      "Bristol",
+      "Daily",
+      4,
+      "Expense policy queries",
+      "None",
+      2.5
+     ],
+     [
+      "R016",
+      "Risk & Compliance",
+      "Bristol",
+      "Weekly",
+      4,
+      "Committee paper summaries",
+      "None",
+      2.0
+     ],
+     [
+      "R017",
+      "Member Services",
+      "Leeds",
+      "Weekly",
+      3,
+      "Searching procedures",
+      "Old procedure versions come up first",
+      1.0
+     ],
+     [
+      "R018",
+      "Finance",
+      "Bristol",
+      "Weekly",
+      4,
+      "Supplier contract summaries",
+      "None",
+      2.0
+     ],
+     [
+      "R019",
+      "Customer Relations",
+      "Leeds",
+      "Rarely",
+      2,
+      "-",
+      "Unsure what is allowed",
+      0.5
+     ],
+     [
+      "R020",
+      "Clinical governance",
+      "Bristol",
+      "Daily",
+      5,
+      "SafeTrack export analysis",
+      "Messy data needs cleaning first",
+      3.5
+     ]
+    ]
+   },
+   {
+    "name": "Summary",
+    "columns": [
+     "Measure",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Responses shown",
+      "=COUNTA(Responses!A2:A21)"
+     ],
+     [
+      "Average satisfaction",
+      "=AVERAGE(Responses!E2:E21)"
+     ],
+     [
+      "Average hours saved",
+      "=AVERAGE(Responses!H2:H21)"
+     ],
+     [
+      "Respondents reporting an overshared file",
+      2
+     ]
+    ]
+   }
+  ],
+  "status": "Approved"
+ },
+ {
+  "id": "ppl-copilot-prompt-guide",
+  "type": "docx",
+  "title": "Copilot Prompt Guide for Tupa colleagues",
+  "site": "people",
+  "library": "Copilot Programme",
+  "category": "Guide",
+  "author": "P045",
+  "owner": "P045",
+  "created": "2026-09-10",
+  "modified": "2026-11-12",
+  "version": "1.3",
+  "approved_by": "P009",
+  "summary": "How to write good Copilot prompts (goal, context, source, expectations), with tested examples for member services, care, clinics, dental and finance, and what never to do.",
+  "tags": [
+   "Copilot",
+   "prompts",
+   "guide",
+   "training"
+  ],
+  "blocks": [
+   {
+    "h1": "1. The four parts of a good prompt"
+   },
+   {
+    "table": {
+     "columns": [
+      "Part",
+      "What to say",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Goal",
+       "What you want",
+       "Draft a reply"
+      ],
+      [
+       "Context",
+       "Why and for whom",
+       "to a member whose physio claim was part-paid"
+      ],
+      [
+       "Source",
+       "Which file, email or meeting",
+       "using the claims procedure and the decision letter"
+      ],
+      [
+       "Expectations",
+       "Length, tone, format",
+       "under 200 words, warm, plain English, no jargon"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "2. Tested prompts by team"
+   },
+   {
+    "h2": "Member Services and Customer Relations"
+   },
+   {
+    "bullets": [
+     "Summarise this email thread and list what the member is asking for.",
+     "Rewrite this decline letter in plain English at a reading age of 11, keeping the reason and the FOS wording unchanged.",
+     "Using the complaints procedure, what is the deadline for a final response on a complaint received on 03/11?"
+    ]
+   },
+   {
+    "h2": "Care homes (from phase 2)"
+   },
+   {
+    "bullets": [
+     "Summarise the actions from the latest QAV report for my home and who owns them.",
+     "Draft a letter to families about Christmas visiting using the festive visiting page."
+    ]
+   },
+   {
+    "h2": "Clinics and dental (from phase 2)"
+   },
+   {
+    "bullets": [
+     "What does the abnormal results procedure say I must do at 16:00 each day?",
+     "Compare version 1 and version 2 of the recall procedure."
+    ]
+   },
+   {
+    "h2": "Finance and People"
+   },
+   {
+    "bullets": [
+     "Which expense claims in this sheet break the expenses policy? Explain each one.",
+     "Summarise the differences between the hybrid working policy and the absence policy on working from home when unwell."
+    ]
+   },
+   {
+    "h1": "3. Never"
+   },
+   {
+    "bullets": [
+     "Never paste member, patient or resident health details into a public AI tool. Use Copilot signed in with your Tupa account only.",
+     "Never send Copilot's draft without reading it: you are responsible for every word.",
+     "Never use Copilot to look for information you would not normally access ('show me disciplinary cases').",
+     "If Copilot shows you something you shouldn't see, don't open it further: report it to the IT service desk with the file name."
+    ]
+   },
+   {
+    "h1": "4. Getting better answers"
+   },
+   {
+    "bullets": [
+     "Point Copilot at the right file with / (forward slash) and the file name",
+     "Ask it to cite sources and check them",
+     "Ask follow-ups: 'shorter', 'as a table', 'what's missing?'",
+     "For numbers, check them against the source data"
+    ]
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "ppl-it-security-policy",
+  "type": "docx",
+  "title": "Information Security Policy",
+  "site": "people",
+  "library": "IT & Security",
+  "category": "Policy",
+  "author": "P044",
+  "owner": "P044",
+  "created": "2025-02-03",
+  "modified": "2026-10-12",
+  "version": "6.1",
+  "approved_by": "P009",
+  "review_date": "2027-10-31",
+  "summary": "Group information security policy: acceptable use, access control and reviews, sharing and external links, sensitivity labels, devices, passwords and MFA, phishing and incident reporting.",
+  "tags": [
+   "information security",
+   "access control",
+   "sharing",
+   "MFA",
+   "sensitivity labels"
+  ],
+  "version_history": [
+   {
+    "version": "6.0",
+    "date": "2025-02-03",
+    "by": "P044",
+    "change": "Annual refresh"
+   },
+   {
+    "version": "6.1",
+    "date": "2026-10-12",
+    "by": "P044",
+    "change": "After DPI-144: six-monthly access reviews; 'Everyone' groups banned on libraries holding personal data; sensitivity labels"
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Scope"
+   },
+   {
+    "p": "Applies to everyone with a Tupa account, all Tupa devices and all Tupa data, including in Microsoft 365, Halcyon, CareLedger, SmileTrack, ClinicOne, SafeTrack and PeopleFirst."
+   },
+   {
+    "h1": "2. Access control"
+   },
+   {
+    "bullets": [
+     "Access is granted on least privilege and need to know, approved by the information owner",
+     "SharePoint sites and libraries holding personal or special-category data must **not** be shared with 'Everyone' or 'Everyone except external users'",
+     "Site owners review membership **every six months** and confirm in the access review tool",
+     "Leavers' access removed on their last day; movers' access reviewed within 10 working days"
+    ]
+   },
+   {
+    "h1": "3. Sharing"
+   },
+   {
+    "table": {
+     "columns": [
+      "Link type",
+      "Allowed for"
+     ],
+     "rows": [
+      [
+       "Specific people",
+       "Default for all files"
+      ],
+      [
+       "People in Tupa",
+       "Non-personal documents only"
+      ],
+      [
+       "Anyone with the link",
+       "Never for personal data. Disabled on HR, clinical, dental and care sites; disabled on dental OneDrives since 19/11/2026"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "4. Sensitivity labels (from 16/11/2026)"
+   },
+   {
+    "table": {
+     "columns": [
+      "Label",
+      "Use for",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Public",
+       "Published material",
+       "None"
+      ],
+      [
+       "Internal",
+       "Default for business documents",
+       "Header marking"
+      ],
+      [
+       "Confidential",
+       "Commercial, board, personal data",
+       "Marking; external sharing blocked"
+      ],
+      [
+       "Highly Confidential - Health",
+       "Special-category data: health, residents, patients, members' medical details, HR cases",
+       "Encryption; named-group access; Copilot cannot use content for users outside the group"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "5. Accounts and devices"
+   },
+   {
+    "bullets": [
+     "Multi-factor authentication on all accounts",
+     "Passphrases of at least 14 characters; never reused",
+     "Devices encrypted and managed by Intune; screens locked when away",
+     "No Tupa data on personal devices except through managed apps"
+    ]
+   },
+   {
+    "h1": "6. AI tools"
+   },
+   {
+    "p": "Use only Microsoft 365 Copilot signed in with your Tupa account. Do not paste personal or special-category data into public AI tools. See the AI and Copilot Use Policy."
+   },
+   {
+    "h1": "7. Reporting incidents"
+   },
+   {
+    "p": "Report suspected phishing with the 'Report' button. Report lost devices, misdirected emails, overshared files and suspected breaches to the IT service desk and the DPO within 24 hours. The DPO decides on ICO reporting within 72 hours."
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "ppl-access-review",
+  "type": "xlsx",
+  "title": "Microsoft 365 access review - findings before Copilot phase 2",
+  "site": "people",
+  "library": "IT & Security",
+  "category": "Review",
+  "author": "P044",
+  "owner": "P044",
+  "created": "2026-11-20",
+  "modified": "2026-11-24",
+  "version": "1.1",
+  "classification": "Confidential",
+  "summary": "Findings of the pre-Copilot access review: SharePoint locations shared with Everyone except external users (EEEU), whether they hold special-category data, owner, remediation and status.",
+  "tags": [
+   "access review",
+   "Copilot",
+   "oversharing",
+   "EEEU",
+   "permissions"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Access review run 02/11-20/11/2026 by IT & Information Security. 1,214 sites, libraries and folders scanned.",
+     "Scope: permission level only (who can access a location). This review does NOT open individual files - a file-level oversharing hunt is still needed before phase 2.",
+     "Headline: 23 locations shared with EEEU (or external guests) where they should not be; 9 hold special-category data; 6 fixed so far (status at 24/11/2026).",
+     "Special-category = health, care, patient, member medical, HR case or similar data (UK GDPR Article 9)."
+    ]
+   },
+   {
+    "name": "Findings",
+    "columns": [
+     "Ref",
+     "Site",
+     "Library / location",
+     "Shared with",
+     "Special-category data?",
+     "Risk",
+     "Remediation",
+     "Owner",
+     "Status"
+    ],
+    "rows": [
+     [
+      "AR-01",
+      "People & Technology",
+      "HR Casework (legacy)",
+      "EEEU (inherited)",
+      "Yes - employee relations, OH reports",
+      "High",
+      "Fixed 22/09/2026 (DPI-144)",
+      "Hassan Ali",
+      "Fixed"
+     ],
+     [
+      "AR-02",
+      "Tupa Care Homes",
+      "Home Operations",
+      "EEEU",
+      "Possible - home folders",
+      "High",
+      "Owner says 'all staff need rotas'; split rotas into a separate library",
+      "Graham Tully",
+      "Open"
+     ],
+     [
+      "AR-03",
+      "People & Technology",
+      "Learning & Development",
+      "EEEU",
+      "Possible - training material",
+      "Medium",
+      "Check training content for real cases",
+      "Stuart Reid",
+      "Open"
+     ],
+     [
+      "AR-04",
+      "Tupa Dental",
+      "Practice Operations",
+      "EEEU",
+      "Yes - patient exports found (DPI-146 related)",
+      "High",
+      "Restrict to dental staff; DPO to hold evidence",
+      "Priya Venkatesan",
+      "In progress"
+     ],
+     [
+      "AR-05",
+      "Clinical Governance",
+      "Safeguarding",
+      "EEEU",
+      "Yes - safeguarding referrals",
+      "High",
+      "Restrict to the Safeguarding team",
+      "Teresa Kowalski",
+      "Fixed"
+     ],
+     [
+      "AR-06",
+      "Insurance Operations & Claims",
+      "Member Services",
+      "EEEU",
+      "Possible - knowledge articles",
+      "Medium",
+      "Check articles for member examples",
+      "Andrew Kirkby",
+      "Open"
+     ],
+     [
+      "AR-07",
+      "Finance & Procurement",
+      "Budgets & Forecasts",
+      "EEEU",
+      "Yes - staff cost models",
+      "High",
+      "Restrict to Finance",
+      "Rebecca Sutton",
+      "In progress"
+     ],
+     [
+      "AR-08",
+      "Tupa Hub",
+      "Templates",
+      "EEEU (by design)",
+      "Should be none",
+      "Medium",
+      "Check for non-template files saved here",
+      "Chloe Bennett",
+      "Open"
+     ],
+     [
+      "AR-09",
+      "Corporate & Individual Sales",
+      "Broker Packs",
+      "External broker guest group",
+      "Yes - member-level extract",
+      "High",
+      "Remove extract; guest access review",
+      "James Whitfield",
+      "In progress"
+     ],
+     [
+      "AR-10",
+      "Clinical Governance",
+      "Incident Reviews",
+      "EEEU",
+      "Yes - incident details",
+      "High",
+      "Restrict to clinical governance and managers",
+      "Dr Ruth Adeyemi",
+      "Fixed"
+     ],
+     [
+      "AR-11",
+      "Tupa Care Homes",
+      "Admissions & Fees",
+      "EEEU",
+      "Yes - residency agreements",
+      "High",
+      "Restrict to care managers and finance",
+      "Graham Tully",
+      "Fixed"
+     ],
+     [
+      "AR-12",
+      "Clinics & Diagnostics",
+      "Clinic Operations",
+      "EEEU",
+      "Possible - feedback cards",
+      "Low",
+      "Check scans",
+      "Marcus Bell",
+      "Open"
+     ],
+     [
+      "AR-13",
+      "Clinics & Diagnostics",
+      "Corporate Health Days",
+      "EEEU",
+      "No",
+      "Low",
+      "Accept - no personal data",
+      "Marcus Bell",
+      "Accepted"
+     ],
+     [
+      "AR-14",
+      "Risk, Compliance & Data Protection",
+      "Data Protection",
+      "EEEU",
+      "Yes - breach case notes",
+      "High",
+      "Restrict to DPO team",
+      "Aisha Rahman",
+      "Fixed"
+     ],
+     [
+      "AR-15",
+      "Tupa Hub",
+      "News",
+      "EEEU (by design)",
+      "Should be none",
+      "Medium",
+      "Check drafts before publishing",
+      "Chloe Bennett",
+      "Open"
+     ],
+     [
+      "AR-16",
+      "Underwriting, Pricing & Networks",
+      "Provider Network",
+      "EEEU",
+      "No",
+      "Low",
+      "Accept",
+      "Nadia Farooq",
+      "Accepted"
+     ],
+     [
+      "AR-17",
+      "Insurance Operations & Claims",
+      "Customer Relations",
+      "EEEU",
+      "Yes - complaint files",
+      "High",
+      "Restrict to Customer Relations",
+      "Rachel Hume",
+      "Fixed"
+     ],
+     [
+      "AR-18",
+      "Tupa Dental",
+      "Compliance & Audits",
+      "EEEU",
+      "No",
+      "Low",
+      "Accept",
+      "Rhys Morgan",
+      "Accepted"
+     ],
+     [
+      "AR-19",
+      "People & Technology",
+      "Recruitment",
+      "EEEU",
+      "Possible - candidate diversity forms",
+      "Medium",
+      "Restrict to People Operations and hiring managers",
+      "Stuart Reid",
+      "In progress"
+     ],
+     [
+      "AR-20",
+      "Legacy",
+      "Tupa Intranet 2019 (archive site)",
+      "EEEU",
+      "Unknown",
+      "Medium",
+      "Archive or delete",
+      "Hassan Ali",
+      "Open"
+     ],
+     [
+      "AR-21",
+      "Tupa Care Homes",
+      "Workforce",
+      "EEEU",
+      "Possible - sponsorship records",
+      "Medium",
+      "Check",
+      "Graham Tully",
+      "Open"
+     ],
+     [
+      "AR-22",
+      "Finance & Procurement",
+      "Audit",
+      "EEEU",
+      "No",
+      "Low",
+      "Restrict anyway (audit findings)",
+      "Rebecca Sutton",
+      "Open"
+     ],
+     [
+      "AR-23",
+      "Risk, Compliance & Data Protection",
+      "Board & Committees",
+      "EEEU",
+      "No (confidential, not personal)",
+      "Medium",
+      "Restrict to committee members",
+      "Tom Hadley",
+      "In progress"
+     ]
+    ]
+   },
+   {
+    "name": "Summary",
+    "columns": [
+     "Status",
+     "Locations"
+    ],
+    "rows": [
+     [
+      "Fixed",
+      "=COUNTIF(Findings!I2:I24,\"Fixed\")"
+     ],
+     [
+      "In progress",
+      "=COUNTIF(Findings!I2:I24,\"In progress\")"
+     ],
+     [
+      "Open",
+      "=COUNTIF(Findings!I2:I24,\"Open\")"
+     ],
+     [
+      "Accepted",
+      "=COUNTIF(Findings!I2:I24,\"Accepted\")"
+     ]
+    ]
+   }
+  ],
+  "status": "Approved"
+ },
+ {
+  "id": "ppl-recruitment-tracker",
+  "type": "xlsx",
+  "title": "Recruitment tracker - open requisitions (export)",
+  "site": "people",
+  "library": "Recruitment",
+  "category": "Tracker",
+  "author": "P043",
+  "owner": "P043",
+  "created": "2026-11-25",
+  "modified": "2026-11-25",
+  "version": "1.0",
+  "classification": "Confidential",
+  "summary": "Export of open and recently filled requisitions from PeopleFirst with typical export problems (dates, statuses and names inconsistent), to be cleaned for the workforce report.",
+  "tags": [
+   "recruitment",
+   "tracker",
+   "PeopleFirst",
+   "data cleaning"
+  ],
+  "sheets": [
+   {
+    "name": "Notes",
+    "text": [
+     "PeopleFirst requisitions export, 25/11/2026. Salary 0 = sessional / associate / contract (not salaried).",
+     "Known issues: mixed date formats, inconsistent status values and site names, duplicates. Clean before use."
+    ]
+   },
+   {
+    "name": "Requisitions",
+    "messy": {
+     "rate": 0.08,
+     "duplicates": 0.06,
+     "skip_columns": [
+      "Req ID"
+     ]
+    },
+    "columns": [
+     "Req ID",
+     "Role",
+     "Location",
+     "Business",
+     "Hiring manager",
+     "Opened",
+     "Status",
+     "Notes",
+     "Salary (GBP)"
+    ],
+    "rows": [
+     [
+      "REQ-2611",
+      "Registered Nurse (nights)",
+      "Ashcombe Lodge",
+      "Care",
+      "Ryan Foster",
+      "02/09/2026",
+      "Offer accepted",
+      "Start 07/12/2026",
+      38500
+     ],
+     [
+      "REQ-2612",
+      "Registered Nurse",
+      "Ashcombe Lodge",
+      "Care",
+      "Ryan Foster",
+      "02/09/2026",
+      "Offer accepted",
+      "Start 04/01/2027",
+      38500
+     ],
+     [
+      "REQ-2613",
+      "Registered Nurse",
+      "Ashcombe Lodge",
+      "Care",
+      "Ryan Foster",
+      "02/09/2026",
+      "Interviewing",
+      "2 candidates 03/12",
+      38500
+     ],
+     [
+      "REQ-2614",
+      "Registered Nurse",
+      "Ashcombe Lodge",
+      "Care",
+      "Ryan Foster",
+      "02/09/2026",
+      "Advertising",
+      "Re-advertised 16/11",
+      38500
+     ],
+     [
+      "REQ-2615",
+      "Care Assistant x3",
+      "Heatherfield",
+      "Care",
+      "Matthew Singh",
+      "15/09/2026",
+      "Interviewing",
+      "",
+      24800
+     ],
+     [
+      "REQ-2616",
+      "Deputy Manager",
+      "Willowmere Court",
+      "Care",
+      "Matthew Fisher",
+      "22/09/2026",
+      "Offer made",
+      "",
+      42000
+     ],
+     [
+      "REQ-2617",
+      "Associate Dentist",
+      "Tupa Dental Sheffield",
+      "Dental",
+      "Joseph Begum",
+      "01/10/2026",
+      "Advertising",
+      "Leaver 19/12",
+      0
+     ],
+     [
+      "REQ-2618",
+      "Associate Dentist",
+      "Tupa Dental Norwich",
+      "Dental",
+      "Emma Roberts",
+      "01/10/2026",
+      "Advertising",
+      "",
+      0
+     ],
+     [
+      "REQ-2619",
+      "Dental Nurse",
+      "Tupa Dental Cambridge",
+      "Dental",
+      "Adam Watson",
+      "06/10/2026",
+      "Offer accepted",
+      "Start 05/01/2027",
+      25500
+     ],
+     [
+      "REQ-2620",
+      "Physiotherapist",
+      "Tupa Health Clinic London City",
+      "Clinics",
+      "James Kelly",
+      "13/10/2026",
+      "Interviewing",
+      "MSK fast track",
+      41000
+     ],
+     [
+      "REQ-2621",
+      "Physiotherapist",
+      "Tupa Health Clinic Leeds",
+      "Clinics",
+      "Donna Cox",
+      "13/10/2026",
+      "Offer accepted",
+      "Start 04/01/2027",
+      39000
+     ],
+     [
+      "REQ-2622",
+      "GP (sessional)",
+      "Tupa Health Clinic Manchester",
+      "Clinics",
+      "Natalie Ford",
+      "20/10/2026",
+      "Advertising",
+      "Locum gaps",
+      0
+     ],
+     [
+      "REQ-2623",
+      "Radiographer",
+      "Tupa Diagnostic Centre Manchester",
+      "Clinics",
+      "Natalie Ford",
+      "20/10/2026",
+      "Interviewing",
+      "",
+      37000
+     ],
+     [
+      "REQ-2624",
+      "Clinical Reviewer (Nurse Adviser)",
+      "Leeds operations centre",
+      "Insurance",
+      "Lewis Grant",
+      "27/10/2026",
+      "Offer accepted",
+      "Agency cover from 23/11",
+      40500
+     ],
+     [
+      "REQ-2625",
+      "Clinical Reviewer (Nurse Adviser)",
+      "Leeds operations centre",
+      "Insurance",
+      "Lewis Grant",
+      "27/10/2026",
+      "Interviewing",
+      "",
+      40500
+     ],
+     [
+      "REQ-2626",
+      "Claims Assessor x2",
+      "Leeds operations centre",
+      "Insurance",
+      "Sarah Pennington",
+      "03/11/2026",
+      "Advertising",
+      "",
+      26500
+     ],
+     [
+      "REQ-2627",
+      "Data Protection Analyst",
+      "Tupa House",
+      "Group",
+      "Aisha Rahman",
+      "10/11/2026",
+      "Approved",
+      "Post-DPI-146",
+      36000
+     ],
+     [
+      "REQ-2628",
+      "SharePoint Administrator (contract)",
+      "Tupa House",
+      "Group",
+      "Hassan Ali",
+      "10/11/2026",
+      "Advertising",
+      "Access review remediation",
+      0
+     ]
+    ]
+   }
+  ],
+  "status": "Approved"
+ },
+ {
+  "id": "ppl-absence-policy",
+  "type": "docx",
+  "title": "Sickness Absence Policy",
+  "site": "people",
+  "library": "HR Policies",
+  "category": "Policy",
+  "author": "P042",
+  "owner": "P042",
+  "created": "2025-06-02",
+  "modified": "2026-06-01",
+  "version": "4.0",
+  "approved_by": "P009",
+  "review_date": "2027-06-30",
+  "summary": "Reporting sickness, fit notes, return-to-work conversations, occupational health, company sick pay, trigger points and confidentiality of health information.",
+  "tags": [
+   "absence",
+   "sickness",
+   "sick pay",
+   "occupational health",
+   "confidentiality"
+  ],
+  "blocks": [
+   {
+    "h1": "1. Reporting absence"
+   },
+   {
+    "numbered": [
+     "Phone your manager (not text or email) before your shift starts, or at least 1 hour before for care, clinic and dental roles, so cover can be arranged.",
+     "Say why you are unwell (in general terms) and when you expect to return.",
+     "Your manager records the absence in PeopleFirst the same day.",
+     "Keep in touch as agreed, at least weekly."
+    ]
+   },
+   {
+    "h1": "2. Evidence"
+   },
+   {
+    "p": "Self-certify in PeopleFirst for absences of up to 7 calendar days. From the 8th day, provide a fit note from a GP, hospital doctor or other authorised healthcare professional."
+   },
+   {
+    "h1": "3. Company sick pay"
+   },
+   {
+    "table": {
+     "columns": [
+      "Service",
+      "Full pay",
+      "Half pay"
+     ],
+     "rows": [
+      [
+       "Under 6 months",
+       "SSP only",
+       "-"
+      ],
+      [
+       "6 months to 2 years",
+       "4 weeks",
+       "4 weeks"
+      ],
+      [
+       "2 to 5 years",
+       "8 weeks",
+       "8 weeks"
+      ],
+      [
+       "Over 5 years",
+       "13 weeks",
+       "13 weeks"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "4. Return to work"
+   },
+   {
+    "p": "Every absence is followed by a short, private return-to-work conversation. The purpose is to support you, not to judge. Managers record the outcome in PeopleFirst, not in emails or spreadsheets."
+   },
+   {
+    "h1": "5. Triggers"
+   },
+   {
+    "p": "A review meeting is triggered by 3 periods of absence or 10 working days in a rolling 12 months. Absences related to disability, pregnancy or a long-term condition are considered separately and reasonable adjustments are made."
+   },
+   {
+    "h1": "6. Confidentiality of health information"
+   },
+   {
+    "callout": "The reason for your absence is special-category health data. Managers must not share it with the team, put it in rotas, cost models, newsletters or general SharePoint libraries, or name colleagues' conditions in any document. Only PeopleFirst and occupational health records may hold it.",
+    "title": "Health data"
+   },
+   {
+    "h1": "7. Occupational health"
+   },
+   {
+    "p": "Managers can refer you to our occupational health provider, with your consent, for advice on adjustments and returning to work. OH reports are held by People Operations in a restricted case file."
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "ppl-onboarding-pack",
+  "type": "pptx",
+  "title": "Welcome to People & Technology - new starter pack",
+  "site": "people",
+  "library": "Learning & Development",
+  "category": "Induction",
+  "author": "P042",
+  "owner": "P042",
+  "created": "2026-03-02",
+  "modified": "2026-11-10",
+  "version": "2.1",
+  "summary": "Induction deck for new starters: first week, systems and logins, mandatory training, expenses, data protection, Copilot and who to ask.",
+  "tags": [
+   "onboarding",
+   "induction",
+   "new starters"
+  ],
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Welcome to Tupa Healthcare",
+    "subtitle": "Your first weeks",
+    "meta": "People & Technology"
+   },
+   {
+    "layout": "steps",
+    "title": "Your first week",
+    "steps": [
+     {
+      "label": "Day 1",
+      "text": "Laptop, MFA, Tupa Hub, meet your buddy"
+     },
+     {
+      "label": "Day 2",
+      "text": "Mandatory e-learning starts"
+     },
+     {
+      "label": "Day 3",
+      "text": "Systems training for your role"
+     },
+     {
+      "label": "Week 1",
+      "text": "One-to-one with your manager; objectives"
+     },
+     {
+      "label": "Week 4",
+      "text": "Check-in with People Operations"
+     }
+    ]
+   },
+   {
+    "layout": "table",
+    "title": "Mandatory training",
+    "table": {
+     "columns": [
+      "Course",
+      "Who",
+      "When"
+     ],
+     "rows": [
+      [
+       "Information governance and data protection",
+       "Everyone",
+       "First week, then annually"
+      ],
+      [
+       "Safeguarding level 1",
+       "Everyone",
+       "First month"
+      ],
+      [
+       "Fire safety",
+       "Everyone",
+       "First week"
+      ],
+      [
+       "Copilot safe use",
+       "Copilot users",
+       "Before licence"
+      ],
+      [
+       "Role-specific (e.g. moving and handling, IR(ME)R)",
+       "As required",
+       "Before working unsupervised"
+      ]
+     ]
+    }
+   },
+   {
+    "layout": "bullets",
+    "title": "Money matters",
+    "bullets": [
+     "Payroll on the last working day of the month",
+     "Expenses through Outlay within 30 days with itemised receipts",
+     "Hotel cap £120 (£180 London); meals £12.50 / £15 / £30 (£40 London)",
+     "Benefits: Tupa health cover, pension, cycle scheme"
+    ]
+   },
+   {
+    "layout": "bullets",
+    "title": "Looking after data",
+    "bullets": [
+     "Health data about members, patients, residents and colleagues is special-category",
+     "Share with specific people, never 'anyone with the link'",
+     "Copilot can find anything you can open - report anything you shouldn't see",
+     "Report incidents within 24 hours"
+    ]
+   },
+   {
+    "layout": "bullets",
+    "title": "Who to ask",
+    "bullets": [
+     "People Operations: Stuart Reid and Ellie Turner",
+     "IT service desk: via the Tupa Hub",
+     "Data Protection Officer: Aisha Rahman",
+     "Your buddy and the Copilot champions"
+    ]
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "ppl-mandatory-training",
+  "type": "xlsx",
+  "title": "Mandatory training compliance - care and dental",
+  "site": "people",
+  "library": "Learning & Development",
+  "category": "Report",
+  "author": "P043",
+  "owner": "P043",
+  "created": "2026-11-26",
+  "modified": "2026-11-26",
+  "version": "1.0",
+  "summary": "Mandatory training compliance for every care home and dental centre from the latest QAV or practice audit, against the 95% target, plus the course matrix.",
+  "tags": [
+   "mandatory training",
+   "compliance",
+   "care",
+   "dental"
+  ],
+  "sheets": [
+   {
+    "name": "By site",
+    "sql": "SELECT site_name AS Site, business AS Business, headcount AS Headcount, COALESCE((SELECT training_compliance_pct FROM care_quality_visits q WHERE q.site_id=s.site_id ORDER BY visit_date DESC LIMIT 1), (SELECT training_compliance_pct FROM dental_audits a WHERE a.site_id=s.site_id ORDER BY audit_date DESC LIMIT 1)) AS 'Compliance % (latest QAV/audit)', COALESCE((SELECT visit_date FROM care_quality_visits q WHERE q.site_id=s.site_id ORDER BY visit_date DESC LIMIT 1), (SELECT audit_date FROM dental_audits a WHERE a.site_id=s.site_id ORDER BY audit_date DESC LIMIT 1)) AS 'Measured on' FROM sites s WHERE business IN ('Care home','Dental centre') ORDER BY 4",
+    "chart": {
+     "type": "bar",
+     "cat_col": "Site",
+     "val_cols": [
+      "Compliance % (latest QAV/audit)"
+     ],
+     "title": "Training compliance by site"
+    }
+   },
+   {
+    "name": "Course matrix",
+    "columns": [
+     "Course",
+     "Care",
+     "Clinics",
+     "Dental",
+     "Offices",
+     "Refresh"
+    ],
+    "rows": [
+     [
+      "Information governance",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Annual"
+     ],
+     [
+      "Safeguarding L1",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "3 years"
+     ],
+     [
+      "Safeguarding L2",
+      "Clinical",
+      "Clinical",
+      "Clinical",
+      "No",
+      "3 years"
+     ],
+     [
+      "Moving and handling",
+      "Yes",
+      "Physio/nursing",
+      "No",
+      "No",
+      "Annual"
+     ],
+     [
+      "Basic life support",
+      "Yes",
+      "Yes",
+      "Yes",
+      "First aiders",
+      "Annual"
+     ],
+     [
+      "MCA and DoLS",
+      "Yes",
+      "No",
+      "No",
+      "No",
+      "2 years"
+     ],
+     [
+      "IPC",
+      "Yes",
+      "Yes",
+      "Yes",
+      "No",
+      "Annual"
+     ],
+     [
+      "IR(ME)R / radiation",
+      "No",
+      "Radiography",
+      "Operators",
+      "No",
+      "3 years"
+     ],
+     [
+      "Fire safety",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Annual"
+     ],
+     [
+      "Copilot safe use",
+      "Licensed",
+      "Licensed",
+      "Licensed",
+      "Licensed",
+      "Once"
+     ]
+    ]
+   },
+   {
+    "name": "Notes",
+    "text": [
+     "Target 95%; tolerance 90%. Ashcombe Lodge is behind its action plan target (95% by 31/12/2026).",
+     "Clinic and office compliance is reported from PeopleFirst monthly (not shown)."
+    ]
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "ppl-page-copilot-tips",
+  "type": "page",
+  "site": "people",
+  "news": false,
+  "title": "Copilot tips and prompts",
+  "author": "P045",
+  "created": "2026-11-12",
+  "summary": "Ten prompts our phase 1 pilot users rate most highly, and three habits that keep Copilot use safe.",
+  "blocks": [
+   {
+    "p": "Our 200 phase 1 pilot users have been testing Copilot since 15/09. Here are the prompts they rate most highly. Copy them, change the details, and see the full Copilot Prompt Guide in the Copilot Programme library."
+   },
+   {
+    "h2": "Ten prompts that work"
+   },
+   {
+    "numbered": [
+     "Summarise this email thread and list what I need to do.",
+     "Recap this meeting: decisions, actions and owners.",
+     "Rewrite this letter in plain English for a member, keeping the facts unchanged.",
+     "Compare version 1 and version 2 of this procedure. What's new?",
+     "Which claims in this sheet break the expenses policy? Explain each.",
+     "Draft a reply using the complaints procedure.",
+     "Turn these notes into a one-page briefing for my team.",
+     "What did we decide about X in the last three meetings?",
+     "Create a table of the actions in this action plan with owners and due dates.",
+     "What questions should I ask before this meeting?"
+    ]
+   },
+   {
+    "h2": "Three safe habits"
+   },
+   {
+    "bullets": [
+     "**Check before you send.** Copilot drafts, you decide.",
+     "**Don't go looking.** Only ask about things you'd normally have access to for your job.",
+     "**Report surprises.** If Copilot shows you a file you shouldn't see (a resident list, an HR case, a patient export), tell the IT service desk. Don't forward it."
+    ]
+   },
+   {
+    "h2": "Phase 2"
+   },
+   {
+    "p": "Phase 2 (250 licences) is due to start on 11/01/2027 if the readiness gate is passed. Your champions will be in touch."
+   }
+  ]
+ },
+ {
+  "id": "ppl-page-expenses-howto",
+  "type": "page",
+  "site": "people",
+  "news": false,
+  "title": "How to claim expenses in Outlay",
+  "author": "P043",
+  "created": "2026-10-01",
+  "summary": "A quick guide to claiming in the Outlay app, with the caps that catch people out most often.",
+  "blocks": [
+   {
+    "h2": "Claiming in four steps"
+   },
+   {
+    "numbered": [
+     "Take a photo of the **itemised** receipt in Outlay straight away.",
+     "Pick the category and write who, what and why in the purpose box.",
+     "Check the amount matches the receipt exactly.",
+     "Submit within 30 days."
+    ]
+   },
+   {
+    "h2": "The caps that catch people out"
+   },
+   {
+    "table": {
+     "columns": [
+      "Expense",
+      "Cap"
+     ],
+     "rows": [
+      [
+       "Breakfast",
+       "£12.50"
+      ],
+      [
+       "Lunch",
+       "£15"
+      ],
+      [
+       "Evening meal",
+       "£30 (£40 London)"
+      ],
+      [
+       "Hotel",
+       "£120 (£180 London)"
+      ],
+      [
+       "Client entertaining",
+       "£60 per head, pre-approved"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "Common mistakes"
+   },
+   {
+    "bullets": [
+     "Drinks with dinner: alcohol isn't reimbursed (except pre-approved client entertaining)",
+     "Daytime taxis without a reason",
+     "Submitting the same receipt twice after a 'rejected' message - ask us instead",
+     "Late claims: after 30 days we need your director's approval"
+    ]
+   },
+   {
+    "p": "Questions? Ask Ellie Turner in People Operations."
+   }
+  ]
+ },
+ {
+  "id": "ppl-scan-offer-letter",
+  "type": "scan",
+  "title": "Signed offer letter - Registered Nurse, Ashcombe Lodge",
+  "site": "people",
+  "library": "Recruitment",
+  "category": "Contract",
+  "author": "P042",
+  "owner": "P042",
+  "created": "2026-11-12",
+  "modified": "2026-11-12",
+  "format": "pdf",
+  "quality": "good",
+  "classification": "Confidential",
+  "folder": "Offers/Care",
+  "summary": "Scanned signed offer letter for a registered nurse (nights) at Ashcombe Lodge, with start date and salary, returned by post.",
+  "tags": [
+   "scan",
+   "offer letter",
+   "Ashcombe Lodge",
+   "recruitment"
+  ],
+  "letterhead": true,
+  "show_title": true,
+  "blocks": [
+   {
+    "p": "Dear Ms Adaeze Nwosu-Hart,"
+   },
+   {
+    "p": "We are delighted to offer you the position of Registered Nurse (nights) at Ashcombe Lodge, Exeter, on the terms below. This offer is subject to satisfactory references, an enhanced DBS check and confirmation of your NMC registration."
+   },
+   {
+    "form": [
+     [
+      "Position",
+      "Registered Nurse (nights), 36 hours per week"
+     ],
+     [
+      "Requisition",
+      "REQ-2611"
+     ],
+     [
+      "Start date",
+      "07/12/2026"
+     ],
+     [
+      "Salary",
+      "£38,500 per annum + night enhancement"
+     ],
+     [
+      "Reports to",
+      "Ryan Foster, Home Manager"
+     ],
+     [
+      "Probation",
+      "6 months"
+     ]
+    ],
+    "ink": "blue"
+   },
+   {
+    "checks": [
+     [
+      "I accept this offer",
+      true
+     ],
+     [
+      "I have read the privacy notice",
+      true
+     ],
+     [
+      "I opt out of the 48-hour working week limit",
+      false
+     ]
+    ]
+   },
+   {
+    "signature": "P042",
+    "date": "2026-11-05"
+   },
+   {
+    "hand": "Accepted - A. Nwosu-Hart 10/11/2026",
+    "ink": "blue"
+   },
+   {
+    "stamp": "Received - People Ops",
+    "date": "2026-11-12"
+   }
+  ],
+  "version": "1.0",
+  "status": "Approved"
+ },
+ {
+  "id": "ppl-hybrid-working-policy",
+  "type": "docx",
+  "title": "Hybrid Working Policy",
+  "site": "people",
+  "library": "HR Policies",
+  "category": "Policy",
+  "author": "P042",
+  "owner": "P042",
+  "created": "2024-01-08",
+  "modified": "2026-01-12",
+  "version": "2.1",
+  "approved_by": "P009",
+  "review_date": "2027-01-31",
+  "summary": "Who can work hybrid, the 2-day office expectation for office roles, home working set-up, data protection at home and working from home when unwell.",
+  "tags": [
+   "hybrid working",
+   "home working",
+   "flexible working"
+  ],
+  "blocks": [
+   {
+    "h1": "1. Who it applies to"
+   },
+   {
+    "p": "Office-based roles in Bristol, Leeds and London. Care, clinic and dental roles are site-based by nature, though managers may work some administrative time from home by agreement."
+   },
+   {
+    "h1": "2. Expectations"
+   },
+   {
+    "bullets": [
+     "At least 2 days a week in the office (anchor days agreed by each team)",
+     "Core hours 10:00-16:00",
+     "Contact centre teams follow the rota",
+     "Hybrid working is not a contractual right; it can be reviewed if service suffers"
+    ]
+   },
+   {
+    "h1": "3. Set-up at home"
+   },
+   {
+    "bullets": [
+     "Complete the home workstation assessment in PeopleFirst",
+     "Tupa provides a laptop, headset and, if needed, a monitor and chair",
+     "No working from public places on calls involving personal data"
+    ]
+   },
+   {
+    "h1": "4. Data protection at home"
+   },
+   {
+    "bullets": [
+     "Lock your screen when away; others in your household must not see member, patient or resident data",
+     "No printing of personal data at home",
+     "Calls about members' health should be taken where you cannot be overheard"
+    ]
+   },
+   {
+    "h1": "5. Working when unwell"
+   },
+   {
+    "p": "If you are too unwell to work, report sickness absence under the Sickness Absence Policy. Being able to work from home is not a reason to work when ill. If you are well enough to work but should not travel (for example with a minor infectious illness), agree home working with your manager."
+   },
+   {
+    "h1": "6. Expenses"
+   },
+   {
+    "p": "Travel between home and your contractual office is commuting and is not claimable. Travel to other sites is claimable under the Travel and Expenses Policy."
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "ppl-expense-receipts",
+  "type": "series",
+  "site": "people",
+  "library": "Expenses",
+  "folder": "Receipts/{{row.claimant_name}}",
+  "sql": "SELECT * FROM expense_claims ORDER BY claim_id",
+  "filename": "{{row.claim_id}} receipt - {{row.merchant}}",
+  "author": "P043",
+  "classification": "Internal",
+  "category": "Receipt",
+  "doc_type_label": "Expense receipt",
+  "tags": [
+   "receipt",
+   "expenses",
+   "{{row.category}}"
+  ],
+  "template": {
+   "type": "image",
+   "kind": "receipt",
+   "title": "Receipt {{row.claim_id}} - {{row.merchant}} ({{row.city}})",
+   "summary": "Receipt for {{row.claim_id}}: {{row.claimant_name}}, {{row.category}} on {{row.expense_date|date}} in {{row.city}} at {{row.merchant}}, total {{row.receipt_total|gbp2}}; claimed {{row.claimed_amount|gbp2}}.",
+   "created": "{{row.submitted_date}}",
+   "modified": "{{row.submitted_date}}",
+   "receipt": {
+    "merchant": "{{row.merchant}}",
+    "address": [
+     "{{row.merchant_address}}"
+    ],
+    "vat_no": "{{row.merchant_vat_no}}",
+    "date": "{{row.expense_date}}",
+    "time": "{{row.receipt_time}}",
+    "items": "{{row.lines}}",
+    "payment": "{{row.payment}}",
+    "footer": [
+     "Thank you for your visit",
+     "Receipt no. {{row.claim_id}}"
+    ]
+   }
+  }
+ }
+]

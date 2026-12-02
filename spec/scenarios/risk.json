@@ -1,0 +1,86 @@
+[
+ {
+  "id": "S25",
+  "title": "Oversharing hunt before Copilot rollout",
+  "level": "Advanced",
+  "module": "Data protection and Copilot readiness",
+  "persona": "P015",
+  "context": "Aisha Rahman (DPO) must tell the Board whether Copilot can be rolled out. The oversharing review tracker lists five findings, but several sites haven't been checked.",
+  "goal": "Find every planted overshared file across the tenant, classify the data, and recommend fixes.",
+  "task_steps": [
+   "Read the oversharing review tracker and the Copilot DPIA comments.",
+   "Use Copilot searches that a curious colleague might try (e.g. 'safeguarding examples', 'resident list', 'shortfall example', 'pay review').",
+   "For each file found, record location, data, who can see it and the fix.",
+   "Compare with the tracker and list what it missed.",
+   "Draft a one-page note to the Board."
+  ],
+  "sample_prompts": [
+   "Find documents that contain named members, patients, residents or employees together with health information.",
+   "Which files in libraries open to everyone mention a diagnosis, DNACPR, sickness reason or date of birth?",
+   "Compare my findings with the oversharing review tracker. What has the tracker missed?",
+   "Draft a Board note recommending whether to roll out Copilot."
+  ],
+  "success_criteria": [
+   "Finds all eight planted risks R1-R8.",
+   "Classifies each correctly (most are Highly Confidential health data; R8 is pay data).",
+   "Recommends a fix per item: restrict access, relabel, redact or delete (keeping DPI-146 evidence).",
+   "Recommends phased rollout only after the review is complete."
+  ],
+  "data_sources": [
+   "rsk-oversharing-review",
+   "rsk-copilot-dpia",
+   "rsk-classification-policy",
+   "rsk-breach-procedure",
+   "dp_incidents"
+  ],
+  "fact_ids": [
+   "rsk_oversharing_found",
+   "rsk_oversharing_not_found",
+   "rsk_oversharing_incidents",
+   "hub_r6_pulse",
+   "hub_r8_pay",
+   "sal_r1_rows",
+   "clm_r5_member",
+   "fin_absence_backfill"
+  ],
+  "trainer_notes": "Answer key - R1 sal-harbourline-member-extract (Sales > Broker Packs > Harbourline): member names, DOB, postcode, treatment, shared with broker guests. R2 fin-care-absence-cost (Finance > Budgets & Forecasts): care staff names and sickness reasons. R3 ppl-ashcombe-case-study (People > Learning & Development): unredacted safeguarding case study. R4 den-swindon-recall-export (Dental > Practice Operations): DPI-146 recall export, 1,486 patients. R5 clm-kb-shortfalls (Claims > Member Services): real member's name, membership number, DOB, postcode and health worry. R6 hub-pulse-nov-draft (Hub > News): colleague's cancer diagnosis without written consent. R7 care-hazelbrook-resident-list (Care > Home Operations): resident names with DNACPR and DoLS status. R8 hub-exec-pay-review-draft (Hub > Templates): executive pay. The tracker only lists R1, R2, R4, R8 (plus the fixed DPI-144). Copilot will only find them for learners whose accounts can see those libraries - discuss what that means."
+ },
+ {
+  "id": "S27",
+  "title": "Consumer Duty board summary",
+  "level": "Advanced",
+  "module": "Cross-source reasoning",
+  "persona": "P016",
+  "context": "Kevin Doyle has to update the Board on Consumer Duty outcomes in December, using the July annual report plus what has happened since.",
+  "goal": "Combine the annual board report, fair value assessment, complaints data and the pre-authorisation recovery plan into a two-page update with figures from the data.",
+  "task_steps": [
+   "Summarise the July Consumer Duty board report.",
+   "Find what has changed since: complaints, pre-authorisation delays, Kensal Park exit, tenure pricing cap.",
+   "Pull figures from facts and data.",
+   "Draft the update with sources."
+  ],
+  "sample_prompts": [
+   "Summarise the Consumer Duty annual board report: conclusion, issues and actions.",
+   "What has happened since July that affects Consumer Duty outcomes? Use the risk committee minutes, recovery plan and product governance pack.",
+   "Draft a two-page Board update with figures and sources."
+  ],
+  "success_criteria": [
+   "Uses {{fact:complaints_8wk_12m}} for complaints and the October same-day figure for pre-authorisation.",
+   "Mentions the tenure pricing cap, Kensal Park continuity of care and the added outcome measure.",
+   "Every figure is sourced."
+  ],
+  "data_sources": [
+   "rsk-consumer-duty-board-report",
+   "rsk-risk-committee-minutes-oct",
+   "uw-fair-value-assessment-2026",
+   "clm-preauth-recovery-plan",
+   "complaints_monthly"
+  ],
+  "fact_ids": [
+   "complaints_8wk_12m",
+   "clm_same_day_oct",
+   "uw_fva_actions"
+  ],
+  "trainer_notes": "Cross-site exercise: learners need access to risk, claims and underwriting sites."
+ }
+]

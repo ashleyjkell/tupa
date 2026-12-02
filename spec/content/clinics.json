@@ -1,0 +1,1456 @@
+[
+ {
+  "id": "cln-ops-manual",
+  "type": "docx",
+  "title": "Health Clinics Operations Manual",
+  "site": "clinics",
+  "library": "Clinic Operations",
+  "category": "Manual",
+  "author": "P006",
+  "owner": "P006",
+  "created": "2024-09-02",
+  "modified": "2026-05-18",
+  "version": "4.2",
+  "approved_by": "P006",
+  "review_date": "2027-05-31",
+  "summary": "How Tupa health clinics and the diagnostic centre run day to day: opening, bookings in ClinicOne, corporate and insured patients, identity checks, chaperones, results, cash handling and closing.",
+  "tags": [
+   "operations",
+   "clinics",
+   "ClinicOne",
+   "procedures"
+  ],
+  "blocks": [
+   {
+    "h1": "1. Our clinics"
+   },
+   {
+    "p": "Tupa Clinics & Diagnostics runs {{fact:cln_sites}} sites: eleven city-centre health clinics and the Tupa Diagnostic Centre Manchester. Clinics provide health assessments, private GP appointments, physiotherapy, mental health therapy and on-site diagnostics; the diagnostic centre provides MRI, CT, ultrasound and X-ray for clinics, insurers and NHS outsourcing."
+   },
+   {
+    "table": {
+     "sql": "SELECT site_name AS Site, town AS Town, manager AS Manager, regulator AS Regulator, headcount AS Staff FROM sites WHERE business IN ('Health clinic','Diagnostic centre') ORDER BY site_id",
+     "caption": "Sites and registered managers"
+    }
+   },
+   {
+    "h1": "2. Opening the clinic"
+   },
+   {
+    "numbered": [
+     "First in by 07:30; disarm the alarm and check the overnight message log.",
+     "Check the resuscitation trolley and AED (daily check sheet).",
+     "Fridge temperatures recorded (2-8°C); escalate any excursion to the clinic manager.",
+     "Open the ClinicOne day list; confirm clinicians on the rota and locum logins.",
+     "Open the **results fail-safe log** for the day (see Abnormal Results Procedure v2)."
+    ]
+   },
+   {
+    "h1": "3. Bookings and payers"
+   },
+   {
+    "table": {
+     "columns": [
+      "Payer",
+      "Check before the appointment",
+      "Billing"
+     ],
+     "rows": [
+      [
+       "Self-pay",
+       "Price quoted and accepted",
+       "Card at booking or on the day"
+      ],
+      [
+       "Corporate contract (health assessments)",
+       "Employee on the client's eligibility file",
+       "Monthly invoice to the employer"
+      ],
+      [
+       "Insured (any insurer, including Tupa Insurance)",
+       "Authorisation number obtained and recorded in ClinicOne",
+       "Direct to the insurer; patient pays any excess or shortfall"
+      ]
+     ]
+    }
+   },
+   {
+    "callout": "No authorisation number, no insured booking. Billing complaints in 2026 were mostly scans charged to patients when the insurer had authorised them, or invoices sent to the wrong employer account.",
+    "title": "Billing"
+   },
+   {
+    "h1": "4. On the day"
+   },
+   {
+    "bullets": [
+     "Two-identifier check (name and date of birth) at check-in and again before any scan or procedure",
+     "Offer a chaperone for intimate examinations and record the offer",
+     "Interpreter booked in advance where needed",
+     "Running more than 20 minutes late: tell waiting patients and offer to rebook"
+    ]
+   },
+   {
+    "h1": "5. Results"
+   },
+   {
+    "p": "Every result is reviewed by a clinician within 48 hours of arrival and actioned according to the Abnormal Results Procedure. The clinic manager (or named deputy) completes the daily fail-safe log."
+   },
+   {
+    "h1": "6. Did not attend (DNA)"
+   },
+   {
+    "p": "Text reminders go 48 and 24 hours before. Self-pay DNAs are charged in line with the terms; corporate DNAs are reported to the client monthly. The average DNA rate in November 2026 was {{fact:cln_nov_dna_avg}}; Manchester was highest at {{fact:cln_manchester_dna_nov}}."
+   },
+   {
+    "h1": "7. Closing"
+   },
+   {
+    "numbered": [
+     "All results in the inbox reviewed or handed over to the on-call GP.",
+     "Cash and card reconciliation.",
+     "Fail-safe log signed.",
+     "Secure all records; lock the clinic; set the alarm."
+    ]
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "cln-health-assessment-protocol",
+  "type": "docx",
+  "title": "Health Assessment Clinical Protocol",
+  "site": "clinics",
+  "library": "Clinical Protocols",
+  "category": "Protocol",
+  "author": "P030",
+  "owner": "P030",
+  "created": "2025-01-06",
+  "modified": "2026-03-02",
+  "version": "3.1",
+  "approved_by": "P007",
+  "review_date": "2027-03-31",
+  "summary": "What is included in each Tupa health assessment level, the tests and thresholds that trigger follow-up, and how findings are reported and referred, with NICE references.",
+  "tags": [
+   "health assessment",
+   "NICE",
+   "PSA",
+   "cholesterol",
+   "protocol"
+  ],
+  "blocks": [
+   {
+    "h1": "1. Scope"
+   },
+   {
+    "p": "This protocol applies to every health assessment carried out by a Tupa health adviser, nurse or doctor. It is not a substitute for clinical judgement. Thresholds below define when a result must be reviewed by a doctor and followed up; they are not diagnostic criteria."
+   },
+   {
+    "h1": "2. Assessment levels"
+   },
+   {
+    "table": {
+     "columns": [
+      "Level",
+      "Duration",
+      "Includes"
+     ],
+     "rows": [
+      [
+       "Essential",
+       "45 min",
+       "Height, weight, BMI, waist, blood pressure, finger-prick cholesterol and glucose, lifestyle review"
+      ],
+      [
+       "Advanced",
+       "90 min",
+       "Essential plus full blood count, lipid profile, HbA1c, liver and kidney function, ECG, lung function, doctor consultation"
+      ],
+      [
+       "Complete",
+       "2.5 hours",
+       "Advanced plus age- and sex-specific tests (e.g. PSA after shared decision-making for men 50+, cervical screening status, bowel screening status), exercise ECG where indicated, extended doctor consultation"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "3. Results needing doctor review"
+   },
+   {
+    "table": {
+     "columns": [
+      "Test",
+      "Review trigger",
+      "Reference"
+     ],
+     "rows": [
+      [
+       "Blood pressure",
+       "Clinic BP 140/90 or above: offer ambulatory or home monitoring; 180/120 or above: same-day doctor review",
+       "NICE NG136"
+      ],
+      [
+       "Cardiovascular risk",
+       "QRISK3 10% or more: discuss and document lipid management options; advise GP follow-up",
+       "NICE NG238"
+      ],
+      [
+       "HbA1c",
+       "42-47 mmol/mol: non-diabetic hyperglycaemia advice; 48 or above: repeat test and GP referral",
+       "NICE NG28 / PH38"
+      ],
+      [
+       "PSA",
+       "Above the age-specific threshold in the ClinicOne reference table: doctor review within 48 hours and urgent GP letter recommending suspected cancer pathway assessment",
+       "NICE NG12"
+      ],
+      [
+       "Liver function",
+       "ALT above 3x upper limit: doctor review within 48 hours",
+       "Local guidance"
+      ],
+      [
+       "ECG",
+       "Any abnormality flagged by the machine or the reviewing doctor",
+       "Local guidance"
+      ]
+     ]
+    }
+   },
+   {
+    "callout": "Never give a patient their PSA result without a doctor's interpretation, and never leave an abnormal result to be 'picked up at the next assessment'. See the Abnormal Results Procedure.",
+    "title": "PSA"
+   },
+   {
+    "h1": "4. Reporting"
+   },
+   {
+    "p": "The written report is issued within 10 working days of the appointment, in plain English, with each result shown against the reference range, what it means and what to do next. Results requiring action are phoned through first. Complaints in 2026 included reports that did not explain a cholesterol result; reviewers must use the explanation library in ClinicOne."
+   },
+   {
+    "h1": "5. Referral and the patient's GP"
+   },
+   {
+    "p": "With the patient's consent, a copy of the report is sent to their NHS GP. Where an urgent referral is recommended and the patient refuses consent to share, the doctor documents the discussion and the risks explained."
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "cln-abnormal-results-v1",
+  "type": "docx",
+  "title": "Abnormal Results Management Procedure",
+  "site": "clinics",
+  "library": "Clinical Protocols",
+  "category": "Procedure",
+  "author": "P030",
+  "owner": "P030",
+  "created": "2024-02-14",
+  "modified": "2024-02-14",
+  "version": "1.0",
+  "approved_by": "P007",
+  "review_date": "2025-02-28",
+  "summary": "Version 1 (February 2024): how clinics handle abnormal test results from health assessments and GP appointments.",
+  "tags": [
+   "abnormal results",
+   "procedure",
+   "v1"
+  ],
+  "blocks": [
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "To make sure abnormal results from health assessments and GP consultations are reviewed and acted on."
+   },
+   {
+    "h1": "2. Procedure"
+   },
+   {
+    "numbered": [
+     "Results arrive electronically in the requesting clinician's ClinicOne inbox.",
+     "The requesting clinician reviews results when they are next in clinic.",
+     "Abnormal results are discussed with the patient by phone and a letter is sent.",
+     "Urgent results (as defined by the laboratory) are phoned to the clinic and passed to any available doctor.",
+     "The clinician records the action taken in ClinicOne."
+    ]
+   },
+   {
+    "h1": "3. Absence"
+   },
+   {
+    "p": "If the requesting clinician is on leave, the clinic manager should ask another clinician to look at their inbox."
+   },
+   {
+    "h1": "4. Audit"
+   },
+   {
+    "p": "The Clinical Lead audits a sample of results annually."
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "cln-abnormal-results-v2",
+  "type": "docx",
+  "title": "Abnormal Results Management Procedure",
+  "site": "clinics",
+  "library": "Clinical Protocols",
+  "category": "Procedure",
+  "author": "P030",
+  "owner": "P030",
+  "created": "2025-06-30",
+  "modified": "2025-06-30",
+  "version": "2.0",
+  "approved_by": "P007",
+  "review_date": "2026-12-31",
+  "summary": "Version 2 (30/06/2025), after INC-7027 and INC-7065: every result reviewed within 48 hours, a daily fail-safe log, named deputy cover, escalation and monthly audit.",
+  "tags": [
+   "abnormal results",
+   "procedure",
+   "v2",
+   "fail-safe",
+   "PSA",
+   "INC-7027",
+   "INC-7065"
+  ],
+  "version_history": [
+   {
+    "version": "1.0",
+    "date": "2024-02-14",
+    "by": "P030",
+    "change": "First issue"
+   },
+   {
+    "version": "2.0",
+    "date": "2025-06-30",
+    "by": "P030",
+    "change": "Rewritten after INC-7027 (Glasgow) and INC-7065 (Diagnostic Centre Manchester): 48-hour review, daily fail-safe log, named deputy, escalation, monthly audit"
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Why this procedure changed"
+   },
+   {
+    "p": "In early 2025 two patients' raised PSA results from health assessments were not followed up for 19 days (INC-7027, Tupa Health Clinic Glasgow, January 2025; INC-7065, Tupa Diagnostic Centre Manchester, April 2025). Both were graded severe harm. In each case the result sat in the inbox of a clinician who was not in clinic, and nobody else was checking. Version 1 relied on the requesting clinician 'when next in clinic'. That is no longer acceptable."
+   },
+   {
+    "h1": "2. The rules"
+   },
+   {
+    "numbered": [
+     "**Every result is reviewed by a clinician within 48 hours** of arriving in ClinicOne, whether or not the requesting clinician is in clinic.",
+     "Each clinic keeps a **daily fail-safe log**: at 16:00 the clinic manager (or named deputy) runs the ClinicOne 'Unreviewed results' report and records every result older than 24 hours with the action taken.",
+     "Each clinic names a **deputy** for the fail-safe log, recorded on the rota. The log must be completed every working day, including during manager leave or vacancy.",
+     "Results older than 48 hours without review are **escalated** the same day to the on-site doctor, or the Clinical Lead if there is none.",
+     "Abnormal results are phoned to the patient by a clinician, followed by a letter, and a GP letter sent with consent. Results meeting the NICE NG12 criteria for suspected cancer are phoned the same day.",
+     "If a patient cannot be reached after three attempts on different days, send a recorded letter and tell their GP (with consent) or document the safeguarding-netting decision."
+    ]
+   },
+   {
+    "h1": "3. Responsibilities"
+   },
+   {
+    "table": {
+     "columns": [
+      "Role",
+      "Responsibility"
+     ],
+     "rows": [
+      [
+       "Requesting clinician",
+       "Owns the result; reviews within 48h when on duty"
+      ],
+      [
+       "Duty doctor",
+       "Reviews results of absent clinicians"
+      ],
+      [
+       "Clinic manager / named deputy",
+       "Daily fail-safe log at 16:00; escalation"
+      ],
+      [
+       "Clinical Lead, Health Clinics",
+       "Monthly audit of logs; quarterly report to the Quality & Safety Committee"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "4. Audit"
+   },
+   {
+    "p": "The Clinical Lead audits every clinic's fail-safe log monthly (days completed, results over 48 hours, escalations). Results go to the Clinics Clinical Governance Group and the Quality & Safety Committee."
+   },
+   {
+    "h1": "5. Incidents"
+   },
+   {
+    "p": "Any result not reviewed within 48 hours is reported in SafeTrack as 'Abnormal result not followed up', even if no harm occurred. Since December 2024 there have been {{fact:cg_abnormal_results_incidents}} such incidents."
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "cln-performance-pack",
+  "type": "xlsx",
+  "title": "Clinics & Diagnostics performance pack - November 2026",
+  "site": "clinics",
+  "library": "Performance",
+  "category": "Report",
+  "author": "P031",
+  "owner": "P006",
+  "created": "2026-11-30",
+  "modified": "2026-11-30",
+  "version": "11.0",
+  "classification": "Confidential",
+  "summary": "Monthly activity, DNA, NPS and revenue by site for October and November 2026, 2026 trend and clinician vacancies, from ClinicOne.",
+  "tags": [
+   "performance",
+   "activity",
+   "revenue",
+   "NPS",
+   "DNA"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Source: ClinicOne month-end activity (clinic_activity). Compiled by Natalie Ford for Marcus Bell.",
+     "DNA = did not attend. NPS = patient net promoter score. Corporate % = share of revenue from corporate contracts."
+    ]
+   },
+   {
+    "name": "Oct-Nov by site",
+    "sql": "SELECT site_name AS Site, substr(month,1,7) AS Month, health_assessments AS 'Health assessments', gp_appointments AS 'GP appts', physio_sessions AS Physio, mental_health_sessions AS 'Mental health', diagnostic_scans AS Scans, dna_rate_pct AS 'DNA %', nps AS NPS, revenue_gbp AS Revenue, corporate_revenue_pct AS 'Corporate %', clinician_vacancy_fte AS 'Vacancy FTE' FROM clinic_activity WHERE month IN ('2026-10-01','2026-11-01') ORDER BY site_id, month",
+    "format": {
+     "Revenue": "gbp"
+    }
+   },
+   {
+    "name": "2026 trend",
+    "sql": "SELECT substr(month,1,7) AS Month, SUM(health_assessments) AS 'Health assessments', SUM(gp_appointments) AS 'GP appts', SUM(physio_sessions) AS Physio, SUM(diagnostic_scans) AS Scans, ROUND(SUM(revenue_gbp)) AS Revenue FROM clinic_activity WHERE month >= '2026-01-01' GROUP BY month ORDER BY month",
+    "format": {
+     "Revenue": "gbp"
+    },
+    "chart": {
+     "type": "line",
+     "cat_col": "Month",
+     "val_cols": [
+      "Health assessments",
+      "GP appts",
+      "Physio"
+     ],
+     "title": "Activity 2026"
+    }
+   },
+   {
+    "name": "Nov ranking",
+    "sql": "SELECT site_name AS Site, revenue_gbp AS Revenue, dna_rate_pct AS 'DNA %', nps AS NPS FROM clinic_activity WHERE month='2026-11-01' ORDER BY revenue_gbp DESC",
+    "format": {
+     "Revenue": "gbp"
+    },
+    "chart": {
+     "type": "bar",
+     "cat_col": "Site",
+     "val_cols": [
+      "Revenue"
+     ],
+     "title": "November revenue by site"
+    }
+   }
+  ],
+  "status": "Approved"
+ },
+ {
+  "id": "cln-diagnostics-strategy",
+  "type": "pptx",
+  "title": "Diagnostics Strategy 2027-2029",
+  "site": "clinics",
+  "library": "Diagnostics",
+  "category": "Strategy",
+  "author": "P006",
+  "owner": "P006",
+  "created": "2026-09-14",
+  "modified": "2026-10-02",
+  "version": "1.0",
+  "approved_by": "P001",
+  "classification": "Confidential",
+  "summary": "Strategy to grow the Tupa Diagnostic Centre Manchester and on-site diagnostics: demand from Tupa Insurance members, NHS outsourcing, a second centre and community MSK imaging.",
+  "tags": [
+   "diagnostics",
+   "strategy",
+   "MRI",
+   "CT",
+   "Manchester"
+  ],
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Diagnostics Strategy 2027-2029",
+    "subtitle": "Board strategy day",
+    "meta": "Marcus Bell, MD Tupa Clinics & Diagnostics"
+   },
+   {
+    "layout": "kpis",
+    "title": "Where we are",
+    "kpis": [
+     {
+      "value": "{{fact:cln_dx_scans_nov}}",
+      "label": "Scans at the diagnostic centre in November"
+     },
+     {
+      "value": "{{sql:SELECT corporate_revenue_pct FROM clinic_activity WHERE site_id='DX01' AND month='2026-11-01'|pct}}",
+      "label": "Revenue from corporate and insurer contracts"
+     },
+     {
+      "value": "{{sql:SELECT SUM(diagnostic_scans) FROM clinic_activity WHERE month LIKE '2026%'|int}}",
+      "label": "Scans across all sites, 2026 to date"
+     }
+    ]
+   },
+   {
+    "layout": "chart",
+    "title": "Scans per month, all sites",
+    "chart": {
+     "type": "line",
+     "sql": "SELECT substr(month,1,7) AS Month, SUM(diagnostic_scans) AS Scans FROM clinic_activity GROUP BY month ORDER BY month"
+    }
+   },
+   {
+    "layout": "bullets",
+    "title": "Why diagnostics",
+    "bullets": [
+     "Insurance members wait less and claims cost less when we scan in our own centres",
+     "Diagnostics are the bottleneck in most MSK and cancer pathways",
+     "NHS outsourcing demand remains high in the North West",
+     "Scanning has the highest margin of any clinic service"
+    ]
+   },
+   {
+    "layout": "steps",
+    "title": "Plan",
+    "steps": [
+     {
+      "label": "2027",
+      "text": "Second MRI scanner in Manchester; 7-day opening"
+     },
+     {
+      "label": "2027",
+      "text": "Community MSK ultrasound in London City and Leeds"
+     },
+     {
+      "label": "2028",
+      "text": "Second diagnostic centre (Leeds) subject to business case"
+     },
+     {
+      "label": "2029",
+      "text": "AI-assisted reporting for plain film, with radiologist oversight"
+     }
+    ]
+   },
+   {
+    "layout": "bullets",
+    "title": "Risks",
+    "bullets": [
+     "Radiographer recruitment",
+     "Reporting turnaround from the teleradiology partner",
+     "IR(ME)R compliance as volume grows",
+     "Results fail-safe must scale with volume"
+    ],
+    "notes": "Link to the abnormal results incidents - the board will ask."
+   }
+  ],
+  "status": "Approved"
+ },
+ {
+  "id": "cln-irmer-procedures",
+  "type": "docx",
+  "title": "IR(ME)R Employer's Procedures - Clinics and Diagnostic Centre",
+  "site": "clinics",
+  "library": "Diagnostics",
+  "category": "Procedure",
+  "author": "P030",
+  "owner": "P030",
+  "created": "2026-10-05",
+  "modified": "2026-11-17",
+  "version": "3.0 draft",
+  "status": "Draft",
+  "classification": "Internal",
+  "review_date": "2026-12-31",
+  "summary": "DRAFT v3.0 of the employer's written procedures under the Ionising Radiation (Medical Exposure) Regulations 2017 for X-ray and CT: entitlement, patient ID, justification, pregnancy enquiries, dose recording and incidents. Contains review comments.",
+  "tags": [
+   "IR(ME)R",
+   "radiation",
+   "X-ray",
+   "CT",
+   "draft"
+  ],
+  "blocks": [
+   {
+    "callout": "DRAFT v3.0 for review by the Radiation Protection Adviser and the Medical Physics Expert. Version 2.1 remains in force until this is approved.",
+    "title": "Draft"
+   },
+   {
+    "h1": "Procedure 1: Patient identification"
+   },
+   {
+    "p": "Before every exposure the operator confirms the patient's full name, date of birth and first line of address, and checks them against the referral and ClinicOne. Where the patient cannot confirm, a carer or wristband is used. Mismatches stop the exposure.",
+    "comment": {
+     "by": "P031",
+     "text": "We don't collect address at the diagnostic centre check-in for insurer referrals - can it be name, DOB and the ClinicOne ID instead? Three-point ID with address will slow the list down."
+    }
+   },
+   {
+    "h1": "Procedure 2: Pregnancy enquiries"
+   },
+   {
+    "p": "Individuals of childbearing potential aged 12 to 55 are asked about pregnancy before any exposure where the primary beam irradiates the area between the diaphragm and the knees. The answer is recorded. If pregnancy cannot be excluded, the practitioner decides whether to proceed."
+   },
+   {
+    "h1": "Procedure 3: Entitlement"
+   },
+   {
+    "p": "Referrers, practitioners and operators are entitled in writing by the Clinical Lead on behalf of the employer, with their scope of practice. The entitlement register is reviewed every 12 months.",
+    "comment": {
+     "by": "P007",
+     "text": "Please name the employer correctly as Tupa Healthcare Group Ltd and say who signs entitlements when the Clinical Lead is absent."
+    }
+   },
+   {
+    "h1": "Procedure 4: Justification and authorisation"
+   },
+   {
+    "p": "Every exposure is justified by an IR(ME)R practitioner, or authorised by an operator using written guidelines issued by the practitioner. Justification is recorded in ClinicOne."
+   },
+   {
+    "h1": "Procedure 5: Dose recording and diagnostic reference levels"
+   },
+   {
+    "p": "Exposure factors and dose (DAP or DLP) are recorded for every examination. Local DRLs are reviewed annually against national DRLs by the Medical Physics Expert."
+   },
+   {
+    "h1": "Procedure 6: Accidental or unintended exposures"
+   },
+   {
+    "p": "Any exposure much greater than intended, or to the wrong patient, is reported in SafeTrack immediately, investigated, and notified to CQC where it meets the 'significant accidental or unintended exposure' criteria.",
+    "comment": {
+     "by": "P030",
+     "text": "Need to add the CQC notification thresholds table from the guidance as an appendix rather than paraphrasing - I'll ask the RPA."
+    }
+   }
+  ]
+ },
+ {
+  "id": "cln-health-day-pack",
+  "type": "pptx",
+  "title": "Corporate Health Days - client offer",
+  "site": "clinics",
+  "library": "Corporate Health Days",
+  "category": "Proposal",
+  "author": "P031",
+  "owner": "P031",
+  "created": "2026-08-11",
+  "modified": "2026-09-30",
+  "version": "2.0",
+  "summary": "Offer for corporate clients: on-site health days with mini health checks, flu vaccination, MSK screening and mental health talks, with prices and logistics.",
+  "tags": [
+   "corporate health days",
+   "offer",
+   "employers"
+  ],
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Tupa Corporate Health Days",
+    "subtitle": "Bringing health checks to your workplace",
+    "meta": "Tupa Clinics & Diagnostics"
+   },
+   {
+    "layout": "bullets",
+    "title": "What's included",
+    "bullets": [
+     "20-minute mini health checks: BP, cholesterol, glucose, BMI",
+     "Flu vaccinations (seasonal)",
+     "MSK screening and desk-setup advice from a physiotherapist",
+     "Lunchtime talks: sleep, menopause, stress",
+     "Confidential results for each employee; anonymised summary for the employer"
+    ]
+   },
+   {
+    "layout": "table",
+    "title": "Prices (per day, ex VAT)",
+    "table": {
+     "columns": [
+      "Package",
+      "Capacity",
+      "Price"
+     ],
+     "rows": [
+      [
+       "Essentials (2 nurses)",
+       "40 checks",
+       "£2,400"
+      ],
+      [
+       "Plus (2 nurses + physio)",
+       "40 checks + 16 MSK",
+       "£3,350"
+      ],
+      [
+       "Flu clinic (per vaccine)",
+       "Up to 120",
+       "£18"
+      ],
+      [
+       "Talk (45 min)",
+       "-",
+       "£450"
+      ]
+     ]
+    }
+   },
+   {
+    "layout": "bullets",
+    "title": "Your employees' data",
+    "bullets": [
+     "Results go to the employee only",
+     "Employers receive an anonymised summary (groups of 10 or more)",
+     "We never share individual results with HR"
+    ],
+    "notes": "Clients sometimes ask for named results - always refuse and offer the anonymised summary."
+   },
+   {
+    "layout": "steps",
+    "title": "How it works",
+    "steps": [
+     {
+      "label": "6 weeks before",
+      "text": "Room and dates agreed"
+     },
+     {
+      "label": "4 weeks",
+      "text": "Booking link sent to staff"
+     },
+     {
+      "label": "On the day",
+      "text": "Team arrives 1 hour early"
+     },
+     {
+      "label": "2 weeks after",
+      "text": "Anonymised summary report"
+     }
+    ]
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "cln-health-day-schedule",
+  "type": "xlsx",
+  "title": "Corporate health day schedule Q4 2026 - Q1 2027",
+  "site": "clinics",
+  "library": "Corporate Health Days",
+  "category": "Schedule",
+  "author": "P031",
+  "owner": "P031",
+  "created": "2026-09-02",
+  "modified": "2026-11-27",
+  "version": "7.0",
+  "summary": "Booked and provisional corporate health days with client, site, package, staff and status.",
+  "tags": [
+   "corporate health days",
+   "schedule",
+   "bookings"
+  ],
+  "sheets": [
+   {
+    "name": "Schedule",
+    "columns": [
+     "Date",
+     "Client",
+     "Location",
+     "Package",
+     "Checks booked",
+     "Lead clinician",
+     "Clinic",
+     "Status"
+    ],
+    "rows": [
+     [
+      "06/10/2026",
+      "Calderbrook Engineering Ltd",
+      "Huddersfield",
+      "Plus",
+      38,
+      "Nurse - Leeds",
+      "Leeds",
+      "Delivered"
+     ],
+     [
+      "13/10/2026",
+      "Quayside Engineering Ltd",
+      "Salford",
+      "Essentials",
+      40,
+      "Nurse - Manchester",
+      "Manchester",
+      "Delivered"
+     ],
+     [
+      "20/10/2026",
+      "Harbourline Bank plc",
+      "London EC2",
+      "Plus + flu",
+      40,
+      "Nurse - London City",
+      "London City",
+      "Delivered"
+     ],
+     [
+      "27/10/2026",
+      "Northlight Rail",
+      "Manchester",
+      "Essentials",
+      36,
+      "Natalie Ford (cover)",
+      "Manchester",
+      "Delivered - started 50 min late"
+     ],
+     [
+      "03/11/2026",
+      "Ashby Foods Ltd",
+      "Bristol",
+      "Flu clinic",
+      112,
+      "Nurse - Bristol",
+      "Bristol",
+      "Delivered"
+     ],
+     [
+      "10/11/2026",
+      "Lindale Retail Group",
+      "Birmingham",
+      "Plus",
+      40,
+      "Nurse - Birmingham",
+      "Birmingham",
+      "Delivered"
+     ],
+     [
+      "24/11/2026",
+      "Kestrelway Logistics",
+      "Leeds",
+      "Essentials",
+      22,
+      "Nurse - Leeds",
+      "Leeds",
+      "Delivered - low uptake"
+     ],
+     [
+      "08/12/2026",
+      "Harbourline Bank plc",
+      "Canary Wharf",
+      "Essentials",
+      40,
+      "Nurse - Canary Wharf",
+      "Canary Wharf",
+      "Booked"
+     ],
+     [
+      "15/12/2026",
+      "Calderbrook Engineering Ltd",
+      "Huddersfield",
+      "Flu clinic",
+      60,
+      "Nurse - Leeds",
+      "Leeds",
+      "Booked"
+     ],
+     [
+      "19/01/2027",
+      "Quayside Engineering Ltd",
+      "Salford",
+      "Plus",
+      0,
+      "TBC",
+      "Manchester",
+      "Provisional"
+     ],
+     [
+      "02/02/2027",
+      "Lindale Retail Group",
+      "Solihull",
+      "Essentials",
+      0,
+      "TBC",
+      "Birmingham",
+      "Provisional"
+     ]
+    ]
+   },
+   {
+    "name": "Notes",
+    "text": [
+     "Mileage and taxis for health days: book in advance; taxis only if justified (see expenses policy).",
+     "27/10 Northlight Rail: lead nurse sick; Natalie covered and arrived late (taxi claimed)."
+    ]
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "cln-scan-patient-feedback",
+  "type": "scan",
+  "title": "Patient feedback card - Manchester clinic",
+  "site": "clinics",
+  "library": "Clinic Operations",
+  "category": "Feedback",
+  "author": "P031",
+  "owner": "P031",
+  "created": "2026-11-09",
+  "modified": "2026-11-09",
+  "format": "jpg",
+  "quality": "poor",
+  "folder": "Feedback/Manchester",
+  "summary": "Scanned handwritten patient feedback card from Tupa Health Clinic Manchester: praise for the physio, complaint about a GP appointment cancelled twice.",
+  "tags": [
+   "scan",
+   "feedback",
+   "Manchester",
+   "handwritten"
+  ],
+  "letterhead": true,
+  "show_title": true,
+  "blocks": [
+   {
+    "h2": "Tell us how we did"
+   },
+   {
+    "checks": [
+     [
+      "Very satisfied",
+      false
+     ],
+     [
+      "Satisfied",
+      true
+     ],
+     [
+      "Dissatisfied",
+      false
+     ]
+    ]
+   },
+   {
+    "form": [
+     [
+      "Clinic",
+      "Manchester"
+     ],
+     [
+      "Date of visit",
+      "05/11/2026"
+     ],
+     [
+      "Service",
+      "Physio + GP"
+     ]
+    ],
+    "ink": "blue"
+   },
+   {
+    "hand": "Physio (Sam) was brilliant - back pain much better after 3 sessions.",
+    "ink": "blue"
+   },
+   {
+    "hand": "BUT my GP appt was cancelled on the day TWICE. Nobody rang back. Not good enough when you're paying.",
+    "ink": "blue"
+   },
+   {
+    "hand": "Can contact me: yes",
+    "ink": "blue"
+   },
+   {
+    "hand": "Logged as CMP? check w/ NF",
+    "ink": "red"
+   }
+  ],
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "cln-page-msk-service",
+  "type": "page",
+  "site": "clinics",
+  "news": true,
+  "title": "New MSK service at our clinics",
+  "author": "P006",
+  "created": "2026-11-16",
+  "summary": "From January, patients with back, neck and joint pain can see a physiotherapist within 48 hours at six of our clinics, with same-week ultrasound if needed.",
+  "blocks": [
+   {
+    "p": "Musculoskeletal (MSK) problems are the most common reason people visit our clinics and one of the biggest drivers of insurance claims. From **11/01/2027**, six clinics will offer a new 'MSK fast track':"
+   },
+   {
+    "bullets": [
+     "Physiotherapy assessment within 48 hours, in person or by video",
+     "Same-week MSK ultrasound at London City and Leeds, and at the Manchester diagnostic centre",
+     "Direct referral to a consultant where needed, without a GP visit",
+     "Exercise plans in the MyTupa app"
+    ]
+   },
+   {
+    "h2": "Which clinics"
+   },
+   {
+    "p": "London City, Canary Wharf, Manchester, Leeds, Birmingham and Bristol. Others follow in spring."
+   },
+   {
+    "h2": "Why now"
+   },
+   {
+    "p": "Physio demand is strong: our clinics delivered {{sql:SELECT SUM(physio_sessions) FROM clinic_activity WHERE month LIKE '2026%'|int}} physio sessions so far in 2026. Several corporate clients, including logistics and engineering firms with shift workers, have asked for a physio-first pathway."
+   },
+   {
+    "quote": "Getting someone moving in the first week makes the biggest difference to how quickly they recover.",
+    "by": "Dr Joseph Mensah, Clinical Lead"
+   },
+   {
+    "p": "Questions? Speak to your clinic manager or email the clinics leadership team."
+   }
+  ]
+ },
+ {
+  "id": "cln-page-failsafe-checklist",
+  "type": "page",
+  "site": "clinics",
+  "news": false,
+  "title": "Results fail-safe: the daily checklist",
+  "author": "P030",
+  "created": "2026-11-20",
+  "summary": "A one-page reminder of the 16:00 fail-safe log routine, who covers it, and what to do with a result older than 48 hours.",
+  "blocks": [
+   {
+    "p": "The fail-safe log exists because, twice in 2025 and again in August 2026, a raised PSA result was not followed up for 19 days. Every clinic must complete it every working day, including when the manager is away."
+   },
+   {
+    "h2": "At 16:00 every working day"
+   },
+   {
+    "numbered": [
+     "Open ClinicOne > Reports > **Unreviewed results**.",
+     "For every result older than 24 hours, record it in the log with the clinician it is waiting for.",
+     "Any result older than **48 hours**: hand it to the on-site doctor now, or phone the Clinical Lead.",
+     "Sign and date the log."
+    ]
+   },
+   {
+    "h2": "Who does it"
+   },
+   {
+    "p": "The clinic manager, or the **named deputy** on the rota. Every clinic must have a deputy recorded by 15/12/2026."
+   },
+   {
+    "h2": "Monthly audit"
+   },
+   {
+    "p": "Dr Joseph Mensah audits the logs monthly. The October audit found three clinics not completing it every day; the December audit will check again."
+   }
+  ]
+ },
+ {
+  "id": "cln-utilisation-whiteboard",
+  "type": "image",
+  "title": "Whiteboard - clinic utilisation review",
+  "site": "clinics",
+  "library": "Performance",
+  "category": "Whiteboard",
+  "author": "P031",
+  "owner": "P031",
+  "created": "2026-11-18",
+  "modified": "2026-11-18",
+  "kind": "whiteboard",
+  "folder": "Huddles",
+  "summary": "Photo of the managers' whiteboard from the November utilisation review: GP slot use, DNA problems in Manchester and actions.",
+  "tags": [
+   "whiteboard",
+   "utilisation",
+   "DNA"
+  ],
+  "heading": "Clinic utilisation review 18/11",
+  "columns": [
+   {
+    "heading": "Problems",
+    "items": [
+     "!Manchester DNA ~11%",
+     "GP cancellations on the day (locum gaps)",
+     "Physio full - 9 day wait",
+     "Health assessments down since summer"
+    ]
+   },
+   {
+    "heading": "Ideas",
+    "items": [
+     "Text + call reminder for corporate HAs",
+     "~Overbook GP slots",
+     "Physio video slots evenings",
+     "Release unused corporate slots at 48h"
+    ]
+   },
+   {
+    "heading": "Actions",
+    "items": [
+     "NF - Manchester reminder pilot (Dec)",
+     "JM - locum cover rota",
+     "MB - talk to Quayside re uptake"
+    ]
+   }
+  ],
+  "footer": "Review again 16/12 - NF",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "cln-gp-price-list",
+  "type": "docx",
+  "title": "Private GP and Clinic Price List 2026",
+  "site": "clinics",
+  "library": "Clinic Operations",
+  "category": "Price list",
+  "author": "P006",
+  "owner": "P006",
+  "created": "2026-01-05",
+  "modified": "2026-04-01",
+  "version": "2026.2",
+  "approved_by": "P002",
+  "classification": "Public",
+  "summary": "Self-pay prices from 01/04/2026 for private GP appointments, health assessments, physiotherapy, mental health, diagnostics and vaccinations at Tupa health clinics.",
+  "tags": [
+   "price list",
+   "GP",
+   "fees",
+   "self-pay"
+  ],
+  "blocks": [
+   {
+    "p": "Prices apply to self-paying patients at all Tupa health clinics from 01/04/2026. Corporate and insured patients are billed under their contract or policy. All prices include VAT where applicable."
+   },
+   {
+    "h1": "Private GP"
+   },
+   {
+    "table": {
+     "columns": [
+      "Service",
+      "Price"
+     ],
+     "rows": [
+      [
+       "GP appointment - 15 minutes (in clinic or video)",
+       "£89"
+      ],
+      [
+       "GP appointment - 30 minutes",
+       "£159"
+      ],
+      [
+       "Same-day / urgent GP appointment (15 minutes)",
+       "£109"
+      ],
+      [
+       "Repeat prescription (existing patient)",
+       "£25"
+      ],
+      [
+       "Private referral letter",
+       "£40"
+      ],
+      [
+       "Fit note (sick note)",
+       "£25"
+      ],
+      [
+       "Blood test - phlebotomy fee (lab fees extra)",
+       "£35"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "Health assessments"
+   },
+   {
+    "table": {
+     "columns": [
+      "Assessment",
+      "Price"
+     ],
+     "rows": [
+      [
+       "Essential (45 minutes)",
+       "£249"
+      ],
+      [
+       "Advanced (90 minutes)",
+       "£549"
+      ],
+      [
+       "Complete (2.5 hours)",
+       "£899"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "Therapies"
+   },
+   {
+    "table": {
+     "columns": [
+      "Service",
+      "Price"
+     ],
+     "rows": [
+      [
+       "Physiotherapy initial assessment",
+       "£85"
+      ],
+      [
+       "Physiotherapy follow-up",
+       "£70"
+      ],
+      [
+       "Counselling / CBT session (50 minutes)",
+       "£110"
+      ],
+      [
+       "Psychiatrist consultation (60 minutes)",
+       "£295"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "Diagnostics"
+   },
+   {
+    "table": {
+     "columns": [
+      "Scan",
+      "Price from"
+     ],
+     "rows": [
+      [
+       "X-ray (one area)",
+       "£150"
+      ],
+      [
+       "Ultrasound (one area)",
+       "£295"
+      ],
+      [
+       "MRI (one area)",
+       "£450"
+      ],
+      [
+       "CT (one area)",
+       "£550"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "Vaccinations"
+   },
+   {
+    "table": {
+     "columns": [
+      "Vaccine",
+      "Price"
+     ],
+     "rows": [
+      [
+       "Flu",
+       "£22"
+      ],
+      [
+       "Travel consultation",
+       "£35"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "Cancellations"
+   },
+   {
+    "p": "Cancel or rebook at least 24 hours before your appointment for a full refund. Late cancellations and missed appointments are charged in full. If we cancel your appointment, we will offer another appointment within 48 hours or a full refund."
+   }
+  ],
+  "status": "Approved"
+ },
+ {
+  "id": "cln-managers-minutes",
+  "type": "docx",
+  "title": "Clinic Managers' Meeting - Minutes 17/11/2026",
+  "site": "clinics",
+  "library": "Clinic Operations",
+  "category": "Minutes",
+  "author": "P031",
+  "owner": "P031",
+  "created": "2026-11-18",
+  "modified": "2026-11-19",
+  "version": "1.0",
+  "approved_by": "P006",
+  "doc_control": false,
+  "summary": "Monthly clinic managers' meeting: October-November performance, the fail-safe log audit and named deputies, Manchester DNAs, billing complaints, MSK fast track and health days.",
+  "tags": [
+   "minutes",
+   "clinic managers",
+   "fail-safe",
+   "DNA"
+  ],
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Date",
+      "17/11/2026, 10:00-11:30 (Teams)"
+     ],
+     [
+      "Chair",
+      "Marcus Bell"
+     ],
+     [
+      "Present",
+      "Dr Joseph Mensah, Natalie Ford (minutes) and all clinic managers"
+     ],
+     [
+      "Apologies",
+      "Reading clinic manager (annual leave; deputy attended)"
+     ]
+    ]
+   },
+   {
+    "h2": "1. Performance"
+   },
+   {
+    "p": "November activity: {{fact:cln_nov_health_assessments}} health assessments and {{fact:cln_nov_gp_appointments}} GP appointments across the clinics; revenue {{fact:cln_nov_revenue}}. Health assessment volumes are below the spring peak ({{sql:SELECT SUM(health_assessments) FROM clinic_activity WHERE month='2026-06-01'|int}} in June). Average NPS {{fact:cln_nov_nps_avg}}."
+   },
+   {
+    "h2": "2. Results fail-safe log"
+   },
+   {
+    "p": "Dr Mensah reported the Quality & Safety Committee's decision of 11/11: every clinic must name a deputy for the daily fail-safe log by 15/12/2026, and the audit will be repeated in December. Three clinics did not complete the log every day in October. Managers agreed to add the deputy to the rota template."
+   },
+   {
+    "h2": "3. DNAs"
+   },
+   {
+    "p": "Manchester's DNA rate was {{fact:cln_manchester_dna_nov}} in November against an average of {{fact:cln_nov_dna_avg}}. Most DNAs are corporate health assessments booked weeks ahead. Natalie will pilot a phone call the day before for corporate bookings in December."
+   },
+   {
+    "h2": "4. Complaints"
+   },
+   {
+    "p": "Billing complaints continue: scans charged to patients when insurers had authorised them. Reminder: record the authorisation number in ClinicOne at booking. Patients who complained about GP appointments cancelled on the day will be offered a free rebooked appointment."
+   },
+   {
+    "h2": "5. MSK fast track"
+   },
+   {
+    "p": "Launches 11/01/2027 at six clinics. Physio recruitment is on track for London City and Leeds."
+   },
+   {
+    "h2": "6. AOB"
+   },
+   {
+    "p": "Taxis to health days: book transport in advance; claims for daytime taxis need a reason (People team query)."
+   },
+   {
+    "h2": "Actions"
+   },
+   {
+    "actions": [
+     {
+      "action": "Add the named fail-safe deputy to every clinic rota",
+      "owner": "P031",
+      "due": "2026-12-15",
+      "status": "Open"
+     },
+     {
+      "action": "Ask ClinicOne about an automatic 48-hour unreviewed-result flag",
+      "owner": "P030",
+      "due": "2026-11-27",
+      "status": "Open"
+     },
+     {
+      "action": "Manchester day-before call pilot for corporate bookings",
+      "owner": "P031",
+      "due": "2026-12-31",
+      "status": "Open"
+     },
+     {
+      "action": "Talk to Quayside Engineering about low health-day uptake",
+      "owner": "P006",
+      "due": "2026-12-11",
+      "status": "Open"
+     }
+    ]
+   }
+  ],
+  "status": "Approved",
+  "classification": "Internal"
+ },
+ {
+  "id": "cln-clinicone-export",
+  "type": "xlsx",
+  "title": "ClinicOne activity export - raw (2026)",
+  "site": "clinics",
+  "library": "Performance",
+  "category": "Data export",
+  "author": "P031",
+  "owner": "P031",
+  "created": "2026-11-28",
+  "modified": "2026-11-28",
+  "version": "1.0",
+  "classification": "Internal",
+  "summary": "Raw ClinicOne month-end activity export for 2026 with formatting and data quality problems, to be cleaned before the board pack.",
+  "tags": [
+   "ClinicOne",
+   "export",
+   "data cleaning"
+  ],
+  "sheets": [
+   {
+    "name": "Notes",
+    "text": [
+     "Raw export from ClinicOne (month-end activity, 2026). Pulled 28/11/2026 by Natalie Ford.",
+     "Known problems: dates in mixed formats, numbers stored as text, inconsistent site names, some duplicate rows. Clean before using in the board pack."
+    ]
+   },
+   {
+    "name": "Export",
+    "messy": {
+     "rate": 0.08,
+     "duplicates": 0.04,
+     "skip_columns": [
+      "Row ID"
+     ]
+    },
+    "sql": "SELECT site_id || '-' || substr(month,1,7) AS 'Row ID', site_name AS Site, month AS Month, health_assessments AS 'Health assessments', gp_appointments AS 'GP appointments', physio_sessions AS Physio, mental_health_sessions AS 'Mental health', diagnostic_scans AS Scans, dna_rate_pct AS 'DNA %', nps AS NPS, revenue_gbp AS 'Revenue (GBP)', corporate_revenue_pct AS 'Corporate %' FROM clinic_activity WHERE month >= '2026-01-01' ORDER BY month, site_id"
+   }
+  ],
+  "status": "Approved"
+ }
+]

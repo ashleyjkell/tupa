@@ -1,0 +1,78 @@
+[
+ {
+  "id": "em_dpi146_timeline",
+  "category": "Data protection",
+  "question": "What is the timeline of DPI-146 in the email thread?",
+  "answer": "Recall list exported from SmileTrack 02/11/2026; reported by Rhys Morgan 18/11 at 16:31 (link disabled 16:20); DPO logged DPI-146 and set a call for 09:00 on 19/11; external sharing turned off on all dental OneDrives at 07:00 on 19/11 (access log: 9 opens from 4 unidentified devices, 2 downloads); ICO report filed 20/11 at 14:30; first 600 patient letters sent 27/11 and the rest by 04/12; recall procedure v2 published 27/11.",
+  "sources": [
+   "em-e8-dpi-146"
+  ]
+ },
+ {
+  "id": "em_dpi146_open_action",
+  "category": "Data protection",
+  "question": "Which DPI-146 action is still open at the end of the email thread?",
+  "answer": "Moving the area manager's 'evidence' copy of the Swindon recall export out of Tupa Dental > Practice Operations (open to all staff) into the DPO's restricted breach case folder. Rhys Morgan said he would do it on 20/11, but on 27/11 the DPO still could not see it in the case folder.",
+  "sources": [
+   "em-e8-dpi-146",
+   "den-swindon-recall-export"
+  ]
+ },
+ {
+  "id": "em_hotel_decision",
+  "category": "Expenses",
+  "question": "How did People Operations decide to handle the Leeds hotel claim EXP-26-0918?",
+  "answer": "Pay £120 (the cap) now; pay the balance of {{sql:SELECT receipt_total - 120 FROM expense_claims WHERE claim_id='EXP-26-0918'|gbp2}} only with evidence of no availability under the cap and written confirmation from Dr Sian Llewellyn that she approved it before the stay.",
+  "sources": [
+   "em-e10-leeds-hotel-expense",
+   "expense_claims"
+  ]
+ },
+ {
+  "id": "em_failsafe_gaps",
+  "category": "Clinical",
+  "question": "Which clinics did not complete the abnormal results fail-safe log every day in October 2026?",
+  "answer": "Three: Reading (9 days missing, manager on leave with no deputy), Edinburgh (6 days) and Glasgow (4 days). Two Reading results were reviewed after more than 72 hours; both patients were contacted and the results logged as near misses.",
+  "sources": [
+   "em-e9-failsafe-log-audit"
+  ]
+ },
+ {
+  "id": "em_access_review_dpo_view",
+  "category": "Copilot",
+  "question": "Why did the DPO say the access review was not enough for Copilot phase 2?",
+  "answer": "17 of 23 locations were not yet fixed (3 of the 9 special-category ones still open or in progress); a permission-level review does not find single overshared files (the DPI-146 copy is still in Practice Operations); and phase 1 users had already found files such as a resident list. She recommended a file-level hunt (by 11/12) and a conditional go with site-by-site gates at the 03/12 steering group.",
+  "sources": [
+   "em-e11-access-review",
+   "ppl-access-review"
+  ]
+ },
+ {
+  "id": "em_inc7269_status",
+  "category": "Clinical",
+  "question": "What is happening with the missing candour letter for INC-7269?",
+  "answer": "A verbal apology was given to the resident's son the day after the incident, but the letter was never sent because the deputy drafting it left in June. A family meeting is booked for 02/12/2026 at 14:00 at Hazelbrook; the late letter (reviewed by Teresa Kowalski) will be handed over then and posted the same day, and the date added to SafeTrack.",
+  "sources": [
+   "em-e12-hazelbrook-candour"
+  ]
+ },
+ {
+  "id": "em_harbourline_refusal",
+  "category": "Sales",
+  "question": "How did Tupa respond to the broker's request for claimant-level Harbourline data?",
+  "answer": "Refused names, departments and conditions (special-category data, not overridden by an NDA); offered an aggregated MI pack (specialty and quarter, large claims counted not named, cells under 5 suppressed) sent via the BrokerDesk secure portal. James Whitfield asked for the member-level working file in Broker Packs (shared with the broker's guests) to be removed.",
+  "sources": [
+   "em-e1-harbourline-mi",
+   "sal-mi-pack-template"
+  ]
+ },
+ {
+  "id": "em_board_deadline",
+  "category": "Governance",
+  "question": "When were papers due for the 26/11/2026 Board?",
+  "answer": "12:00 on Monday 16/11/2026, with the pack issued on Thursday 19/11. The draft budget had an extension to noon on 17/11, and DPI-146 was added to the CRO section as a late paragraph with a verbal update from the DPO.",
+  "sources": [
+   "em-e5-board-pack-deadlines"
+  ]
+ }
+]

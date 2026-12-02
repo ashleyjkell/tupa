@@ -1,0 +1,49 @@
+﻿provider_id,provider_name,provider_group,provider_type,region,town,network_tier,agreement_ref,agreement_start,agreement_end,annual_spend_gbp,tariff_uplift_agreed_pct,tariff_uplift_requested_pct,tariff_uplift_offered_pct,cqc_rating,quality_score,esg_clause_signed,status,contract_manager,last_review_date
+PRV001,Avonside Hospital,Aldmoor Healthcare,Private hospital,South West,Bristol,Core,TPA-2024-001,2024-06-01,2027-05-31,6127000.0,,9.2,,Requires improvement,81,Yes,Renewal due,Tariq Mahmood,2026-01-16
+PRV002,Severnbank Hospital,Aldmoor Healthcare,Private hospital,South West,Gloucester,Core,TPA-2023-002,2023-11-01,2027-10-31,8114000.0,5.1,,,Good,79,Yes,Active,Owen Jenkins,2026-01-25
+PRV003,Exe Valley Hospital,Castlegate Hospitals,Private hospital,South West,Exeter,Core,TPA-2023-003,2023-09-01,2029-08-31,6130000.0,3.6,,,Good,83,Yes,Active,Owen Jenkins,2025-12-06
+PRV004,Solent View Hospital,Aldmoor Healthcare,Private hospital,South East,Southampton,Core,TPA-2024-004,2024-05-01,2027-04-30,5514000.0,,7.6,,Outstanding,81,Yes,Renewal due,Owen Jenkins,2026-08-02
+PRV005,Weald Park Hospital,Castlegate Hospitals,Private hospital,South East,Tunbridge Wells,Core,TPA-2022-005,2022-07-01,2028-06-30,5336000.0,3.0,,,Outstanding,74,Yes,Active,Owen Jenkins,2026-10-07
+PRV006,Chiltern Rise Hospital,Independent,Private hospital,South East,High Wycombe,Extended,TPA-2022-006,2022-10-01,2029-09-30,2279000.0,4.9,,,Good,79,Yes,Active,Owen Jenkins,2025-11-26
+PRV007,Thames Reach Hospital,Aldmoor Healthcare,Private hospital,South East,Reading,Core,TPA-2022-007,2022-06-01,2028-05-31,4341000.0,4.9,,,Good,76,Yes,Active,Becky Laird,2026-10-18
+PRV008,Marylebone Gate Hospital,Independent,Private hospital,London,London,London Premium,TPA-2022-008,2022-03-01,2028-02-28,10997000.0,3.9,,,Good,86,Yes,Active,Owen Jenkins,2026-03-09
+PRV009,Riverside Wharf Hospital,Castlegate Hospitals,Private hospital,London,London,London Premium,TPA-2023-009,2023-08-01,2029-07-31,10498000.0,3.9,,,Good,77,Yes,Active,Owen Jenkins,2025-11-22
+PRV010,Kensal Park Hospital,Aldmoor Healthcare,Private hospital,London,London,London Premium,TPA-2022-010,2022-10-01,2028-09-30,13168000.0,,8.4,2.7,Requires improvement,88,No,Notice served,Owen Jenkins,2026-01-17
+PRV011,Arden Vale Hospital,Castlegate Hospitals,Private hospital,West Midlands,Solihull,Core,TPA-2023-011,2023-02-01,2028-01-31,6997000.0,4.9,,,Good,90,Yes,Active,Becky Laird,2026-01-07
+PRV012,Trent Meadows Hospital,Aldmoor Healthcare,Private hospital,East Midlands,Nottingham,Core,TPA-2023-012,2023-04-01,2029-03-31,9141000.0,5.0,,,Good,81,Yes,Active,Owen Jenkins,2026-07-07
+PRV013,Soar Valley Hospital,Independent,Private hospital,East Midlands,Leicester,Extended,TPA-2022-013,2022-09-01,2028-08-31,3217000.0,3.5,,,Good,81,No,Active,Owen Jenkins,2026-05-08
+PRV014,Mersey Vale Hospital,Castlegate Hospitals,Private hospital,North West,Liverpool,Core,TPA-2024-014,2024-01-01,2026-12-31,7448000.0,,10.6,3.2,Good,74,Yes,In negotiation,Owen Jenkins,2026-10-01
+PRV015,Irwell Park Hospital,Aldmoor Healthcare,Private hospital,North West,Manchester,Core,TPA-2024-015,2024-02-01,2027-01-31,7789000.0,,7.4,5.0,Good,81,Yes,In negotiation,Owen Jenkins,2026-07-20
+PRV016,Ribble View Hospital,Independent,Private hospital,North West,Preston,Extended,TPA-2024-016,2024-04-01,2027-03-31,8412000.0,,8.7,,Good,90,Yes,Renewal due,Owen Jenkins,2026-09-04
+PRV017,Pennine Lodge Hospital,Aldmoor Healthcare,Private hospital,Yorkshire & Humber,Leeds,Core,TPA-2024-017,2024-01-01,2028-12-31,4075000.0,3.4,,,Good,74,Yes,Active,Owen Jenkins,2026-06-23
+PRV018,Don Valley Hospital,Castlegate Hospitals,Private hospital,Yorkshire & Humber,Sheffield,Core,TPA-2022-018,2022-04-01,2028-03-31,7611000.0,3.7,,,Outstanding,83,Yes,Active,Owen Jenkins,2025-11-20
+PRV019,Ouse Bank Hospital,Independent,Private hospital,Yorkshire & Humber,York,Extended,TPA-2023-019,2023-07-01,2029-06-30,7396000.0,2.8,,,Good,100,Yes,Active,Owen Jenkins,2026-10-27
+PRV020,Tyne Quay Hospital,Aldmoor Healthcare,Private hospital,North East,Newcastle upon Tyne,Core,TPA-2022-020,2022-03-01,2028-02-28,5361000.0,3.4,,,Good,84,Yes,Active,Owen Jenkins,2026-05-14
+PRV021,Wearside Park Hospital,Castlegate Hospitals,Private hospital,North East,Sunderland,Extended,TPA-2022-021,2022-12-01,2028-11-30,6685000.0,3.4,,,Good,88,No,Active,Becky Laird,2026-01-22
+PRV022,Cam Fields Hospital,Independent,Private hospital,East of England,Cambridge,Core,TPA-2023-022,2023-01-01,2027-12-31,5738000.0,4.7,,,Good,82,Yes,Active,Tariq Mahmood,2026-08-10
+PRV023,Wensum Park Hospital,Aldmoor Healthcare,Private hospital,East of England,Norwich,Core,TPA-2023-023,2023-08-01,2029-07-31,4246000.0,3.2,,,Good,89,Yes,Active,Tariq Mahmood,2026-08-10
+PRV024,Taff Vale Hospital,Castlegate Hospitals,Private hospital,Wales,Cardiff,Core,TPA-2022-024,2022-06-01,2028-05-31,8494000.0,3.1,,,,83,Yes,Active,Becky Laird,2026-01-02
+PRV025,Clyde Gate Hospital,Independent,Private hospital,Scotland,Glasgow,Core,TPA-2024-025,2024-02-01,2028-01-31,3968000.0,3.7,,,,90,Yes,Active,Tariq Mahmood,2025-12-28
+PRV026,Forth View Hospital,Aldmoor Healthcare,Private hospital,Scotland,Edinburgh,Core,TPA-2023-026,2023-07-01,2029-06-30,4583000.0,4.4,,,,85,Yes,Active,Owen Jenkins,2026-01-27
+PRV027,Northmoor Teaching Hospitals NHS FT - Private Patients Unit,NHS,NHS private patient unit,North East,Durham,Extended,TPA-2023-027,2023-01-01,2026-12-31,835000.0,,5.3,4.5,Good,82,No,In negotiation,Owen Jenkins,2025-12-18
+PRV028,Mid-Severn Hospitals NHS Trust - Private Patients Unit,NHS,NHS private patient unit,West Midlands,Worcester,Extended,TPA-2022-028,2022-02-01,2028-01-31,1397000.0,4.3,,,Good,87,No,Active,Owen Jenkins,2026-05-28
+PRV029,Calder & Aire Hospitals NHS FT - Private Care Unit,NHS,NHS private patient unit,Yorkshire & Humber,Bradford,Extended,TPA-2022-029,2022-10-01,2029-09-30,1410000.0,4.2,,,Good,86,Yes,Active,Owen Jenkins,2026-01-04
+PRV030,ScanPoint Imaging Leeds,ScanPoint Imaging,Diagnostic centre,Yorkshire & Humber,Leeds,Core,TPA-2024-030,2024-05-01,2027-05-31,2214000.0,,7.6,,Outstanding,78,Yes,Renewal due,Owen Jenkins,2026-10-23
+PRV031,ScanPoint Imaging Birmingham,ScanPoint Imaging,Diagnostic centre,West Midlands,Birmingham,Core,TPA-2024-031,2024-04-01,2029-03-31,3129000.0,3.6,,,Good,80,Yes,Active,Tariq Mahmood,2026-08-24
+PRV032,ScanPoint Imaging London Bridge,ScanPoint Imaging,Diagnostic centre,London,London,London Premium,TPA-2023-032,2023-05-01,2029-04-30,3361000.0,2.8,,,Outstanding,83,No,Active,Tariq Mahmood,2026-01-04
+PRV033,ClearView Diagnostics Bristol,ClearView Diagnostics,Diagnostic centre,South West,Bristol,Core,TPA-2023-033,2023-06-01,2027-05-31,1882000.0,,5.5,,Good,80,Yes,Renewal due,Becky Laird,2026-02-09
+PRV034,ClearView Diagnostics Reading,ClearView Diagnostics,Diagnostic centre,South East,Reading,Core,TPA-2022-034,2022-12-01,2028-11-30,3006000.0,5.1,,,Good,84,Yes,Active,Owen Jenkins,2026-03-03
+PRV035,MediScan Mobile MRI,Independent,Diagnostic centre,National,Mobile units,National network,TPA-2022-035,2022-01-01,2028-12-31,2045000.0,4.9,,,Good,86,Yes,Active,Owen Jenkins,2026-08-24
+PRV036,Northgate Oncology Centre,Independent,Cancer centre,Yorkshire & Humber,Leeds,Core,TPA-2024-036,2024-03-01,2026-12-31,6136000.0,,9.2,5.4,Good,78,Yes,In negotiation,Owen Jenkins,2026-07-31
+PRV037,Ravensbourne Oncology Centre,Independent,Cancer centre,London,London,London Premium,TPA-2023-037,2023-04-01,2028-03-31,11178000.0,4.3,,,Good,80,Yes,Active,Owen Jenkins,2026-09-13
+PRV038,Avonside Cancer Centre,Aldmoor Healthcare,Cancer centre,South West,Bristol,Core,TPA-2022-038,2022-11-01,2028-10-31,3500000.0,4.4,,,Outstanding,83,Yes,Active,Owen Jenkins,2026-05-01
+PRV039,Brightlea Mental Health,Independent,Mental health,National,Outpatient network,National network,TPA-2023-039,2023-03-01,2029-02-28,2079000.0,5.1,,,Good,85,Yes,Active,Becky Laird,2026-01-23
+PRV040,Elmcroft Hospital,Independent,Mental health,South East,Dorking,Extended,TPA-2022-040,2022-01-01,2027-12-31,1767000.0,3.3,,,Good,86,Yes,Active,Tariq Mahmood,2026-01-15
+PRV041,Calmwater Talking Therapies,Independent,Mental health,National,Remote and face to face,National network,TPA-2022-041,2022-06-01,2029-05-31,1707000.0,4.7,,,Good,84,Yes,Active,Becky Laird,2026-06-29
+PRV042,Kinetic Physio Network,Independent,Therapy network,National,Nationwide clinics,National network,TPA-2024-042,2024-04-01,2027-03-31,5400000.0,,9.9,,,82,Yes,Renewal due,Owen Jenkins,2026-02-21
+PRV043,Quayside Day Surgery Centre,Independent,Specialist clinic,South West,Bristol,Core,TPA-2022-043,2022-07-01,2028-06-30,1362000.0,4.1,,,Good,77,Yes,Active,Owen Jenkins,2026-10-12
+PRV044,Brightvue Eye Hospital,Independent,Specialist clinic,North West,Manchester,Core,TPA-2023-044,2023-04-01,2029-03-31,1018000.0,3.2,,,Good,79,Yes,Active,Owen Jenkins,2025-12-02
+PRV045,ScopeWell Endoscopy,Independent,Specialist clinic,West Midlands,Birmingham,Core,TPA-2023-045,2023-10-01,2029-09-30,1617000.0,3.8,,,Good,91,Yes,Active,Owen Jenkins,2026-07-13
+PRV046,HeartPoint Cardiac Centre,Independent,Specialist clinic,London,London,London Premium,TPA-2023-046,2023-08-01,2029-07-31,1263000.0,4.5,,,Good,77,Yes,Active,Owen Jenkins,2026-08-31
+PRV047,Charnwood Orthopaedic Hospital,Independent,Private hospital,East Midlands,Loughborough,Extended,TPA-2023-047,2023-10-01,2029-09-30,5558000.0,4.9,,,Requires improvement,88,Yes,Active,Owen Jenkins,2026-06-20
+PRV048,SkinScope Dermatology Clinics,Independent,Specialist clinic,National,Nationwide clinics,National network,TPA-2023-048,2023-07-01,2027-06-30,1252000.0,3.6,,,Good,70,Yes,Active,Owen Jenkins,2026-03-29

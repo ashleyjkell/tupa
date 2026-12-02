@@ -1,0 +1,38 @@
+[
+ {
+  "id": "S17",
+  "title": "Compare two provider agreements",
+  "level": "Intermediate",
+  "module": "Copilot in Word",
+  "persona": "P024",
+  "context": "Owen Jenkins needs to brief Nadia Farooq on two agreements that end soon and decide which negotiation to prioritise.",
+  "goal": "Use Copilot to compare two agreement summaries and recommend next steps, checking against the network strategy.",
+  "task_steps": [
+   "Open the agreement summaries for Mersey Vale Hospital and Northgate Oncology Centre.",
+   "Ask Copilot to compare term, spend, tariff position, quality and ESG status.",
+   "Check the recommendation against the network strategy's 5% cap.",
+   "Draft a short email to Nadia."
+  ],
+  "sample_prompts": [
+   "Compare the Mersey Vale Hospital and Northgate Oncology Centre agreement summaries in a table.",
+   "Which of these is the bigger risk to members if we can't agree terms by 31/12, and why?",
+   "Draft an email to Nadia recommending our negotiation priorities."
+  ],
+  "success_criteria": [
+   "Table covers term end, spend, asked vs offered uplift, quality score, ESG clause.",
+   "Notes both end on 31/12/2026.",
+   "Uses the 5% cap from the strategy.",
+   "Mentions continuity of care for members mid-treatment."
+  ],
+  "data_sources": [
+   "uw-provider-agreements",
+   "uw-network-strategy",
+   "providers"
+  ],
+  "fact_ids": [
+   "uw_in_negotiation",
+   "uw_tariff_cap"
+  ],
+  "trainer_notes": "Agreement summaries are in Underwriting > Provider Agreements > Agreement summaries."
+ }
+]

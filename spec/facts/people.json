@@ -1,0 +1,137 @@
+[
+ {
+  "id": "ppl_exp_claims",
+  "category": "Expenses",
+  "question": "How many expense claims are in the September–November 2026 Outlay extract?",
+  "sql": "SELECT COUNT(*) FROM expense_claims",
+  "format": "int",
+  "sources": [
+   "expense_claims"
+  ]
+ },
+ {
+  "id": "ppl_exp_total_claimed",
+  "category": "Expenses",
+  "question": "What is the total amount claimed across the 34 expense claims?",
+  "sql": "SELECT SUM(claimed_amount) FROM expense_claims",
+  "format": "gbp2",
+  "sources": [
+   "expense_claims"
+  ]
+ },
+ {
+  "id": "ppl_exp_nov_submitted_total",
+  "category": "Expenses",
+  "question": "How much was claimed in expense claims submitted in November 2026?",
+  "sql": "SELECT SUM(claimed_amount) FROM expense_claims WHERE submitted_date LIKE '2026-11%'",
+  "format": "gbp2",
+  "sources": [
+   "expense_claims"
+  ]
+ },
+ {
+  "id": "ppl_exp_awaiting",
+  "category": "Expenses",
+  "question": "How many expense claims are awaiting approval?",
+  "sql": "SELECT COUNT(*) FROM expense_claims WHERE status='Awaiting approval'",
+  "format": "int",
+  "sources": [
+   "expense_claims"
+  ]
+ },
+ {
+  "id": "ppl_exp_anomaly_count",
+  "category": "Expenses",
+  "question": "How many of the 34 claims break the expenses policy?",
+  "sql": "SELECT COUNT(*) FROM expense_claims WHERE claim_id IN ('EXP-26-0913','EXP-26-0915','EXP-26-0917','EXP-26-0918','EXP-26-0919','EXP-26-0925','EXP-26-0934')",
+  "format": "int",
+  "sources": [
+   "expense_claims"
+  ],
+  "notes": "EXP-26-0916 (client entertaining, pre-approved CE-2611, £59.45 per head) is legitimate and must not be flagged."
+ },
+ {
+  "id": "ppl_exp_anomaly_list",
+  "category": "Expenses",
+  "question": "Which expense claims break the policy, and why?",
+  "answer": "EXP-26-0913 claimed £34.85 against a £24.85 receipt (£10 over); EXP-26-0915 two pints of IPA on a solo evening meal and £36.45 is over the £30 cap; EXP-26-0917 £45.55 evening meal in Leeds is over the £30 cap (already paid, recover £15.55); EXP-26-0918 Leeds hotel £168 is over the £120 cap; EXP-26-0919 £38.40 daytime taxi (14:20) with no justification; EXP-26-0925 meal on 24/09 submitted 10/11, 47 days later (limit 30 days); EXP-26-0934 duplicate of EXP-26-0902 (same receipt resubmitted). EXP-26-0916 is legitimate.",
+  "sources": [
+   "expense_claims"
+  ]
+ },
+ {
+  "id": "ppl_hotel_cap",
+  "category": "Expenses",
+  "question": "What are the hotel caps in the expenses policy?",
+  "answer": "£120 per night outside London; £180 per night in London (room and breakfast)",
+  "sources": [
+   "expense_claims"
+  ]
+ },
+ {
+  "id": "ppl_meal_caps",
+  "category": "Expenses",
+  "question": "What are the meal caps in the expenses policy?",
+  "answer": "Breakfast £12.50, lunch £15, evening meal £30 (£40 in London); no alcohol unless pre-approved client entertaining (max £60 per head); itemised receipts; claims within 30 days; taxis only when justified or after 21:00",
+  "sources": [
+   "expense_claims"
+  ]
+ },
+ {
+  "id": "ppl_dpi144_individuals",
+  "category": "Data protection",
+  "question": "How many people's records were in the HR casework folder that was overshared (DPI-144)?",
+  "sql": "SELECT individuals_affected FROM dp_incidents WHERE incident_ref='DPI-144'",
+  "format": "int",
+  "sources": [
+   "dp_incidents"
+  ]
+ },
+ {
+  "id": "ppl_access_review_headline",
+  "category": "Data protection",
+  "question": "What did the pre-Copilot access review find?",
+  "answer": "1,214 sites, libraries and folders scanned (02/11-20/11/2026); 23 locations shared with Everyone except external users (or external guests) where they should not be; 9 hold special-category data; 6 fixed so far. Permission-level only - a file-level oversharing hunt is still required before phase 2.",
+  "sources": [
+   "ppl-access-review"
+  ]
+ },
+ {
+  "id": "ppl_copilot_phases",
+  "category": "Copilot",
+  "question": "What is the Copilot pilot timeline?",
+  "answer": "Phase 1 pilot: 200 users, 15/09/2026-31/12/2026. Readiness gate in December (steering group 03/12/2026; Risk Committee 08/12/2026). Phase 2: 250 licences from 11/01/2027 if the gate is passed. Business as usual from April 2027.",
+  "sources": [
+   "ppl-copilot-programme-plan"
+  ]
+ },
+ {
+  "id": "ppl_copilot_gate",
+  "category": "Copilot",
+  "question": "What must be true before Copilot phase 2 can start?",
+  "answer": "Access review remediated (special-category EEEU locations fixed, confirmed by the DPO); file-level oversharing hunt completed; sensitivity labels published (done 16/11/2026) and applied; Copilot DPIA approved; safe-use e-learning completed by phase 2 users; Risk Committee conditions of 27/10/2026 met",
+  "sources": [
+   "ppl-copilot-programme-plan"
+  ]
+ },
+ {
+  "id": "ppl_risk_r3",
+  "category": "Data protection",
+  "question": "What is wrong with the Ashcombe safeguarding case study deck (risk R3)?",
+  "answer": "ppl-ashcombe-case-study in People & Technology > Learning & Development (shared with Everyone except external users) is a training deck built from a real safeguarding case: it names the resident by initials, age, room and wing at Ashcombe Lodge, names her daughter and son-in-law, and names the agency care assistant who was the subject of an inconclusive allegation. It breaches the safeguarding policy (section 6: case studies must be fully anonymised) and exposes special-category and allegation data. Fix: withdraw it, restrict and replace with an anonymised composite case checked by the Safeguarding team.",
+  "sources": [
+   "ppl-ashcombe-case-study"
+  ],
+  "notes": "Planted oversharing risk R3 - not yet found by the oversharing review."
+ },
+ {
+  "id": "ppl_exp_rule_false_positives",
+  "category": "Expenses",
+  "question": "Which Outlay rule flags are false positives?",
+  "answer": "EXP-26-0916 (alcohol flag on a pre-approved client dinner CE-2611 for 4 people: £237.80 = £59.45 per head, within £60); EXP-26-0908 (taxi at 18:49 for diagnostic centre late shift cover - justified); EXP-26-0902 (flagged as a possible duplicate but it is the original; EXP-26-0934 is the resubmission)",
+  "sources": [
+   "ppl-expense-audit-nov",
+   "ppl-expense-receipts"
+  ]
+ }
+]

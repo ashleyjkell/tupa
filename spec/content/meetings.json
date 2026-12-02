@@ -1,0 +1,2984 @@
+[
+ {
+  "type": "meeting",
+  "title": "Insurance Ops weekly performance huddle",
+  "series": "ops-huddle",
+  "organiser": "P010",
+  "attendees": [
+   "P017",
+   "P018",
+   "P021",
+   "P020"
+  ],
+  "duration": 45,
+  "location": "Microsoft Teams Meeting",
+  "site": "claims",
+  "library": "Operations MI",
+  "classification": "Internal",
+  "description": "Weekly 45-minute huddle for the Insurance Operations leadership team (Tuesdays 09:00, Teams). Standing agenda: last week's numbers, action log, pre-authorisation queue, complaints, AOB. Andrew keeps the action log in the Operations MI library.",
+  "agenda": [
+   "Last week's numbers (same-day, pending queue, claims)",
+   "Action log",
+   "Pre-authorisation clinical review queue",
+   "Complaints and Customer Relations",
+   "AOB"
+  ],
+  "id": "mtg-ops-huddle-2026-11-03",
+  "start": "2026-11-03T09:00",
+  "tags": [
+   "huddle",
+   "pre-authorisation",
+   "same-day",
+   "clinical review",
+   "DPI-145"
+  ],
+  "summary": "First November huddle: October same-day pre-authorisation decisions closed at the lowest level of the year, the clinical review queue is growing, and the team agrees a callback rota, a business case for extra clinical reviewers and a second check on special-category letters after DPI-145.",
+  "transcript": [
+   {
+    "from": "P010",
+    "text": "Morning all. Can everyone hear me? Seun, I can see you but I can't hear you. I think you're on mute.",
+    "t": "00:00:05"
+   },
+   {
+    "from": "P020",
+    "text": "Sorry, sorry. Yes, I'm here. New headset, it keeps muting itself."
+   },
+   {
+    "from": "P010",
+    "text": "No problem. Right, it's the third, so we've got October's month-end numbers. Sarah, do you want to take us through?"
+   },
+   {
+    "from": "P017",
+    "text": "Yeah. So, it's not good news, I'll say that up front. October same-day closed at {{sql:SELECT same_day_pct FROM preauth_monthly WHERE month='2026-10'|pct}}. September was {{sql:SELECT same_day_pct FROM preauth_monthly WHERE month='2026-09'|pct}}, and over the summer we were sitting around seventy-four, seventy-five.",
+    "t": "00:00:48"
+   },
+   {
+    "from": "P010",
+    "text": "So that's more than ten points off since the summer."
+   },
+   {
+    "from": "P017",
+    "text": "It is. And the driver's really clear when you break it down. Straightforward requests are still going through same day. It's the ones that need a clinical review. Average clinical review time in October was {{sql:SELECT avg_clinical_review_hours FROM preauth_monthly WHERE month='2026-10'|num}} hours. In September it was {{sql:SELECT avg_clinical_review_hours FROM preauth_monthly WHERE month='2026-09'|num}}."
+   },
+   {
+    "from": "P018",
+    "text": "And last week on its own was, um, sixty-three point eight. So it's not getting better yet."
+   },
+   {
+    "from": "P010",
+    "text": "What's in the clinical review queue this morning, Lewis?"
+   },
+   {
+    "from": "P018",
+    "text": "Twenty-one waiting for a nurse or medical adviser. Six of those are oncology, four mental health, and the rest is mostly imaging over the five-K threshold."
+   },
+   {
+    "from": "P010",
+    "text": "Twenty-one. OK. And the reason it's backing up?",
+    "t": "00:02:30"
+   },
+   {
+    "from": "P017",
+    "text": "Dr Rao's been on leave for two weeks of October, and Mark's been doing half his week on the provider audit. So effectively we've had one and a half clinical reviewers for most of the month. The volume hasn't changed, we're still running about three hundred requests a month."
+   },
+   {
+    "from": "P021",
+    "text": "Can I just come in there? Because I'm seeing it on my side too. We've had, I think, four complaints in the last fortnight that are basically 'I've been waiting a week for an answer and nobody's called me'. Two of them oncology."
+   },
+   {
+    "from": "P010",
+    "text": "That's the bit that worries me most. Somebody waiting on a cancer decision, and nobody's even told them where it is."
+   },
+   {
+    "from": "P018",
+    "text": "That's partly us. When it goes to clinical review the case just sits in the clinical queue in Halcyon and there's no prompt to call the member back. The advisers don't know it's been three days unless the member rings."
+   },
+   {
+    "from": "P010",
+    "text": "So can we fix that bit now, without waiting for more clinicians? A callback rota, so anyone in clinical review for more than forty-eight hours gets a call from us with an update.",
+    "t": "00:04:15"
+   },
+   {
+    "from": "P018",
+    "text": "Yeah, I can draft a rota. I'd want to pull two advisers off the phones for an hour a day, mind."
+   },
+   {
+    "from": "P010",
+    "text": "Do it. Draft it for next week's huddle, please. Lewis, that's yours."
+   },
+   {
+    "from": "P018",
+    "text": "Got it."
+   },
+   {
+    "from": "P010",
+    "text": "Sarah, the bigger fix is capacity. I need a business case for two extra clinical reviewers, agency or fixed-term, so I can take it to Fiona this week."
+   },
+   {
+    "from": "P017",
+    "text": "I can have that to you by Friday. I'll cost agency nurse advisers against fixed-term. Agency is quicker, obviously."
+   },
+   {
+    "from": "P020",
+    "text": "Sorry, can I add one thing? The oncology ones, the members are ringing every day. Would it help if I just sent Sarah a list each morning of the oncology requests that have been waiting more than forty-eight hours? Then at least someone's looking.",
+    "t": "00:06:00"
+   },
+   {
+    "from": "P017",
+    "text": "Honestly, yes, that would really help."
+   },
+   {
+    "from": "P010",
+    "text": "Good, let's do that from tomorrow, Seun. Rachel, complaints. Anything beyond the four?"
+   },
+   {
+    "from": "P021",
+    "text": "Two things. First, the DPI-145 follow-up. You'll remember the oncology decline letter that went to the wrong member with the same surname, on the fourteenth of October. Aisha's lessons-learned note says we need a second check on any letter that has special-category data in it before it's emailed. Autocomplete in Outlook was the root cause.",
+    "t": "00:07:20"
+   },
+   {
+    "from": "P010",
+    "text": "Yes. Where are we on that?"
+   },
+   {
+    "from": "P021",
+    "text": "I've written the step, it's a second person checking the name, the member number and the email address against Halcyon before send. I want to brief all the team leaders this week so it's live by Friday."
+   },
+   {
+    "from": "P018",
+    "text": "It will slow us down a bit, just being honest. Every decline letter."
+   },
+   {
+    "from": "P010",
+    "text": "It will, and that's fine. It's the right trade. The ICO report on that one was not a fun week for Aisha. Rachel, brief it by Friday please."
+   },
+   {
+    "from": "P021",
+    "text": "Will do. Second thing, very quickly. The eight-week figure. We're still feeling the summer dip, June to August, in the rolling number. I'm doing a root cause pack for Kevin's compliance review."
+   },
+   {
+    "from": "P010",
+    "text": "OK. Bring it back when it's ready. Anything else?",
+    "t": "00:09:40"
+   },
+   {
+    "from": "P017",
+    "text": "Medical adviser cover. Dr Rao's got another week off in December, and I don't want to be back here then. Can you ask Ruth's office if there's any sessional cover?"
+   },
+   {
+    "from": "P010",
+    "text": "Yes, I'll take that. I'll email Ruth today. Right, let me read back the actions. Lewis, callback rota draft for next Tuesday. Sarah, business case for two clinical reviewers by Friday. Rachel, second check on special-category letters briefed by Friday. Seun, daily oncology list from tomorrow. And me, medical adviser cover with Ruth's office."
+   },
+   {
+    "from": "P020",
+    "text": "Yep."
+   },
+   {
+    "from": "P018",
+    "text": "Yep, got it."
+   },
+   {
+    "from": "P010",
+    "text": "Thanks everyone. Same time next week.",
+    "t": "00:11:05"
+   }
+  ],
+  "recap": {
+   "summary": "October same-day pre-authorisation decisions closed at {{sql:SELECT same_day_pct FROM preauth_monthly WHERE month='2026-10'|pct}} (September {{sql:SELECT same_day_pct FROM preauth_monthly WHERE month='2026-09'|pct}}), driven by clinical reviews averaging {{sql:SELECT avg_clinical_review_hours FROM preauth_monthly WHERE month='2026-10'|num}} hours while clinical reviewer capacity was reduced. The clinical review queue stood at 21 (6 oncology). The team agreed short-term fixes (callback rota, a daily oncology list) and a business case for two more clinical reviewers, and confirmed the DPI-145 second-check step for special-category letters.",
+   "topics": [
+    {
+     "title": "October numbers",
+     "t": "00:00:48",
+     "text": "Same-day fell to {{sql:SELECT same_day_pct FROM preauth_monthly WHERE month='2026-10'|pct}}. Last week alone was 63.8%. Straightforward requests are still decided on the day; the delay is in clinical review."
+    },
+    {
+     "title": "Clinical review queue",
+     "t": "00:02:30",
+     "text": "21 cases waiting this morning (6 oncology, 4 mental health, the rest imaging over £5k). Medical adviser leave and the provider audit reduced capacity to about 1.5 reviewers."
+    },
+    {
+     "title": "Member contact while waiting",
+     "t": "00:04:15",
+     "text": "Members in clinical review get no proactive update. Agreed a callback rota for anything waiting more than 48 hours and a daily list of oncology requests over 48 hours."
+    },
+    {
+     "title": "DPI-145 second check",
+     "t": "00:07:20",
+     "text": "A second person will check name, member number and email address against Halcyon before any letter with special-category data is emailed. To be briefed to team leaders by Friday."
+    },
+    {
+     "title": "AOB",
+     "t": "00:09:40",
+     "text": "Rachel is preparing a root cause pack on the June–August 8-week complaints dip. Medical adviser cover is needed for December leave."
+    }
+   ],
+   "decisions": [
+    "Introduce a callback rota for pre-authorisations in clinical review for more than 48 hours",
+    "Prepare a business case for two extra clinical reviewers (agency or fixed-term)",
+    "Introduce a mandatory second check before emailing letters containing special-category data"
+   ],
+   "actions": [
+    {
+     "action": "Draft the clinical review callback rota",
+     "owner": "P018",
+     "due": "2026-11-10"
+    },
+    {
+     "action": "Business case for two extra clinical reviewers to Andrew",
+     "owner": "P017",
+     "due": "2026-11-06"
+    },
+    {
+     "action": "Brief team leaders on the second check for special-category letters",
+     "owner": "P021",
+     "due": "2026-11-06"
+    },
+    {
+     "action": "Send Sarah a daily list of oncology pre-authorisations waiting more than 48 hours",
+     "owner": "P020",
+     "due": "2026-11-04"
+    },
+    {
+     "action": "Ask the Group Medical Director's office for sessional medical adviser cover in December",
+     "owner": "P010",
+     "due": "2026-11-05"
+    }
+   ]
+  }
+ },
+ {
+  "type": "meeting",
+  "title": "Insurance Ops weekly performance huddle",
+  "series": "ops-huddle",
+  "organiser": "P010",
+  "attendees": [
+   "P017",
+   "P018",
+   "P021",
+   "P020"
+  ],
+  "duration": 45,
+  "location": "Microsoft Teams Meeting",
+  "site": "claims",
+  "library": "Operations MI",
+  "classification": "Internal",
+  "description": "Weekly 45-minute huddle for the Insurance Operations leadership team (Tuesdays 09:00, Teams). Standing agenda: last week's numbers, action log, pre-authorisation queue, complaints, AOB. Andrew keeps the action log in the Operations MI library.",
+  "agenda": [
+   "Last week's numbers (same-day, pending queue, claims)",
+   "Action log",
+   "Pre-authorisation clinical review queue",
+   "Complaints and Customer Relations",
+   "AOB"
+  ],
+  "id": "mtg-ops-huddle-2026-11-10",
+  "start": "2026-11-10T09:00",
+  "tags": [
+   "huddle",
+   "pre-authorisation",
+   "same-day",
+   "clinical review",
+   "complaints"
+  ],
+  "summary": "Second November huddle: same-day decisions fell again last week and the clinical review queue grew to 29. The business case for extra reviewers was approved in principle, the DPI-145 second check is live, but the callback rota and the medical adviser cover both slipped.",
+  "transcript": [
+   {
+    "from": "P010",
+    "text": "Morning. Let's crack on, I've got a hard stop at quarter to. Rachel, are you joining? I can see you're in the lobby... there you are.",
+    "t": "00:00:04"
+   },
+   {
+    "from": "P021",
+    "text": "Sorry, Teams just decided to update itself. I'm here."
+   },
+   {
+    "from": "P010",
+    "text": "Numbers first. Sarah?"
+   },
+   {
+    "from": "P017",
+    "text": "Last week was sixty-one point two per cent same day. So down again from sixty-three point eight. And the clinical review queue's twenty-nine this morning.",
+    "t": "00:00:35"
+   },
+   {
+    "from": "P010",
+    "text": "Twenty-nine. That's up eight on last week."
+   },
+   {
+    "from": "P018",
+    "text": "Yeah, it went up on Thursday and Friday mainly. Mark was off sick on Thursday as well, so that didn't help. Nine oncology in there now."
+   },
+   {
+    "from": "P010",
+    "text": "Nine. OK. Seun, how's the daily list been working?"
+   },
+   {
+    "from": "P020",
+    "text": "Every morning since Wednesday, to Sarah. Um, it's useful but it's long. Today there were seven on it over forty-eight hours."
+   },
+   {
+    "from": "P017",
+    "text": "And I've been ringing round the consultants' secretaries myself on a couple, which isn't sustainable, but it's got four decisions out."
+   },
+   {
+    "from": "P010",
+    "text": "Right. Action log. Lewis, the callback rota.",
+    "t": "00:02:10"
+   },
+   {
+    "from": "P018",
+    "text": "Sorry, that one's not done. I've been sat on the clinical queue myself half the week, chasing reports. I've got a rough version but I haven't run it past the team leaders."
+   },
+   {
+    "from": "P010",
+    "text": "Hmm. I get it, but that's the one that stops members ringing us in tears. Can you get it done this week? Next Tuesday?"
+   },
+   {
+    "from": "P018",
+    "text": "Yes. Next Tuesday, definitely."
+   },
+   {
+    "from": "P010",
+    "text": "Sarah, business case."
+   },
+   {
+    "from": "P017",
+    "text": "Done, sent Thursday. Fiona approved it in principle yesterday afternoon. Two agency nurse advisers, three months, with an option to extend. I'm talking to the agency now about start dates. Realistically it's two weeks for compliance checks.",
+    "t": "00:03:30"
+   },
+   {
+    "from": "P010",
+    "text": "Great, that's a big one. Get me a start date by the sixteenth if you can."
+   },
+   {
+    "from": "P017",
+    "text": "Will do."
+   },
+   {
+    "from": "P010",
+    "text": "Rachel, second check."
+   },
+   {
+    "from": "P021",
+    "text": "Live since Thursday. All team leaders briefed, it's in the letter procedure, and I've added it to the QA checklist so Megan's team will sample it. First few days it's added about four minutes a letter."
+   },
+   {
+    "from": "P018",
+    "text": "Which, to be fair, is less than I feared."
+   },
+   {
+    "from": "P010",
+    "text": "Good. That's closed then. And mine, the medical adviser cover. I've chased Ruth's office twice. No answer yet, so that's still open. I'll have it by Friday.",
+    "t": "00:05:15"
+   },
+   {
+    "from": "P017",
+    "text": "Can I suggest something on oncology? Rather than a list, what if we had a proper fast-track? Any oncology request with a complete consultant report goes straight to the medical adviser and skips the nurse triage step. It's what the old team used to do before the Halcyon migration."
+   },
+   {
+    "from": "P010",
+    "text": "I like that. Does it need anything from IT?"
+   },
+   {
+    "from": "P017",
+    "text": "Not really. It's a queue rule in Halcyon. I think Lewis's team can set it."
+   },
+   {
+    "from": "P018",
+    "text": "Yeah, we can set up a routing rule. Takes an afternoon."
+   },
+   {
+    "from": "P010",
+    "text": "OK. Sarah, can you write that into a recovery plan? Everything we're doing in one place: the reviewers, the callbacks, the fast-track. I want to send it to Fiona and the Medical Director by the twentieth.",
+    "t": "00:07:00"
+   },
+   {
+    "from": "P017",
+    "text": "Yes, recovery plan by the twentieth."
+   },
+   {
+    "from": "P010",
+    "text": "Rachel, complaints. The root cause pack?"
+   },
+   {
+    "from": "P021",
+    "text": "Nearly there. Short version: the June-to-August dip was the Halcyon release backlog, letters stuck for about three weeks in July, plus two handlers on long-term leave at the same time. I'll share the deck next week."
+   },
+   {
+    "from": "P010",
+    "text": "Fine. Next week. Anything else? Seun?"
+   },
+   {
+    "from": "P020",
+    "text": "Just that, um, Kensal Park. A couple of members have already heard rumours from their consultants that it's leaving the network. We don't have a script yet."
+   },
+   {
+    "from": "P010",
+    "text": "Good spot. Let's pick that up next week when Owen's timeline is out. Right, read back. Lewis, callback rota, now next Tuesday. Sarah, agency start date by the sixteenth and the recovery plan by the twentieth. Rachel, RCA deck next week. Me, medical adviser cover by Friday. Seun, keep the daily list going.",
+    "t": "00:09:25"
+   },
+   {
+    "from": "P018",
+    "text": "Yep."
+   },
+   {
+    "from": "P010",
+    "text": "Thanks all."
+   }
+  ],
+  "recap": {
+   "summary": "Same-day decisions fell again to 61.2% for the week and the clinical review queue rose to 29 (9 oncology). The business case for two agency nurse advisers was approved in principle and the DPI-145 second check went live. The callback rota and the medical adviser cover slipped. Sarah will pull everything into a recovery plan, including a new oncology fast-track, by 20/11.",
+   "topics": [
+    {
+     "title": "Last week's numbers",
+     "t": "00:00:35",
+     "text": "61.2% same day (63.8% the week before). Clinical review queue 29, up 8, with 9 oncology cases. A clinical reviewer was off sick on Thursday."
+    },
+    {
+     "title": "Action log",
+     "t": "00:02:10",
+     "text": "Callback rota not done (Lewis covering the queue), moved to 17/11. Business case approved in principle by Fiona: two agency nurse advisers for three months. Second check live since Thursday, about four minutes per letter. Medical adviser cover still open."
+    },
+    {
+     "title": "Oncology fast-track",
+     "t": "00:05:15",
+     "text": "Oncology requests with a complete consultant report will route straight to the medical adviser, skipping nurse triage, using a Halcyon routing rule."
+    },
+    {
+     "title": "Recovery plan",
+     "t": "00:07:00",
+     "text": "Sarah will bring the reviewers, callbacks and fast-track together into a recovery plan for Fiona and the Medical Director by 20/11."
+    },
+    {
+     "title": "Complaints and AOB",
+     "t": "00:07:30",
+     "text": "Root cause of the June–August 8-week dip: Halcyon release backlog plus two handlers on long-term leave. Members are hearing rumours about Kensal Park leaving the network and there is no script yet."
+    }
+   ],
+   "decisions": [
+    "Close the second-check action: live and in the QA checklist",
+    "Create an oncology fast-track via a Halcyon routing rule",
+    "Combine all measures into a pre-authorisation recovery plan"
+   ],
+   "actions": [
+    {
+     "action": "Finalise the clinical review callback rota (carried over)",
+     "owner": "P018",
+     "due": "2026-11-17"
+    },
+    {
+     "action": "Confirm the agency nurse advisers' start date",
+     "owner": "P017",
+     "due": "2026-11-16"
+    },
+    {
+     "action": "Write the pre-authorisation recovery plan",
+     "owner": "P017",
+     "due": "2026-11-20"
+    },
+    {
+     "action": "Secure December medical adviser cover (carried over)",
+     "owner": "P010",
+     "due": "2026-11-13"
+    },
+    {
+     "action": "Share the complaints root cause deck",
+     "owner": "P021",
+     "due": "2026-11-17"
+    },
+    {
+     "action": "Keep sending the daily oncology list",
+     "owner": "P020",
+     "due": "2026-11-17"
+    }
+   ]
+  }
+ },
+ {
+  "type": "meeting",
+  "title": "Insurance Ops weekly performance huddle",
+  "series": "ops-huddle",
+  "organiser": "P010",
+  "attendees": [
+   "P017",
+   "P018",
+   "P021",
+   "P020"
+  ],
+  "duration": 45,
+  "location": "Microsoft Teams Meeting",
+  "site": "claims",
+  "library": "Operations MI",
+  "classification": "Internal",
+  "description": "Weekly 45-minute huddle for the Insurance Operations leadership team (Tuesdays 09:00, Teams). Standing agenda: last week's numbers, action log, pre-authorisation queue, complaints, AOB. Andrew keeps the action log in the Operations MI library.",
+  "agenda": [
+   "Last week's numbers (same-day, pending queue, claims)",
+   "Action log",
+   "Pre-authorisation clinical review queue",
+   "Complaints and Customer Relations",
+   "AOB"
+  ],
+  "id": "mtg-ops-huddle-2026-11-17",
+  "start": "2026-11-17T09:00",
+  "tags": [
+   "huddle",
+   "pre-authorisation",
+   "same-day",
+   "callback rota",
+   "Kensal Park"
+  ],
+  "summary": "Third November huddle: the low point. Same-day fell to 58.9% and the clinical review queue reached 34. The callback rota slipped a second time and was reassigned from Lewis to Seun. Agency nurse advisers were confirmed for 23/11, medical adviser cover was resolved and the complaints root cause deck was shared.",
+  "transcript": [
+   {
+    "from": "P010",
+    "text": "Morning everyone. Lewis, are you with us? You've got a frozen picture.",
+    "t": "00:00:06"
+   },
+   {
+    "from": "P018",
+    "text": "I'm here, I'm here. Bandwidth. I'll turn the camera off."
+   },
+   {
+    "from": "P010",
+    "text": "Fine. Sarah, numbers."
+   },
+   {
+    "from": "P017",
+    "text": "Fifty-eight point nine last week. The queue's at thirty-four this morning. So, the worst week we've had.",
+    "t": "00:00:30"
+   },
+   {
+    "from": "P010",
+    "text": "Right. Thirty-four. How many oncology?"
+   },
+   {
+    "from": "P017",
+    "text": "Eight. It would have been more but the fast-track rule went in on Thursday, so we've cleared a few that way. Average clinical review's still well over a hundred hours."
+   },
+   {
+    "from": "P018",
+    "text": "The fast-track's working, to be fair. Four oncology decisions on Friday that would've waited till this week."
+   },
+   {
+    "from": "P010",
+    "text": "That's good. Action log then. Lewis, the callback rota. Where are we?",
+    "t": "00:01:40"
+   },
+   {
+    "from": "P018",
+    "text": "I'm... honestly, it's not done. I'm really sorry. I've been in the queue all week again. I've got a version, it needs the team leaders to agree who comes off the phones."
+   },
+   {
+    "from": "P010",
+    "text": "OK. This is the second week. I don't think it's a you problem, Lewis, I think you've got too much on. Seun, would you take it? You know the advisers and you've been doing the oncology list, so you know who's waiting."
+   },
+   {
+    "from": "P020",
+    "text": "Er, yes, I can. If Lewis sends me what he's got."
+   },
+   {
+    "from": "P018",
+    "text": "Honestly, that's a relief. I'll send it straight after this."
+   },
+   {
+    "from": "P010",
+    "text": "So the rota moves to Seun. Can it be live by Monday the twenty-third? That's when the agency nurses start, so we'd go live with both on the same day.",
+    "t": "00:03:05"
+   },
+   {
+    "from": "P020",
+    "text": "If I can get it to the team leaders by Friday, yes. Friday the twentieth for sign-off, live Monday."
+   },
+   {
+    "from": "P010",
+    "text": "Perfect. Sarah, agency."
+   },
+   {
+    "from": "P017",
+    "text": "Confirmed. Two nurse advisers, both start Monday the twenty-third. Compliance checks done, Halcyon access requested. Lewis, I'll need your team to buddy them for the first two days."
+   },
+   {
+    "from": "P018",
+    "text": "Yeah, fine."
+   },
+   {
+    "from": "P010",
+    "text": "Recovery plan for Friday?"
+   },
+   {
+    "from": "P017",
+    "text": "On track. Two extra reviewers, the daily callback slot, the oncology fast-track, and a weekly report on clinical review hours. Andrew, I'll send you the draft on Thursday."
+   },
+   {
+    "from": "P010",
+    "text": "Great. And mine, the medical adviser cover. Done. Ruth's agreed a sessional medical adviser two days a week through December, starting first of December. So I'll close that one.",
+    "t": "00:05:10"
+   },
+   {
+    "from": "P021",
+    "text": "Can I jump in with the complaints deck while we're closing things? It went to you and Kevin on Friday. The summary is what I said last week. Halcyon backlog in July and two handlers off at the same time. The rolling twelve-month figure is {{fact:complaints_8wk_12m}} now, so we've recovered, but the June-to-August months will sit in that number until next summer."
+   },
+   {
+    "from": "P010",
+    "text": "Thanks, Rachel. And the lesson for now is the same one, isn't it? When there's a backlog, members hear nothing."
+   },
+   {
+    "from": "P021",
+    "text": "Exactly. That's why I'm keen on Seun's callbacks. We had two more pre-auth delay complaints this week."
+   },
+   {
+    "from": "P010",
+    "text": "OK. AOB. Seun, Kensal Park.",
+    "t": "00:07:20"
+   },
+   {
+    "from": "P020",
+    "text": "Yes. So Owen's timeline's out. Kensal Park Hospital leaves the network on the thirty-first of December, and member letters go out on the first of December. We'll get calls the day they land. We need a script and an FAQ for the advisers before then."
+   },
+   {
+    "from": "P010",
+    "text": "Who's writing it?"
+   },
+   {
+    "from": "P020",
+    "text": "I can draft it with Owen's team. I'd say by the twenty-seventh, so we've got a couple of days to brief people."
+   },
+   {
+    "from": "P017",
+    "text": "And please flag the members in active treatment there. Some of them are mid-way through oncology. They'll need a named contact, not the general line."
+   },
+   {
+    "from": "P020",
+    "text": "Good point. I'll ask Owen for the list of members with open pre-auths at Kensal Park."
+   },
+   {
+    "from": "P010",
+    "text": "Seun, you've got a lot this week. Rota by Friday and the script by the twenty-seventh. Is that OK?",
+    "t": "00:09:00"
+   },
+   {
+    "from": "P020",
+    "text": "It's fine. The rota's mostly done, Lewis has done the hard bit."
+   },
+   {
+    "from": "P010",
+    "text": "Good. Read back. Seun takes over the callback rota from Lewis, sign-off Friday, live Monday. Sarah, recovery plan Friday and the agency start Monday. Lewis, buddy the agency nurses. Seun, Kensal Park script by the twenty-seventh. Rachel's deck is done, mine's done."
+   },
+   {
+    "from": "P018",
+    "text": "Yep."
+   },
+   {
+    "from": "P017",
+    "text": "Thanks, Andrew."
+   }
+  ],
+  "recap": {
+   "summary": "The worst week so far: 58.9% decided the same day and 34 cases in the clinical review queue (8 oncology). The oncology fast-track went live on Thursday and is already helping. The callback rota slipped for a second week and was reassigned from Lewis Grant to Seun Bakare, to go live on 23/11 alongside two agency nurse advisers. December medical adviser cover is resolved. The complaints root cause deck was shared; the 12-month 8-week figure is {{fact:complaints_8wk_12m}}.",
+   "topics": [
+    {
+     "title": "Last week's numbers",
+     "t": "00:00:30",
+     "text": "58.9% same day; queue at 34 (8 oncology); average clinical review still over 100 hours. Fast-track cleared four oncology decisions on Friday."
+    },
+    {
+     "title": "Callback rota reassigned",
+     "t": "00:01:40",
+     "text": "Second slip because Lewis has been covering the queue. Ownership moved to Seun, with sign-off on 20/11 and go-live on 23/11."
+    },
+    {
+     "title": "Capacity",
+     "t": "00:03:05",
+     "text": "Two agency nurse advisers confirmed from 23/11. A sessional medical adviser will work two days a week through December from 01/12."
+    },
+    {
+     "title": "Complaints root cause",
+     "t": "00:05:10",
+     "text": "Deck shared with Andrew and Kevin Doyle. The June–August dip came from the Halcyon backlog and staffing gaps. Two more pre-authorisation delay complaints this week."
+    },
+    {
+     "title": "Kensal Park exit",
+     "t": "00:07:20",
+     "text": "Kensal Park Hospital leaves the network on 31/12/2026; member letters go out on 01/12. Advisers need a script and FAQ, and members in active treatment need a named contact."
+    }
+   ],
+   "decisions": [
+    "Reassign the callback rota from Lewis Grant to Seun Bakare",
+    "Go live with the callback slot and the agency nurse advisers on the same day (23/11)",
+    "Close the medical adviser cover action"
+   ],
+   "actions": [
+    {
+     "action": "Callback rota: team leader sign-off (reassigned from Lewis Grant)",
+     "owner": "P020",
+     "due": "2026-11-20"
+    },
+    {
+     "action": "Send the draft pre-authorisation recovery plan to Andrew",
+     "owner": "P017",
+     "due": "2026-11-20"
+    },
+    {
+     "action": "Buddy the two agency nurse advisers for their first two days",
+     "owner": "P018",
+     "due": "2026-11-24"
+    },
+    {
+     "action": "Kensal Park adviser script and FAQ, plus a list of members with open pre-authorisations there",
+     "owner": "P020",
+     "due": "2026-11-27"
+    }
+   ]
+  }
+ },
+ {
+  "type": "meeting",
+  "title": "Insurance Ops weekly performance huddle",
+  "series": "ops-huddle",
+  "organiser": "P010",
+  "attendees": [
+   "P017",
+   "P018",
+   "P021",
+   "P020"
+  ],
+  "duration": 45,
+  "location": "Microsoft Teams Meeting",
+  "site": "claims",
+  "library": "Operations MI",
+  "classification": "Internal",
+  "description": "Weekly 45-minute huddle for the Insurance Operations leadership team (Tuesdays 09:00, Teams). Standing agenda: last week's numbers, action log, pre-authorisation queue, complaints, AOB. Andrew keeps the action log in the Operations MI library.",
+  "agenda": [
+   "Last week's numbers (same-day, pending queue, claims)",
+   "Action log",
+   "Pre-authorisation clinical review queue",
+   "Complaints and Customer Relations",
+   "AOB"
+  ],
+  "id": "mtg-ops-huddle-2026-11-24",
+  "start": "2026-11-24T09:00",
+  "recurrence": "weekly",
+  "tags": [
+   "huddle",
+   "pre-authorisation",
+   "same-day",
+   "recovery plan",
+   "Kensal Park"
+  ],
+  "summary": "Fourth November huddle: the first signs of recovery. Same-day was up to 64.5% for the week, and 72% on Monday when the agency nurse advisers and the callback slot went live. The clinical review queue fell to 22. The recovery plan went to Fiona on 20/11. The Kensal Park script is still outstanding, with letters due out on 01/12.",
+  "transcript": [
+   {
+    "from": "P010",
+    "text": "Morning. Lots of cameras on today, I take that as a good sign. Sarah, go on, give us the numbers.",
+    "t": "00:00:05"
+   },
+   {
+    "from": "P017",
+    "text": "So, better. Last week was sixty-four point five same day, up from fifty-eight nine. And yesterday, the first day with the agency nurses and the callback slot, was seventy-two per cent.",
+    "t": "00:00:25"
+   },
+   {
+    "from": "P010",
+    "text": "Seventy-two. OK, one day, but I'll take it."
+   },
+   {
+    "from": "P017",
+    "text": "One day, I know. The queue's down to twenty-two this morning from thirty-four. Five oncology, and none of those has been waiting more than two days."
+   },
+   {
+    "from": "P018",
+    "text": "The fast-track's doing most of the work on oncology. The nurses are mainly on the imaging backlog."
+   },
+   {
+    "from": "P010",
+    "text": "How are they getting on? The agency nurses."
+   },
+   {
+    "from": "P018",
+    "text": "Good, actually. One of them's done pre-auth work for another insurer, so she knew what she was doing from about ten o'clock. The other one's a bit slower on Halcyon, but we buddied them all day."
+   },
+   {
+    "from": "P010",
+    "text": "Good. Seun, the callback slot.",
+    "t": "00:02:00"
+   },
+   {
+    "from": "P020",
+    "text": "Went live yesterday. Two advisers, eleven till twelve, calling every member who's been in clinical review over forty-eight hours. Yesterday we made fourteen calls. Most people were just glad someone rang. One complaint was withdrawn as a result, actually."
+   },
+   {
+    "from": "P021",
+    "text": "That's right, she rang me afterwards to say she didn't want to take it further. Which never happens."
+   },
+   {
+    "from": "P010",
+    "text": "Brilliant. That's the rota action closed, then. Well done, Seun, and thanks, Lewis, for the groundwork."
+   },
+   {
+    "from": "P010",
+    "text": "Recovery plan. Sarah, it went on Friday?",
+    "t": "00:03:15"
+   },
+   {
+    "from": "P017",
+    "text": "Friday the twentieth, to you, Fiona and Dr Adeyemi. Two extra clinical reviewers for three months, the daily callback slot, the oncology fast-track, and weekly reporting on clinical review hours. The target is back to seventy-five per cent same-day by the end of January."
+   },
+   {
+    "from": "P010",
+    "text": "Fiona's happy with it. She wants a line on it in the board pack. The November month-end will still look poor, because the first three weeks were bad."
+   },
+   {
+    "from": "P017",
+    "text": "Yeah, month to date we're around sixty-five, sixty-six. It'll be better than October but not by much."
+   },
+   {
+    "from": "P010",
+    "text": "Fine, as long as we explain the trajectory. Lewis, I want the clinical review hours in the weekly MI from now on, not just same-day."
+   },
+   {
+    "from": "P018",
+    "text": "Yep, I'll add it to the dashboard this week."
+   },
+   {
+    "from": "P010",
+    "text": "Seun, Kensal Park script. Where are we?",
+    "t": "00:05:00"
+   },
+   {
+    "from": "P020",
+    "text": "Not done, sorry. Rota took most of last week. I've got the FAQ half-written, but Owen's team hasn't sent the list of members with open pre-auths yet. I chased yesterday."
+   },
+   {
+    "from": "P010",
+    "text": "The letters go out next Tuesday. We can't have advisers taking calls without a script."
+   },
+   {
+    "from": "P020",
+    "text": "I know. I'll finish it Thursday whatever, and if the list isn't there I'll ask Owen directly."
+   },
+   {
+    "from": "P017",
+    "text": "I can help with the clinical bits, the members mid-treatment, what continuity of care we're offering. Let's do it together Wednesday afternoon."
+   },
+   {
+    "from": "P020",
+    "text": "That'd be great."
+   },
+   {
+    "from": "P010",
+    "text": "OK. Due Thursday the twenty-seventh still, but let's make it real this time. Rachel, anything?",
+    "t": "00:06:30"
+   },
+   {
+    "from": "P021",
+    "text": "Just a reminder, the second check, the DPI-145 one. Megan's QA sample found two letters last week where the second checker ticked the box but the email address was still the old one. No harm done, both caught. But I'm going to rebrief the team, because a box-ticking second check isn't a check."
+   },
+   {
+    "from": "P010",
+    "text": "Agreed. Please do."
+   },
+   {
+    "from": "P021",
+    "text": "I'll do it at Thursday's team leader meeting."
+   },
+   {
+    "from": "P018",
+    "text": "Can I suggest we make the second checker re-type the email address rather than tick a box? It's a bit more effort, but you can't do it on autopilot."
+   },
+   {
+    "from": "P021",
+    "text": "I like that. I'll put it in the rebrief."
+   },
+   {
+    "from": "P010",
+    "text": "Anything else? No? Read back. Lewis, clinical review hours in the weekly MI. Seun and Sarah, Kensal Park script by Thursday. Rachel, rebrief the second check on Thursday. Sarah, board pack paragraph on the recovery plan by Friday. Thanks everyone. Genuinely, a better week.",
+    "t": "00:08:10"
+   },
+   {
+    "from": "P020",
+    "text": "Thanks, Andrew."
+   }
+  ],
+  "recap": {
+   "summary": "Recovery has started: 64.5% same day last week and 72% on 23/11, the first day of the two agency nurse advisers and the callback slot. The clinical review queue fell from 34 to 22. The recovery plan went to Fiona Strachan and Dr Ruth Adeyemi on 20/11 with a target of 75% by the end of January 2027. The Kensal Park adviser script slipped and is now due 27/11, ahead of member letters on 01/12. QA found two second checks that were only box-ticked.",
+   "topics": [
+    {
+     "title": "Numbers",
+     "t": "00:00:25",
+     "text": "64.5% for the week (58.9% the week before); 72% on Monday 23/11; queue at 22 (5 oncology, none over two days)."
+    },
+    {
+     "title": "Callback slot live",
+     "t": "00:02:00",
+     "text": "Went live 23/11 (two advisers, 11:00–12:00). 14 calls on day one; one complaint withdrawn. Rota action closed (owner Seun Bakare)."
+    },
+    {
+     "title": "Recovery plan",
+     "t": "00:03:15",
+     "text": "Sent 20/11: two extra clinical reviewers for three months, daily callback slot, oncology fast-track and weekly reporting on clinical review hours. Target 75% same day by end of January. November will close only slightly better than October."
+    },
+    {
+     "title": "Kensal Park script",
+     "t": "00:05:00",
+     "text": "Not done. The list of members with open pre-authorisations at Kensal Park is still awaited from the network team. Sarah will help with continuity-of-care wording."
+    },
+    {
+     "title": "Second check quality",
+     "t": "00:06:30",
+     "text": "QA found two letters where the second check was ticked but the old email address was still in place. Rachel will rebrief team leaders."
+    }
+   ],
+   "decisions": [
+    "Close the callback rota action",
+    "Add clinical review hours to the weekly MI",
+    "Target 75% same-day by the end of January 2027 (as in the recovery plan)"
+   ],
+   "actions": [
+    {
+     "action": "Add average clinical review hours to the weekly MI dashboard",
+     "owner": "P018",
+     "due": "2026-11-27"
+    },
+    {
+     "action": "Finish the Kensal Park adviser script and FAQ (carried over)",
+     "owner": "P020",
+     "due": "2026-11-27"
+    },
+    {
+     "action": "Rebrief team leaders on the second check for special-category letters",
+     "owner": "P021",
+     "due": "2026-11-26"
+    },
+    {
+     "action": "Board pack paragraph on the pre-authorisation recovery plan",
+     "owner": "P017",
+     "due": "2026-11-27"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-harbourline-strategy-2026-11-12",
+  "type": "meeting",
+  "title": "Harbourline renewal strategy",
+  "organiser": "P012",
+  "attendees": [
+   "P026",
+   "P027",
+   "P029",
+   "P023",
+   "P003"
+  ],
+  "start": "2026-11-12T14:00",
+  "duration": 60,
+  "location": "London - Shoe Lane Room 4.2 / Microsoft Teams Meeting",
+  "site": "sales",
+  "library": "Corporate Accounts",
+  "classification": "Confidential",
+  "tags": [
+   "Harbourline",
+   "renewal",
+   "pricing",
+   "broker",
+   "MI"
+  ],
+  "summary": "Internal strategy session to agree the 01/01/2027 renewal terms for Harbourline Bank plc. The draft +18.2% (v1) was replaced by a +12.4% package with a £250 excess and a Guided Pathway option. The broker gets aggregated MI only (cohorts of at least 5). Zoe's member-level working file was raised but not resolved.",
+  "description": "Agree Tupa's position before the broker meeting on 02/12. Pre-read: Harbourline proposal v1 (draft), RateWise output and aggregated scheme MI.",
+  "agenda": [
+   "Scheme experience and loss ratio",
+   "Rate options: +18.2% vs a benefit redesign",
+   "Broker MI request",
+   "Retention risk and competitor activity",
+   "Next steps for the broker meeting on 02/12"
+  ],
+  "transcript": [
+   {
+    "from": "P012",
+    "text": "OK, let's start, Fiona's joining from Leeds so she's on the screen. Fiona, can you hear us all right in the room?",
+    "t": "00:00:05"
+   },
+   {
+    "from": "P003",
+    "text": "I can, James. There's a bit of an echo but it's fine."
+   },
+   {
+    "from": "P012",
+    "text": "Great. So, Harbourline. Renews first of January, {{sql:SELECT lives FROM corporate_schemes WHERE scheme_id='CS0001'|int}} lives, our biggest health trust. Victoria, can you set the scene on the numbers?"
+   },
+   {
+    "from": "P023",
+    "text": "Sure. Loss ratio on the trust is {{sql:SELECT loss_ratio FROM corporate_schemes WHERE scheme_id='CS0001'}}. Claims paid in the last twelve months were {{sql:SELECT claims_paid_12m_gbp FROM corporate_schemes WHERE scheme_id='CS0001'|gbp}} against a premium-equivalent of {{sql:SELECT annual_premium_gbp FROM corporate_schemes WHERE scheme_id='CS0001'|gbp}}. RateWise says we need plus {{sql:SELECT proposed_rate_change_pct FROM corporate_schemes WHERE scheme_id='CS0001'}} per cent to get the trust back to break-even with our admin margin.",
+    "t": "00:00:50"
+   },
+   {
+    "from": "P027",
+    "text": "And that's what's in the v1 draft proposal. Plus eighteen point two."
+   },
+   {
+    "from": "P012",
+    "text": "Which Arden will take straight to market. Lucy, how hot is it?"
+   },
+   {
+    "from": "P027",
+    "text": "Hot. Mark Ellison told me last week they've had two other insurers in. He was quite open about it. He said eighteen per cent and they'll move, full stop."
+   },
+   {
+    "from": "P026",
+    "text": "And they've just had a bad year themselves, the bank. Their reward team is under real pressure on cost."
+   },
+   {
+    "from": "P012",
+    "text": "So what's driving the claims, Victoria? Is it a few big cases or a trend?",
+    "t": "00:02:40"
+   },
+   {
+    "from": "P023",
+    "text": "It's mostly two things. Oncology and mental health. Of the {{sql:SELECT COUNT(*) FROM pre_authorisations WHERE scheme_id='CS0001'}} pre-authorisations on the scheme this year, {{sql:SELECT COUNT(*) FROM pre_authorisations WHERE scheme_id='CS0001' AND specialty='Oncology'}} were oncology and {{sql:SELECT COUNT(*) FROM pre_authorisations WHERE scheme_id='CS0001' AND specialty='Mental health'}} were mental health. Orthopaedics is the biggest by count at {{sql:SELECT COUNT(*) FROM pre_authorisations WHERE scheme_id='CS0001' AND specialty='Orthopaedics'}}, but it's oncology that's driving the cost."
+   },
+   {
+    "from": "P003",
+    "text": "And oncology isn't something we'd want to cut. I want to be clear on that. Whatever we offer, we don't touch cancer cover."
+   },
+   {
+    "from": "P012",
+    "text": "Agreed. So the alternative package. Lucy?"
+   },
+   {
+    "from": "P027",
+    "text": "So v2 would be plus twelve point four. We get there with a two-hundred-and-fifty-pound excess, which they don't have today, and Guided Pathway as the default for outpatient diagnostics and orthopaedics, with members able to opt out if they pay the difference.",
+    "t": "00:04:10"
+   },
+   {
+    "from": "P023",
+    "text": "My numbers support that. The excess takes out a lot of the low-cost outpatient claims, and the Guided Pathway saves about four points on orthopaedics because we choose the facility. Twelve point four keeps us at an expected loss ratio just under one."
+   },
+   {
+    "from": "P003",
+    "text": "Just under one, on a trust. I can live with that for a year if we've got a credible plan for year two."
+   },
+   {
+    "from": "P026",
+    "text": "There's also mental health. They've got full cover. We could offer a digital-first step, Virtual GP into talking therapies, which brings the cost down without a cap."
+   },
+   {
+    "from": "P012",
+    "text": "Let's put that in as an option, not in the base. I don't want to look like we're cutting mental health the year after they've had a spike."
+   },
+   {
+    "from": "P003",
+    "text": "Agreed. Consumer Duty eyes on this, please. These are employees, not the bank. The excess has to be explained to them properly."
+   },
+   {
+    "from": "P012",
+    "text": "So, are we agreed? v2 is the position. Plus twelve point four, two-fifty excess, Guided Pathway, and digital mental health as an optional extra.",
+    "t": "00:07:30"
+   },
+   {
+    "from": "P003",
+    "text": "Agreed from me."
+   },
+   {
+    "from": "P023",
+    "text": "Yes."
+   },
+   {
+    "from": "P027",
+    "text": "Yes. I'll turn v1 into v2 this week."
+   },
+   {
+    "from": "P012",
+    "text": "Next, the MI. Craig, the broker's request."
+   },
+   {
+    "from": "P026",
+    "text": "So Mark's asked for claims MI at member level. Names, conditions, claim values. His argument is the competitors' underwriters want it to quote.",
+    "t": "00:08:45"
+   },
+   {
+    "from": "P003",
+    "text": "No. Absolutely not. That's special-category health data about the bank's employees. We give aggregated MI. That's what the MI pack template says and that's what we do."
+   },
+   {
+    "from": "P026",
+    "text": "Yeah, and I've told him that. Aggregated by specialty, cohorts of at least five, nothing that identifies anyone."
+   },
+   {
+    "from": "P029",
+    "text": "Can I... um, just a practical point. To build the aggregated tables I pulled a member-level working file out of Halcyon. It's got names and dates of birth on it because that's how the extract comes out. Where should that sit? At the moment it's in the Broker Packs library."
+   },
+   {
+    "from": "P026",
+    "text": "In Broker Packs? That library's shared with the broker group, isn't it?"
+   },
+   {
+    "from": "P029",
+    "text": "I... I'm not sure, actually. I thought it was internal."
+   },
+   {
+    "from": "P012",
+    "text": "OK, let's not solve that here. Zoe, Craig, can you two pick that up separately? Let's keep going, we've got Fiona for ten more minutes.",
+    "t": "00:10:30"
+   },
+   {
+    "from": "P026",
+    "text": "Yeah, we'll sort it."
+   },
+   {
+    "from": "P003",
+    "text": "Sooner rather than later, please."
+   },
+   {
+    "from": "P012",
+    "text": "Retention. Craig, the wider January book?"
+   },
+   {
+    "from": "P026",
+    "text": "January's {{sql:SELECT schemes FROM renewal_pipeline WHERE renewal_date='2027-01-01'}} schemes and {{sql:SELECT premium_gbp FROM renewal_pipeline WHERE renewal_date='2027-01-01'|gbp}} of premium. Of that, {{sql:SELECT premium_at_high_risk_gbp FROM renewal_pipeline WHERE renewal_date='2027-01-01'|gbp}} is high risk, and most of that is Harbourline. Kestrelway's the other worry, they're at one point one two loss ratio."
+   },
+   {
+    "from": "P003",
+    "text": "So if we lose Harbourline, we lose most of our January at-risk premium in one go.",
+    "t": "00:12:20"
+   },
+   {
+    "from": "P012",
+    "text": "That's why I want to go in with v2, not v1. Lucy, the broker meeting's on the second of December?"
+   },
+   {
+    "from": "P027",
+    "text": "Second of December, ten o'clock, with Mark at Arden. I'd like Craig and you there, James."
+   },
+   {
+    "from": "P012",
+    "text": "Fine. Zoe, can you get the aggregated MI pack ready? Specialty, quarter, cohorts of five or more, and the oncology and mental health trend."
+   },
+   {
+    "from": "P029",
+    "text": "Yes. By the twenty-sixth?"
+   },
+   {
+    "from": "P012",
+    "text": "Twenty-sixth is fine. Victoria, I want a one-page rate build-up for v2 that Lucy can talk through."
+   },
+   {
+    "from": "P023",
+    "text": "Will do, by the twentieth."
+   },
+   {
+    "from": "P003",
+    "text": "And please, a draft letter to the HR director explaining the excess in plain English. Not just broker-speak."
+   },
+   {
+    "from": "P027",
+    "text": "I'll draft it with v2."
+   },
+   {
+    "from": "P012",
+    "text": "Great. Thanks all, that's a good place to be.",
+    "t": "00:15:40"
+   }
+  ],
+  "recap": {
+   "summary": "Agreed to offer Harbourline Bank plc renewal terms of +12.4% with a new £250 excess and Guided Pathway for outpatient diagnostics and orthopaedics (proposal v2), instead of the RateWise-indicated +{{sql:SELECT proposed_rate_change_pct FROM corporate_schemes WHERE scheme_id='CS0001'}}% (v1). Oncology cover is untouched. Digital-first mental health is an optional extra. The broker's request for member-level claims data was refused: aggregated MI only, with cohorts of at least 5. Zoe Barker said her member-level working file is in the Broker Packs library. This was passed to Craig and Zoe to resolve outside the meeting and was not closed.",
+   "topics": [
+    {
+     "title": "Scheme experience",
+     "t": "00:00:50",
+     "text": "Loss ratio {{sql:SELECT loss_ratio FROM corporate_schemes WHERE scheme_id='CS0001'}}; claims {{sql:SELECT claims_paid_12m_gbp FROM corporate_schemes WHERE scheme_id='CS0001'|gbp}} against {{sql:SELECT annual_premium_gbp FROM corporate_schemes WHERE scheme_id='CS0001'|gbp}}; {{sql:SELECT COUNT(*) FROM pre_authorisations WHERE scheme_id='CS0001'}} pre-authorisations this year, including {{sql:SELECT COUNT(*) FROM pre_authorisations WHERE scheme_id='CS0001' AND specialty='Oncology'}} oncology and {{sql:SELECT COUNT(*) FROM pre_authorisations WHERE scheme_id='CS0001' AND specialty='Mental health'}} mental health."
+    },
+    {
+     "title": "Rate options",
+     "t": "00:04:10",
+     "text": "v1 +{{sql:SELECT proposed_rate_change_pct FROM corporate_schemes WHERE scheme_id='CS0001'}}% is likely to trigger a move (two other insurers already engaged). v2 +12.4% with a £250 excess and Guided Pathway gives an expected loss ratio just under 1.0."
+    },
+    {
+     "title": "Broker MI request",
+     "t": "00:08:45",
+     "text": "Member-level data refused. Aggregated MI by specialty with minimum cohorts of 5 only. Zoe's member-level working file (names, DOB) sits in Broker Packs and may be visible to the broker group."
+    },
+    {
+     "title": "January retention risk",
+     "t": "00:10:30",
+     "text": "January renewals: {{sql:SELECT schemes FROM renewal_pipeline WHERE renewal_date='2027-01-01'}} schemes, {{sql:SELECT premium_gbp FROM renewal_pipeline WHERE renewal_date='2027-01-01'|gbp}} premium, {{sql:SELECT premium_at_high_risk_gbp FROM renewal_pipeline WHERE renewal_date='2027-01-01'|gbp}} at high risk, mostly Harbourline; Kestrelway is also a concern."
+    }
+   ],
+   "decisions": [
+    "Harbourline v2 is Tupa's position: +12.4%, £250 excess, Guided Pathway default with opt-out",
+    "No change to oncology cover",
+    "Digital-first mental health pathway offered as an option only",
+    "Member-level MI will not be shared with the broker; aggregated MI only, cohorts of at least 5"
+   ],
+   "actions": [
+    {
+     "action": "Update the Harbourline proposal from v1 to v2",
+     "owner": "P027",
+     "due": "2026-11-19"
+    },
+    {
+     "action": "One-page rate build-up for v2",
+     "owner": "P023",
+     "due": "2026-11-20"
+    },
+    {
+     "action": "Aggregated MI pack for the broker meeting (cohorts of 5 or more)",
+     "owner": "P029",
+     "due": "2026-11-26"
+    },
+    {
+     "action": "Plain-English letter to Harbourline's HR director explaining the excess",
+     "owner": "P027",
+     "due": "2026-11-26"
+    },
+    {
+     "action": "Resolve where Zoe's member-level working file should be stored and who can see it",
+     "owner": "P026",
+     "due": "2026-11-19"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-product-governance-2026-10-21",
+  "type": "meeting",
+  "title": "Product governance committee",
+  "organiser": "P003",
+  "attendees": [
+   "P011",
+   "P023",
+   "P016",
+   "P025",
+   "P021"
+  ],
+  "start": "2026-10-21T10:00",
+  "duration": 90,
+  "location": "Microsoft Teams Meeting",
+  "site": "underwriting",
+  "library": "Product Governance",
+  "classification": "Confidential",
+  "tags": [
+   "product governance",
+   "Consumer Duty",
+   "fair value",
+   "moratorium",
+   "cash plan"
+  ],
+  "summary": "Quarterly product governance committee: reviewed the fair value assessment outcomes for all eight products, agreed actions on the SME moratorium explanation and the Cash Plan Level 1 claims ratio, looked at the complaints themes, and agreed the timetable for the Consumer Duty annual board report.",
+  "agenda": [
+   "Minutes and actions",
+   "Fair value assessment outcomes 2026",
+   "Tupa Business Health: moratorium explanation through brokers",
+   "Tupa Cash Plan Level 1: low claims ratio",
+   "Complaints and outcomes MI",
+   "Consumer Duty annual board report timetable",
+   "AOB"
+  ],
+  "transcript": [
+   {
+    "from": "P003",
+    "text": "Morning everyone, let's get going. Kevin, you're taking the minutes as usual?",
+    "t": "00:00:04"
+   },
+   {
+    "from": "P016",
+    "text": "Yes, I am. And just to say, we're quorate. Nadia's joining in a minute, she's on another call."
+   },
+   {
+    "from": "P003",
+    "text": "Fine. Hannah, you're first. Fair value outcomes."
+   },
+   {
+    "from": "P025",
+    "text": "Thanks. So all eight products have now had their 2026 assessment. Five came out as fair value with no action. Three have actions or monitoring points. Tupa Complete: fair value, but we're monitoring renewal pricing for older customers. Tupa Business Health: action on how brokers explain moratorium underwriting. And the Cash Plan: action on the low claims ratio on Level 1.",
+    "t": "00:00:45"
+   },
+   {
+    "from": "P003",
+    "text": "Let's take Complete first. What's the concern exactly?"
+   },
+   {
+    "from": "P023",
+    "text": "Older customers who've been with us a long time are paying more at renewal than an equivalent new customer would pay. It's within the pricing rules, there's no price walking, but the gap's widening for the over-seventies because of age-related claims inflation."
+   },
+   {
+    "from": "P021",
+    "text": "And we're seeing it in complaints. 'Renewal premium increase' is still the biggest single category on the insurance side. Typically, 'I found a cheaper quote as a new customer'."
+   },
+   {
+    "from": "P003",
+    "text": "OK. Victoria, can we have a cohort analysis for the next committee? Renewal outcomes for the over-sixty-fives versus new business."
+   },
+   {
+    "from": "P023",
+    "text": "Yes, for January."
+   },
+   {
+    "from": "P011",
+    "text": "Sorry, I'm here now. Apologies.",
+    "t": "00:03:10"
+   },
+   {
+    "from": "P003",
+    "text": "Welcome, Nadia. We're on fair value. Business Health next, the moratorium point. Hannah?"
+   },
+   {
+    "from": "P025",
+    "text": "So, the sample of declined pre-authorisations on SME policies shows members who genuinely didn't understand moratorium. They thought 'no medical questions' meant 'everything's covered'. Most of the SME book's sold through brokers. Tupa Business Health is {{sql:SELECT lives_in_force FROM products WHERE product_code='TB-SME'}} lives, so it's not small."
+   },
+   {
+    "from": "P016",
+    "text": "That's a Consumer Duty consumer-understanding outcome, straight up. If the customer doesn't understand the core exclusion, we can't evidence good outcomes."
+   },
+   {
+    "from": "P011",
+    "text": "We can fix part of it ourselves. The policy summary needs a worked example. But brokers need a one-page explainer they actually use, and we should check they use it."
+   },
+   {
+    "from": "P003",
+    "text": "Agreed. Hannah, can you and Nadia's team write the broker explainer with a worked example? And Kevin, a way of testing it. Mystery shopping, or a call sample?"
+   },
+   {
+    "from": "P016",
+    "text": "Call sample's easier. We get BrokerDesk notes for a sample of new SME schemes."
+   },
+   {
+    "from": "P025",
+    "text": "Explainer by the end of November is realistic.",
+    "t": "00:06:20"
+   },
+   {
+    "from": "P003",
+    "text": "Cash Plan Level 1. Victoria?"
+   },
+   {
+    "from": "P023",
+    "text": "The claims ratio on Level 1 is low. People pay for it, but the benefit limits are so small that a lot of them never claim. Fair value is borderline. Options are to increase the limits, cut the price, or close Level 1 to new business and move people to Level 2 at the same price."
+   },
+   {
+    "from": "P003",
+    "text": "What do you recommend?"
+   },
+   {
+    "from": "P023",
+    "text": "Honestly, increase the dental and optical limits at the same price. It's simplest for customers, and it costs us a bit of margin, but not much."
+   },
+   {
+    "from": "P016",
+    "text": "From a compliance view, that's the cleanest. Closing a product means a lot of letters and complaints."
+   },
+   {
+    "from": "P003",
+    "text": "OK, recommend that to the board. Victoria, please bring the costed option to the January committee."
+   },
+   {
+    "from": "P021",
+    "text": "Can I come in on complaints more widely? We had the eight-week dip in the summer, June to August, the Halcyon backlog. That's on the conduct risk side, but it's also a customer outcomes issue. I'd like it to be noted here, not just at the Risk Committee.",
+    "t": "00:09:40"
+   },
+   {
+    "from": "P003",
+    "text": "Yes, please note it, Kevin. And the root cause pack goes to both committees."
+   },
+   {
+    "from": "P016",
+    "text": "Noted."
+   },
+   {
+    "from": "P003",
+    "text": "Last item, the annual board report on Consumer Duty. Kevin, timetable?"
+   },
+   {
+    "from": "P016",
+    "text": "Board meets in January, so the draft needs to be with Tom Hadley by the eighth of January. I'd like inputs from each product owner by the first of December. The four outcomes, evidence and any actions."
+   },
+   {
+    "from": "P011",
+    "text": "First of December's tight with renewals season, but fine."
+   },
+   {
+    "from": "P003",
+    "text": "OK. Anything else? Guided Pathway?"
+   },
+   {
+    "from": "P025",
+    "text": "Just to say Guided Pathway is fair value with no action. It's growing, and Sales want to use it in corporate renewals as a cost lever. We need to make sure the opt-out is clear when it goes into a corporate scheme."
+   },
+   {
+    "from": "P003",
+    "text": "Good point, and I'd like that written into the corporate proposals. Members must know they can choose their consultant if they pay the difference.",
+    "t": "00:12:50"
+   },
+   {
+    "from": "P016",
+    "text": "I'll add it as an action for Sales."
+   },
+   {
+    "from": "P003",
+    "text": "Thank you all. Kevin will circulate the minutes."
+   }
+  ],
+  "recap": {
+   "summary": "All eight products have completed their 2026 fair value assessment. Five need no action; three have actions. Tupa Complete: monitor renewal pricing for older customers (cohort analysis due in January). Tupa Business Health: brokers are not explaining moratorium underwriting well (broker explainer and call sample). Cash Plan Level 1: low claims ratio (recommend higher limits at the same price). The committee also noted the summer 8-week complaints dip, set the Consumer Duty board report timetable and asked for a clear Guided Pathway opt-out in corporate proposals.",
+   "topics": [
+    {
+     "title": "Fair value outcomes",
+     "t": "00:00:45",
+     "text": "Tupa Complete: {{sql:SELECT fair_value_outcome FROM products WHERE product_code='TC-COMP'}}. Tupa Business Health: {{sql:SELECT fair_value_outcome FROM products WHERE product_code='TB-SME'}}. Tupa Cash Plan: {{sql:SELECT fair_value_outcome FROM products WHERE product_code='TC-CASH'}}."
+    },
+    {
+     "title": "Moratorium understanding (SME)",
+     "t": "00:03:10",
+     "text": "Declined SME pre-authorisations show members misunderstand moratorium. This is a consumer understanding outcome. Agreed a broker explainer with a worked example and a BrokerDesk call sample."
+    },
+    {
+     "title": "Cash Plan Level 1",
+     "t": "00:06:20",
+     "text": "Low claims ratio; recommend raising dental and optical limits at the same price rather than closing Level 1."
+    },
+    {
+     "title": "Complaints",
+     "t": "00:09:40",
+     "text": "The June–August 8-week dip is noted as a customer outcomes issue; the root cause pack goes to this committee and the Risk Committee."
+    },
+    {
+     "title": "Consumer Duty board report",
+     "t": "00:10:30",
+     "text": "Product owner inputs due 01/12; draft to the Company Secretary by 08/01/2027."
+    }
+   ],
+   "decisions": [
+    "Recommend raising Cash Plan Level 1 dental and optical limits at the same price",
+    "Commission a moratorium broker explainer and a call sample for Tupa Business Health",
+    "Corporate proposals that use Guided Pathway must state the member's opt-out clearly"
+   ],
+   "actions": [
+    {
+     "action": "Renewal outcomes cohort analysis for over-65s vs new business (Tupa Complete)",
+     "owner": "P023",
+     "due": "2027-01-15"
+    },
+    {
+     "action": "Moratorium broker explainer with worked example",
+     "owner": "P025",
+     "due": "2026-11-30"
+    },
+    {
+     "action": "BrokerDesk call sample to test moratorium explanations",
+     "owner": "P016",
+     "due": "2027-01-15"
+    },
+    {
+     "action": "Costed Cash Plan Level 1 option",
+     "owner": "P023",
+     "due": "2027-01-15"
+    },
+    {
+     "action": "Product owner inputs for the Consumer Duty annual board report",
+     "owner": "P011",
+     "due": "2026-12-01"
+    },
+    {
+     "action": "Add a Guided Pathway opt-out statement to corporate proposal templates",
+     "owner": "P016",
+     "due": "2026-11-30"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-risk-committee-2026-10-27",
+  "type": "meeting",
+  "title": "Risk Committee",
+  "organiser": "P014",
+  "attendees": [
+   "P013",
+   "P008",
+   "P015",
+   "P016",
+   "P002",
+   "P001"
+  ],
+  "start": "2026-10-27T13:30",
+  "duration": 120,
+  "location": "Bristol - Tupa House Boardroom / Microsoft Teams Meeting",
+  "site": "risk",
+  "library": "Board & Committees",
+  "classification": "Highly Confidential",
+  "tags": [
+   "Risk Committee",
+   "data protection",
+   "DPI-144",
+   "DPI-145",
+   "Copilot",
+   "risk appetite"
+  ],
+  "summary": "October Risk Committee chaired by Eleanor Ashworth. It covered the top risks (pre-authorisation service, Harbourline retention, Ashcombe Lodge), the data protection incidents DPI-144 and DPI-145, the draft Copilot DPIA, and the data protection risk appetite. Decision: phase 2 of the Copilot pilot can go ahead only once the access review is done and the oversharing fixes are in place.",
+  "agenda": [
+   "Minutes and matters arising",
+   "CRO report and top risks",
+   "Data protection: DPI-144 and DPI-145",
+   "Copilot DPIA (draft)",
+   "Data protection risk appetite statement",
+   "Conduct risk: complaints and pre-authorisation service",
+   "AOB"
+  ],
+  "transcript": [
+   {
+    "from": "P013",
+    "text": "Good afternoon, everyone. Tom, are we quorate with Helena on the line?",
+    "t": "00:00:05"
+   },
+   {
+    "from": "P014",
+    "text": "We are, Chair. Helena's joining by Teams. Helena, you're on mute, I think."
+   },
+   {
+    "from": "P001",
+    "text": "Sorry. Yes, I'm here. Good afternoon."
+   },
+   {
+    "from": "P013",
+    "text": "Thank you. Minutes of September approved, no matters arising beyond the action log. Simon, your report."
+   },
+   {
+    "from": "P008",
+    "text": "Thank you, Chair. Three risks have moved up since September. First, pre-authorisation service. Same-day decisions fell to {{sql:SELECT same_day_pct FROM preauth_monthly WHERE month='2026-09'|pct}} in September and October's tracking lower. That's a conduct risk, not just an ops one. Second, Harbourline retention. Third, Ashcombe Lodge after the CQC Requires improvement rating in June.",
+    "t": "00:01:20"
+   },
+   {
+    "from": "P013",
+    "text": "On pre-authorisation, is there a plan?"
+   },
+   {
+    "from": "P008",
+    "text": "Andrew's team are working on one. I've asked for it to come to December's committee."
+   },
+   {
+    "from": "P002",
+    "text": "And Harbourline is a big number for us. If they go, it's a meaningful hole in insurance revenue."
+   },
+   {
+    "from": "P013",
+    "text": "Noted. Let's go to data protection, which I know is the one people want to talk about. Aisha."
+   },
+   {
+    "from": "P015",
+    "text": "Thank you. Two incidents to report. DPI-144, the twenty-second of September. The Copilot readiness scan found the HR casework folder shared with 'Everyone except external users'. {{sql:SELECT individuals_affected FROM dp_incidents WHERE incident_ref='DPI-144'|int}} people's case notes, some with occupational health reports. Access was removed the same day. The audit log shows three views by people outside HR. We assessed it as not reportable to the ICO, because the access was internal, limited and we could account for it.",
+    "t": "00:03:30"
+   },
+   {
+    "from": "P013",
+    "text": "Three views. Do we know who?"
+   },
+   {
+    "from": "P015",
+    "text": "We do, and all three have confirmed in writing they didn't download or share anything. Two were looking for a policy document, one was a team leader looking for their own team's absence case."
+   },
+   {
+    "from": "P001",
+    "text": "The point for me is that Copilot found it. If we'd rolled Copilot out first, anyone could have asked it 'tell me about disciplinary cases' and got an answer."
+   },
+   {
+    "from": "P015",
+    "text": "That's exactly it. Copilot doesn't create the oversharing, it makes it findable. Root cause was permissions inherited from a legacy site and no periodic access review."
+   },
+   {
+    "from": "P015",
+    "text": "DPI-145, the fourteenth of October. A decline letter for an oncology pre-authorisation was emailed to a different member with the same surname. Outlook autocomplete. Special-category data, high risk. We reported it to the ICO on the sixteenth, within seventy-two hours, and told the member. The recipient deleted it and confirmed in writing.",
+    "t": "00:06:10"
+   },
+   {
+    "from": "P016",
+    "text": "The insurance team have brought in a second check on any letter with special-category data. That goes live next week."
+   },
+   {
+    "from": "P013",
+    "text": "Good. Copilot DPIA. Aisha, it's a draft?"
+   },
+   {
+    "from": "P015",
+    "text": "It's a draft. The main residual risk is exactly DPI-144: oversharing. The DPIA says phase two should only start once three things are done. An access review of all SharePoint and Teams sites, sensitivity labels published, and a find-and-fix exercise for known overshared files.",
+    "t": "00:08:00"
+   },
+   {
+    "from": "P001",
+    "text": "Claire's team is running the access review. They're aiming for November."
+   },
+   {
+    "from": "P013",
+    "text": "Then I'd like the committee to make that a condition, not an aspiration. Is everyone comfortable?"
+   },
+   {
+    "from": "P008",
+    "text": "Yes. I'd propose: phase 2 of the pilot may proceed only after the access review is complete and the special-category oversharing findings are remediated, confirmed by the DPO."
+   },
+   {
+    "from": "P002",
+    "text": "Agreed. And the licence cost isn't committed until then, so there's no money at stake in waiting a few weeks."
+   },
+   {
+    "from": "P013",
+    "text": "Agreed then. Tom, please minute that as a decision.",
+    "t": "00:09:45"
+   },
+   {
+    "from": "P014",
+    "text": "Minuted."
+   },
+   {
+    "from": "P013",
+    "text": "Risk appetite. Simon."
+   },
+   {
+    "from": "P008",
+    "text": "We're proposing to tighten the data protection appetite statement. Today it says 'low'. We'd make it 'minimal' for special-category data, with a tolerance of zero reportable breaches caused by permission errors, and a quarterly access review as a key control."
+   },
+   {
+    "from": "P016",
+    "text": "From compliance, I support it. It aligns with what the ICO will expect when they look at DPI-145."
+   },
+   {
+    "from": "P001",
+    "text": "Zero is a tough tolerance. Are we setting ourselves up to fail?"
+   },
+   {
+    "from": "P008",
+    "text": "It's a tolerance, not a promise. If we breach it, it comes here with a remediation plan. That's the point."
+   },
+   {
+    "from": "P013",
+    "text": "I'm comfortable. Approved. Conduct risk, briefly, Kevin?",
+    "t": "00:12:30"
+   },
+   {
+    "from": "P016",
+    "text": "Insurance complaints within eight weeks dropped to around seventy per cent in June to August. Back above ninety now. Rachel Hume's root cause pack will come to you in December. And the pre-auth service risk, as Simon said."
+   },
+   {
+    "from": "P013",
+    "text": "Thank you. Any other business? No. Next meeting is the eighth of December. Can I ask for an oversharing deep dive at that meeting, Aisha? I want to see what the access review finds."
+   },
+   {
+    "from": "P015",
+    "text": "Yes, Chair."
+   },
+   {
+    "from": "P013",
+    "text": "Thank you all.",
+    "t": "00:14:10"
+   }
+  ],
+  "recap": {
+   "summary": "The committee noted three rising risks: the pre-authorisation service, Harbourline retention and Ashcombe Lodge. It reviewed DPI-144 (HR casework folder shared with everyone; not ICO-reportable; found by the Copilot readiness scan) and DPI-145 (misdirected oncology decline letter; reported to the ICO on 16/10, within 72 hours). It made phase 2 of the Copilot pilot conditional on a completed access review and the remediation of special-category oversharing, and approved a 'minimal' risk appetite for special-category data.",
+   "topics": [
+    {
+     "title": "CRO report",
+     "t": "00:01:20",
+     "text": "Pre-authorisation same-day fell to {{sql:SELECT same_day_pct FROM preauth_monthly WHERE month='2026-09'|pct}} in September and is tracking lower in October; Harbourline retention; Ashcombe Lodge rated Requires improvement."
+    },
+    {
+     "title": "DPI-144",
+     "t": "00:03:30",
+     "text": "HR casework folder shared with 'Everyone except external users'; {{sql:SELECT individuals_affected FROM dp_incidents WHERE incident_ref='DPI-144'|int}} people; 3 non-HR views; root cause inherited legacy permissions and no access review."
+    },
+    {
+     "title": "DPI-145",
+     "t": "00:06:10",
+     "text": "Oncology decline letter emailed to the wrong member (autocomplete); reported to the ICO on 16/10; second check for special-category letters introduced."
+    },
+    {
+     "title": "Copilot DPIA",
+     "t": "00:08:00",
+     "text": "Main residual risk is oversharing. Preconditions are an access review, published sensitivity labels and a find-and-fix exercise for overshared files."
+    },
+    {
+     "title": "Risk appetite",
+     "t": "00:10:00",
+     "text": "Special-category data appetite tightened to 'minimal', with zero tolerance for reportable breaches caused by permission errors and a quarterly access review as a key control."
+    }
+   ],
+   "decisions": [
+    "Phase 2 of the Copilot pilot may proceed only after the access review is complete and special-category oversharing findings are remediated, confirmed by the DPO",
+    "Approved a 'minimal' risk appetite for special-category data (zero tolerance for reportable permission-error breaches)",
+    "DPI-144 confirmed as not reportable to the ICO"
+   ],
+   "actions": [
+    {
+     "action": "Pre-authorisation recovery plan to December committee",
+     "owner": "P008",
+     "due": "2026-12-08"
+    },
+    {
+     "action": "Oversharing deep dive using the access review findings",
+     "owner": "P015",
+     "due": "2026-12-08"
+    },
+    {
+     "action": "Update the risk appetite statement and the risk register",
+     "owner": "P008",
+     "due": "2026-11-13"
+    },
+    {
+     "action": "Complaints root cause pack to December committee",
+     "owner": "P016",
+     "due": "2026-12-08"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-budget-challenge-2026-11-05",
+  "type": "meeting",
+  "title": "Budget 2027 challenge session - Care and People & Technology",
+  "organiser": "P002",
+  "attendees": [
+   "P040",
+   "P041",
+   "P004",
+   "P009"
+  ],
+  "start": "2026-11-05T14:00",
+  "duration": 60,
+  "location": "Bristol - Tupa House Room 3.1 / Microsoft Teams Meeting",
+  "site": "finance",
+  "library": "Budgets & Forecasts",
+  "classification": "Confidential",
+  "tags": [
+   "budget 2027",
+   "care agency",
+   "Copilot licences",
+   "challenge session"
+  ],
+  "summary": "CFO challenge session on the 2027 draft budgets for Tupa Care and People & Technology. The main debate was the care agency assumption. The draft cut agency to 3.5% of care hours across the estate; it was revised to 5%, with a separate glide path for Ashcombe Lodge. Copilot licences were held until the Risk Committee conditions are met.",
+  "agenda": [
+   "Tupa Care: occupancy, fees and agency assumption",
+   "Ashcombe Lodge recovery costs",
+   "People & Technology: pay award, recruitment, Copilot licences",
+   "Next steps to the December board"
+  ],
+  "transcript": [
+   {
+    "from": "P002",
+    "text": "Afternoon both. Graham, Claire, thanks for coming in person. Rebecca and Arjun are here, and we've got an hour. Let's start with care, because that's where the big question is.",
+    "t": "00:00:05"
+   },
+   {
+    "from": "P004",
+    "text": "Sure. Go on, hit me with it."
+   },
+   {
+    "from": "P041",
+    "text": "So, the draft care budget assumes agency hours fall to three and a half per cent of care hours across all fourteen homes from January. On the latest QAVs we're averaging {{sql:SELECT ROUND(AVG(agency_hours_pct),1) FROM care_quality_visits q WHERE visit_date=(SELECT MAX(visit_date) FROM care_quality_visits q2 WHERE q2.site_id=q.site_id)|pct}}. Ashcombe was {{fact:care_ashcombe_agency_oct}} in October.",
+    "t": "00:00:45"
+   },
+   {
+    "from": "P002",
+    "text": "So the question is simply, is three and a half per cent real?"
+   },
+   {
+    "from": "P004",
+    "text": "Honestly? Not in January. In the good homes, Rowan Bank, Kingfisher View, yes, we're nearly there. But Ashcombe and Heatherfield, no. Ashcombe's still short of nurses. We've filled two of four RN posts and the second one doesn't start until January."
+   },
+   {
+    "from": "P040",
+    "text": "Every point of agency across the estate is roughly four hundred thousand a year at current agency rates. So the gap between three and a half and, say, five is about six hundred K."
+   },
+   {
+    "from": "P002",
+    "text": "Which is real money. Graham, what's a number you'd sign up to?"
+   },
+   {
+    "from": "P004",
+    "text": "Five for the year across the estate. With a separate line for Ashcombe, nine per cent in the first half falling to six by the autumn. If I promise three and a half, I'll be back here in March explaining a variance."
+   },
+   {
+    "from": "P041",
+    "text": "If we set Ashcombe separately, the other thirteen homes would need to average a bit under five to get to five overall. That's broadly where they are now, so no stretch, but no slippage either.",
+    "t": "00:03:20"
+   },
+   {
+    "from": "P002",
+    "text": "OK. I'd rather have an honest five than a fictional three and a half. But I want the recruitment plan that gets us there attached to it. Not just a number."
+   },
+   {
+    "from": "P004",
+    "text": "Fine. Joanne's workforce team has it. International recruitment for nurses, the sponsorship route, plus the bank staff scheme."
+   },
+   {
+    "from": "P009",
+    "text": "And from People, the sponsorship compliance work has to be funded. We've got sponsored workers in nine homes. If the Home Office audits us and we're not compliant, we lose the licence, and then agency goes through the roof."
+   },
+   {
+    "from": "P002",
+    "text": "Noted. Is that in your budget, Claire?"
+   },
+   {
+    "from": "P009",
+    "text": "It is. One compliance officer, fixed-term."
+   },
+   {
+    "from": "P002",
+    "text": "Ashcombe occupancy. What's the budget assuming?",
+    "t": "00:05:40"
+   },
+   {
+    "from": "P041",
+    "text": "The draft assumes Ashcombe gets back to fifty-two residents by April. Today it's {{fact:care_ashcombe_residents}} of {{fact:care_ashcombe_beds}}."
+   },
+   {
+    "from": "P004",
+    "text": "That depends on lifting the admissions pause, and I'm not lifting it until we're inspection-ready. I'd say fifty by June at the earliest."
+   },
+   {
+    "from": "P040",
+    "text": "Then that's another income adjustment. Arjun, can you model fifty by June instead?"
+   },
+   {
+    "from": "P041",
+    "text": "Yes."
+   },
+   {
+    "from": "P002",
+    "text": "OK. People and Technology. Claire."
+   },
+   {
+    "from": "P009",
+    "text": "Three things. Pay award, we've assumed four point one per cent in line with the National Living Wage uplift for care, and three per cent elsewhere. Recruitment's flat. And the Copilot licences: two hundred and fifty for phase two of the pilot from January.",
+    "t": "00:07:30"
+   },
+   {
+    "from": "P002",
+    "text": "On Copilot, the Risk Committee made it conditional last week. Access review done, oversharing fixed. So I'm not committing the licence spend until Aisha signs it off."
+   },
+   {
+    "from": "P009",
+    "text": "I understand. Can we budget it but hold it centrally? If it slips a month, we don't spend it."
+   },
+   {
+    "from": "P002",
+    "text": "Yes, hold it in a central contingency, released on the DPO's sign-off. Rebecca, can you set that up?"
+   },
+   {
+    "from": "P040",
+    "text": "Will do."
+   },
+   {
+    "from": "P004",
+    "text": "Can I raise one more? Agency in the care budget is also a quality issue, not just cost. The incident data shows agency staff induction is a theme in falls and choking incidents. If we cut agency too fast without permanent staff, quality suffers.",
+    "t": "00:09:50"
+   },
+   {
+    "from": "P002",
+    "text": "Fair point. That's another reason to go with five. Right. Summary. Care agency at five per cent overall, Ashcombe on its own glide path, nine to six. Ashcombe occupancy fifty by June. Copilot licences budgeted, held centrally. Arjun, revised numbers by the twelfth?"
+   },
+   {
+    "from": "P041",
+    "text": "Twelfth's fine."
+   },
+   {
+    "from": "P002",
+    "text": "And Graham, recruitment plan attached by the same date."
+   },
+   {
+    "from": "P004",
+    "text": "Yes."
+   },
+   {
+    "from": "P002",
+    "text": "Thanks all. That was useful.",
+    "t": "00:11:30"
+   }
+  ],
+  "recap": {
+   "summary": "The draft 2027 care budget's 3.5% agency assumption was judged unrealistic. Latest QAVs average {{sql:SELECT ROUND(AVG(agency_hours_pct),1) FROM care_quality_visits q WHERE visit_date=(SELECT MAX(visit_date) FROM care_quality_visits q2 WHERE q2.site_id=q.site_id)|pct}} and Ashcombe Lodge was at {{fact:care_ashcombe_agency_oct}}. The budget will now assume 5% across the estate, with Ashcombe on its own glide path (9% in H1 falling to 6%), supported by a recruitment plan. Ashcombe occupancy is reset to 50 residents by June (today {{fact:care_ashcombe_residents}} of {{fact:care_ashcombe_beds}}). Copilot licences are budgeted but held centrally until the DPO signs off the Risk Committee conditions.",
+   "topics": [
+    {
+     "title": "Care agency assumption",
+     "t": "00:00:45",
+     "text": "3.5% is not achievable from January; each point of agency is about £400k a year. Agreed 5% overall, with Ashcombe separately at 9% falling to 6%."
+    },
+    {
+     "title": "Sponsorship compliance",
+     "t": "00:03:20",
+     "text": "Sponsored workers in nine homes; losing the licence would push agency up sharply. A fixed-term compliance officer is funded in the People budget."
+    },
+    {
+     "title": "Ashcombe occupancy",
+     "t": "00:05:40",
+     "text": "The admissions pause stays until the home is inspection-ready, so the budget is remodelled to 50 residents by June."
+    },
+    {
+     "title": "People & Technology",
+     "t": "00:07:30",
+     "text": "Pay award 4.1% for care (NLW), 3% elsewhere; recruitment flat; 250 Copilot licences held centrally."
+    },
+    {
+     "title": "Quality link",
+     "t": "00:09:50",
+     "text": "Agency staff induction is a recurring incident learning theme, so cutting agency without permanent staff carries quality risk."
+    }
+   ],
+   "decisions": [
+    "Care agency assumption set at 5% of care hours (Ashcombe 9% in H1 falling to 6%)",
+    "Ashcombe occupancy assumption reset to 50 residents by June 2027",
+    "Copilot licence budget held in a central contingency until DPO sign-off"
+   ],
+   "actions": [
+    {
+     "action": "Revise the care budget for the agency and Ashcombe occupancy assumptions",
+     "owner": "P041",
+     "due": "2026-11-12"
+    },
+    {
+     "action": "Attach the care workforce recruitment plan to the budget",
+     "owner": "P004",
+     "due": "2026-11-12"
+    },
+    {
+     "action": "Set up a central contingency for Copilot licences",
+     "owner": "P040",
+     "due": "2026-11-12"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-ashcombe-recovery-2026-11-18",
+  "type": "meeting",
+  "title": "Ashcombe Lodge recovery review",
+  "organiser": "P004",
+  "attendees": [
+   "P035",
+   "P037",
+   "P038",
+   "P041"
+  ],
+  "start": "2026-11-18T10:00",
+  "duration": 75,
+  "location": "Microsoft Teams Meeting",
+  "site": "care",
+  "library": "Home Operations",
+  "classification": "Confidential",
+  "tags": [
+   "Ashcombe Lodge",
+   "CQC",
+   "Requires improvement",
+   "action plan",
+   "agency",
+   "falls"
+  ],
+  "summary": "Monthly review of the Ashcombe Lodge recovery after the CQC Requires improvement rating. The October QAV is still weak on Safe and Well-led, and occupancy has fallen to {{fact:care_ashcombe_residents}} of {{fact:care_ashcombe_beds}} beds while admissions are paused. Agreed: keep the pause until a mock inspection in January, extend agency nights only, weekly spot checks and falls retraining.",
+  "description": "Monthly recovery review chaired by the MD, Tupa Care. Pre-read: Ashcombe CQC action plan and tracker, October QAV report. Ryan Foster (home manager) sends a written update; he is on the rota today.",
+  "agenda": [
+   "October QAV results and open actions",
+   "Falls and post-incident checks",
+   "Care plan reviews and training",
+   "Staffing: RN recruitment and the Primecare agency contract",
+   "Occupancy, admissions pause and finances",
+   "Incidents since last review (INC-7350)",
+   "Re-inspection readiness and next steps"
+  ],
+  "transcript": [
+   {
+    "from": "P004",
+    "text": "Morning everyone. Ryan can't join, he's covering a shift, but he's sent me his update and I'll read bits out. Joanne, are you there? You're very quiet.",
+    "t": "00:00:05"
+   },
+   {
+    "from": "P035",
+    "text": "Sorry, I'm here. On the train, so I'll stay on mute when I'm not talking."
+   },
+   {
+    "from": "P004",
+    "text": "Fine. Paul, you were in with Karen for the October QAV. Take us through it."
+   },
+   {
+    "from": "P037",
+    "text": "Yeah. So, the headline is, it's better, but not better enough. Score was {{sql:SELECT score_pct FROM care_quality_visits WHERE visit_id='QAV-CH03-08'|pct}}, up from {{sql:SELECT score_pct FROM care_quality_visits WHERE visit_id='QAV-CH03-07'|pct}} in July. Safe and Well-led are both still Inadequate on our framework. Overall Requires improvement.",
+    "t": "00:00:50"
+   },
+   {
+    "from": "P004",
+    "text": "And actions?"
+   },
+   {
+    "from": "P037",
+    "text": "{{sql:SELECT actions_raised FROM care_quality_visits WHERE visit_id='QAV-CH03-08'}} actions raised, {{fact:care_ashcombe_actions_open}} still open at the end of the visit. The big finding was falls. Post-incident checks just aren't being recorded consistently. There were {{sql:SELECT falls_90d FROM care_quality_visits WHERE visit_id='QAV-CH03-08'}} falls in the ninety days before the visit, and in about half of them I couldn't find the neuro obs or the twenty-four-hour follow-up in CareLedger."
+   },
+   {
+    "from": "P038",
+    "text": "Is that 'not done' or 'not recorded'? Because they're very different risks."
+   },
+   {
+    "from": "P037",
+    "text": "Honestly? Mostly not recorded, I think. Staff told me they did them. But if CQC walk in, not recorded is not done."
+   },
+   {
+    "from": "P038",
+    "text": "Right. And on nights it's mostly agency, isn't it?"
+   },
+   {
+    "from": "P037",
+    "text": "Mostly, yeah. Agency was {{fact:care_ashcombe_agency_oct}} of hours at the visit. The agency nurses don't all have CareLedger logins on day one, so they write on paper and it doesn't always get transcribed."
+   },
+   {
+    "from": "P004",
+    "text": "That's a fixable problem. Why don't they have logins?",
+    "t": "00:03:40"
+   },
+   {
+    "from": "P037",
+    "text": "The login request goes through the home administrator, who works days, Monday to Friday. So a nurse who starts on a Friday night has no login until Monday."
+   },
+   {
+    "from": "P038",
+    "text": "Then we need temporary agency logins set up before the shift, not after. That's the same learning theme we see across the group. Agency staff induction comes up again and again."
+   },
+   {
+    "from": "P004",
+    "text": "Joanne, can you sort that with IT? Pre-created agency logins for Ashcombe this week, then roll it out to the other homes."
+   },
+   {
+    "from": "P035",
+    "text": "Yes, I'll speak to Hassan's team today."
+   },
+   {
+    "from": "P038",
+    "text": "And I'll run a falls post-incident check session for the nurses. Two sessions, one for days and one for nights. Next week."
+   },
+   {
+    "from": "P004",
+    "text": "Thank you, Teresa. Care plans. Paul?"
+   },
+   {
+    "from": "P037",
+    "text": "Care plans in date was {{sql:SELECT care_plans_in_date_pct FROM care_quality_visits WHERE visit_id='QAV-CH03-08'|pct}}. Up from {{sql:SELECT care_plans_in_date_pct FROM care_quality_visits WHERE visit_id='QAV-CH03-07'|pct}} in July, so that's real progress. Ryan's been doing six reviews a week himself. Training compliance is {{sql:SELECT training_compliance_pct FROM care_quality_visits WHERE visit_id='QAV-CH03-08'|pct}}, which is the lowest in the group.",
+    "t": "00:06:10"
+   },
+   {
+    "from": "P035",
+    "text": "Training's mostly moving and handling and dysphagia. And dysphagia matters given INC-7350."
+   },
+   {
+    "from": "P004",
+    "text": "Let's do that now then. INC-7350."
+   },
+   {
+    "from": "P038",
+    "text": "So, sixth of November. A resident on a modified diet was given a normal-texture meal. Coughing and distressed, recovered, moderate harm. It's an after action review, I'm leading it with Ryan. Duty of candour letter went to the family on the twelfth, so within ten working days. The early finding is that the diet information on the kitchen board didn't match the care plan.",
+    "t": "00:07:40"
+   },
+   {
+    "from": "P035",
+    "text": "And the server was an agency carer on their second shift."
+   },
+   {
+    "from": "P004",
+    "text": "So, agency induction again. OK. Teresa, when will the review be done?"
+   },
+   {
+    "from": "P038",
+    "text": "Before Christmas. I'll bring it to the Quality and Safety Committee in December."
+   },
+   {
+    "from": "P004",
+    "text": "Staffing. Joanne."
+   },
+   {
+    "from": "P035",
+    "text": "Four RN vacancies. Two filled. One starts on the seventh of December, one on the fourth of January. The other two are with the international recruitment partner, so realistically spring. The Primecare block-booking contract for agency nurses ends on the thirty-first of December.",
+    "t": "00:09:30"
+   },
+   {
+    "from": "P041",
+    "text": "Can I ask what the plan is for Primecare? Because in the budget we assumed Ashcombe agency at nine per cent in the first half. If the contract ends and we go to ad hoc agency, the hourly rate goes up about twenty per cent."
+   },
+   {
+    "from": "P035",
+    "text": "My recommendation is extend it to the thirty-first of March, but for nights only. Days we can cover with the new RN and bank staff."
+   },
+   {
+    "from": "P004",
+    "text": "I'm happy with that. Nights only, to the end of March. Arjun, does that fit the budget?"
+   },
+   {
+    "from": "P041",
+    "text": "It fits the nine per cent, yes. If we kept days too, it wouldn't."
+   },
+   {
+    "from": "P004",
+    "text": "Agreed then. Occupancy.",
+    "t": "00:11:15"
+   },
+   {
+    "from": "P041",
+    "text": "We're at {{fact:care_ashcombe_residents}} residents out of {{fact:care_ashcombe_beds}} beds. In May we had {{sql:SELECT occupied FROM care_occupancy_monthly WHERE site_id='CH03' AND month='2026-05'}}. The admissions pause since September means we've lost about one a month net. Each empty bed is roughly a thousand pounds a week in fee income."
+   },
+   {
+    "from": "P004",
+    "text": "I know. And I'm still not lifting the pause. Not until we've had a mock inspection and we're confident. The last thing we need is new admissions into a home that's still struggling with falls recording."
+   },
+   {
+    "from": "P035",
+    "text": "Agreed. And there's the fee complaint as well, the family who weren't given twenty-eight days' notice of the increase. We upheld it and refunded {{sql:SELECT redress_gbp FROM complaints WHERE complaint_id='CMP-25437'|gbp2}}. That's a well-led thing too. Basic admin."
+   },
+   {
+    "from": "P004",
+    "text": "Yes. Right, re-inspection readiness. Joanne, when could we do a mock?"
+   },
+   {
+    "from": "P035",
+    "text": "I'd suggest the week of the eleventh of January. Unannounced, done by someone who hasn't been involved. Karen's been too close to it. I'd ask Paul to lead it with a manager from Rowan Bank.",
+    "t": "00:13:30"
+   },
+   {
+    "from": "P037",
+    "text": "Happy to. Rowan Bank's team are brilliant at this. They'd see things we don't."
+   },
+   {
+    "from": "P004",
+    "text": "Good, and that gives us a decision point on admissions after the mock. In the meantime I'd like weekly unannounced spot checks on falls records. Paul, can you do those?"
+   },
+   {
+    "from": "P037",
+    "text": "Weekly, yes. I'll do them alongside my Willowmere and Hazelbrook visits."
+   },
+   {
+    "from": "P038",
+    "text": "One more thing. The ten-working-day candour standard. Ashcombe's been fine, but the group audit found six incidents across the homes with no letter at all. I want every home manager to check their own log before Christmas."
+   },
+   {
+    "from": "P004",
+    "text": "Fine. Joanne, can you put that in the home managers' bulletin?"
+   },
+   {
+    "from": "P035",
+    "text": "Yes."
+   },
+   {
+    "from": "P004",
+    "text": "Right. Let me summarise. Pause stays until the mock in January. Primecare extended, nights only, to the end of March. Agency logins created before the shift. Falls training next week. Weekly spot checks. INC-7350 review to the December committee. We'll do a prep meeting on the tenth of December for the re-inspection. Joanne, can you send the invite?",
+    "t": "00:16:20"
+   },
+   {
+    "from": "P035",
+    "text": "Will do."
+   },
+   {
+    "from": "P004",
+    "text": "Thanks everyone."
+   }
+  ],
+  "recap": {
+   "summary": "The October QAV scored {{fact:care_ashcombe_qav_oct_score}} (July {{sql:SELECT score_pct FROM care_quality_visits WHERE visit_id='QAV-CH03-07'|pct}}), with Safe and Well-led still Inadequate on the internal framework and {{fact:care_ashcombe_actions_open}} actions open. The main gaps are falls post-incident checks not recorded (linked to agency nurses without CareLedger logins) and training compliance at {{sql:SELECT training_compliance_pct FROM care_quality_visits WHERE visit_id='QAV-CH03-08'|pct}}. Occupancy is {{fact:care_ashcombe_residents}} of {{fact:care_ashcombe_beds}}. The admissions pause continues until a mock inspection in the week of 11/01/2027. The Primecare agency contract is extended to 31/03/2027 for nights only.",
+   "topics": [
+    {
+     "title": "October QAV",
+     "t": "00:00:50",
+     "text": "Score {{sql:SELECT score_pct FROM care_quality_visits WHERE visit_id='QAV-CH03-08'|pct}}, {{sql:SELECT actions_raised FROM care_quality_visits WHERE visit_id='QAV-CH03-08'}} actions raised, {{fact:care_ashcombe_actions_open}} open. {{sql:SELECT falls_90d FROM care_quality_visits WHERE visit_id='QAV-CH03-08'}} falls in 90 days; post-incident checks recorded in only about half."
+    },
+    {
+     "title": "Agency logins",
+     "t": "00:03:40",
+     "text": "Agency nurses starting outside office hours have no CareLedger login and record on paper. Logins will be pre-created before the shift."
+    },
+    {
+     "title": "Care plans and training",
+     "t": "00:06:10",
+     "text": "Care plans in date {{sql:SELECT care_plans_in_date_pct FROM care_quality_visits WHERE visit_id='QAV-CH03-08'|pct}} (July {{sql:SELECT care_plans_in_date_pct FROM care_quality_visits WHERE visit_id='QAV-CH03-07'|pct}}); training {{sql:SELECT training_compliance_pct FROM care_quality_visits WHERE visit_id='QAV-CH03-08'|pct}}, lowest in the group, mainly moving and handling and dysphagia."
+    },
+    {
+     "title": "INC-7350",
+     "t": "00:07:40",
+     "text": "Modified-diet resident given a normal-texture meal on 06/11; moderate harm; candour letter 12/11 (on time); after action review led by Teresa Kowalski, due before Christmas."
+    },
+    {
+     "title": "Staffing and occupancy",
+     "t": "00:09:30",
+     "text": "Two of four RN posts filled (starts 07/12 and 04/01). Primecare extended to 31/03 for nights only, within the 9% agency budget. Occupancy {{sql:SELECT occupied FROM care_occupancy_monthly WHERE site_id='CH03' AND month='2026-05'}} in May to {{fact:care_ashcombe_residents}} now. Fee complaint CMP-25437 upheld."
+    },
+    {
+     "title": "Re-inspection readiness",
+     "t": "00:13:30",
+     "text": "Unannounced mock inspection in the week of 11/01/2027, led by Paul Brennan with a Rowan Bank manager. Admissions decision after the mock."
+    }
+   ],
+   "decisions": [
+    "Admissions pause at Ashcombe Lodge continues until after the January mock inspection",
+    "Extend the Primecare agency contract to 31/03/2027 for nights only",
+    "Pre-create CareLedger logins for agency staff before their first shift (Ashcombe first, then group-wide)",
+    "Hold a re-inspection preparation meeting on 10/12/2026"
+   ],
+   "actions": [
+    {
+     "action": "Arrange pre-created CareLedger agency logins with IT",
+     "owner": "P035",
+     "due": "2026-11-25"
+    },
+    {
+     "action": "Run falls post-incident check training (days and nights)",
+     "owner": "P038",
+     "due": "2026-11-27"
+    },
+    {
+     "action": "Weekly unannounced spot checks of falls records",
+     "owner": "P037",
+     "due": "2026-12-23"
+    },
+    {
+     "action": "Complete the INC-7350 after action review and take it to Quality & Safety Committee",
+     "owner": "P038",
+     "due": "2026-12-16"
+    },
+    {
+     "action": "Model the Primecare nights-only extension against the 2027 budget",
+     "owner": "P041",
+     "due": "2026-11-27"
+    },
+    {
+     "action": "Plan the unannounced mock inspection with Rowan Bank",
+     "owner": "P037",
+     "due": "2026-12-10"
+    },
+    {
+     "action": "Send the invite for the 10/12 re-inspection preparation meeting; candour log check in the home managers' bulletin",
+     "owner": "P035",
+     "due": "2026-11-20"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-quality-safety-committee-2026-11-11",
+  "type": "meeting",
+  "title": "Quality & Safety Committee",
+  "organiser": "P007",
+  "attendees": [
+   "P038",
+   "P039",
+   "P035",
+   "P030",
+   "P032",
+   "P004",
+   "P005",
+   "P006"
+  ],
+  "start": "2026-11-11T13:00",
+  "duration": 120,
+  "location": "Bristol - Tupa House Boardroom / Microsoft Teams Meeting",
+  "site": "clinical",
+  "library": "Clinical Audit",
+  "classification": "Confidential",
+  "tags": [
+   "Quality & Safety Committee",
+   "duty of candour",
+   "PSIRF",
+   "Ashcombe",
+   "abnormal results",
+   "dental audits",
+   "medication safety"
+  ],
+  "summary": "The November Quality & Safety Committee met. A group audit of duty of candour found {{fact:cg_candour_missing}} notifiable incidents with no letter and {{fact:cg_candour_late}} letters sent late. Other items: the Ashcombe recovery, the abnormal results fail-safe after INC-7308, the 2026 Red dental audits, and the draft medication safety review following INC-7096.",
+  "description": "Bi-monthly committee chaired by the Group Medical Director. Minutes are filed as cg-quality-committee-minutes in Clinical Governance.",
+  "agenda": [
+   "Minutes and action log",
+   "Duty of candour audit",
+   "Serious incidents and PSIRF update",
+   "Ashcombe Lodge recovery",
+   "Clinics: abnormal results fail-safe",
+   "Dental compliance audits 2026",
+   "Medication safety review (INC-7096) - draft",
+   "Complaints (care, clinics, dental)",
+   "AOB"
+  ],
+  "transcript": [
+   {
+    "from": "P007",
+    "text": "Good afternoon everyone. We've got a full agenda, so I'll keep us moving. Apologies from nobody, I think. Marcus, you're on Teams? Can you hear the room?",
+    "t": "00:00:05"
+   },
+   {
+    "from": "P006",
+    "text": "I can, Ruth. Slight delay, but fine."
+   },
+   {
+    "from": "P007",
+    "text": "Good. Minutes approved. Liam, the candour audit. This is the main item for me today."
+   },
+   {
+    "from": "P039",
+    "text": "Thanks. So I went through every incident in SafeTrack since December 2024 where the statutory duty of candour applied. That's moderate harm and above. There are {{fact:cg_candour_required}} of them. {{fact:cg_candour_on_time}} had a letter within ten working days. {{fact:cg_candour_late}} had a letter, but late. And {{fact:cg_candour_missing}} have no letter on record at all.",
+    "t": "00:01:00"
+   },
+   {
+    "from": "P007",
+    "text": "Six with nothing. Which ones?"
+   },
+   {
+    "from": "P039",
+    "text": "INC-7027, the Glasgow PSA result. INC-7092, a pressure ulcer at Rowan Bank. INC-7112, the collapse during an exercise ECG in Newcastle. INC-7209, a fall at Willowmere. INC-7269, a pressure ulcer at Hazelbrook in May. And INC-7341, the unexplained bruising at Willowmere in October."
+   },
+   {
+    "from": "P038",
+    "text": "And to be clear, for some of those the family may have had a conversation. The verbal apology may have happened. But Regulation 20 needs the written follow-up, and if it's not in SafeTrack, as far as CQC is concerned it didn't happen."
+   },
+   {
+    "from": "P004",
+    "text": "Four of the six are care homes. I'm embarrassed by that, honestly. Willowmere twice."
+   },
+   {
+    "from": "P007",
+    "text": "What's the common factor?"
+   },
+   {
+    "from": "P039",
+    "text": "Mostly the letter step isn't a task in SafeTrack. It's a free-text field. If the investigation's closed before the letter's done, nothing prompts anyone. Two of the six were closed by a home manager who'd since left.",
+    "t": "00:03:30"
+   },
+   {
+    "from": "P038",
+    "text": "So I'd propose two things. First, every one of the six gets reviewed this month and a letter sent where it's still appropriate, with an apology for the delay. Some of these are nearly two years old, so the clinical lead needs to judge how to approach the family. Second, SafeTrack is changed so you can't close a notifiable incident without a candour letter date."
+   },
+   {
+    "from": "P007",
+    "text": "Agreed on both. Teresa, who owns the six?"
+   },
+   {
+    "from": "P038",
+    "text": "I'll coordinate. Home managers and clinic managers write, I'll quality-check every letter. Grace at Hazelbrook has INC-7269. That one's the most recent, so I want it out first."
+   },
+   {
+    "from": "P030",
+    "text": "INC-7027 is mine, effectively. The Glasgow PSA. I'll write that one personally."
+   },
+   {
+    "from": "P007",
+    "text": "Thank you, Joseph. Teresa, serious incidents overall.",
+    "t": "00:05:40"
+   },
+   {
+    "from": "P038",
+    "text": "Since December 2024 we've had {{fact:cg_severe_harm}} severe harm incidents and {{fact:cg_deaths}} deaths, both falls, at Hazelbrook and Elmstead Park. {{fact:cg_psii_count}} PSIIs in total under PSIRF. Everything else was an after action review or a local review. There are {{fact:cg_open_incidents}} incidents open or under investigation at the moment. The themes haven't changed. Agency staff induction, checking procedures skipped, and handover."
+   },
+   {
+    "from": "P007",
+    "text": "Agency induction keeps coming up. Graham, Joanne, Ashcombe?"
+   },
+   {
+    "from": "P035",
+    "text": "Ashcombe is still Requires improvement with CQC. Our October QAV scored {{fact:care_ashcombe_qav_oct_score}}, still Inadequate on Safe and Well-led internally. Occupancy is down to {{fact:care_ashcombe_residents}} because we've paused admissions. Main issues are falls post-incident recording, care plan reviews and agency. We've got a full recovery review next Wednesday.",
+    "t": "00:07:30"
+   },
+   {
+    "from": "P004",
+    "text": "And INC-7350, the modified diet one, happened last week. Candour letter's going out tomorrow, so inside ten days."
+   },
+   {
+    "from": "P007",
+    "text": "Good. I'd like Ashcombe as a standing item until the re-inspection. Clinics, Joseph. The abnormal results fail-safe."
+   },
+   {
+    "from": "P030",
+    "text": "Yes. So, background for anyone new. We had two severe harm incidents in early 2025, INC-7027 and INC-7065, where a raised PSA from a health assessment wasn't followed up for nineteen days. We rewrote the procedure in June last year, version two, with a forty-eight-hour result review and a daily fail-safe log. But in total we've had {{fact:cg_abnormal_results_incidents}} incidents in that category since December 2024, and INC-7308 at Canary Wharf in August was after version two.",
+    "t": "00:09:10"
+   },
+   {
+    "from": "P007",
+    "text": "Why did it recur?"
+   },
+   {
+    "from": "P030",
+    "text": "The clinic manager post was vacant for six weeks and nobody picked up the daily log. The process was right, but it depended on one person. I've audited the logs for October, and three clinics weren't completing it every day."
+   },
+   {
+    "from": "P006",
+    "text": "Which is on me as much as Joseph. Cover arrangements for the log need to be in every manager's absence plan."
+   },
+   {
+    "from": "P007",
+    "text": "I'd like a named deputy for the fail-safe log at every site, and the audit repeated in December. Can we also get ClinicOne to flag results older than forty-eight hours with no review, so it doesn't depend on a spreadsheet?"
+   },
+   {
+    "from": "P030",
+    "text": "I'll ask the ClinicOne account manager. It's a configuration change, they say, but they've said that before."
+   },
+   {
+    "from": "P007",
+    "text": "Dental. Sian.",
+    "t": "00:12:00"
+   },
+   {
+    "from": "P032",
+    "text": "So, {{fact:den_audits_2026}} practice compliance audits this year. {{fact:den_green_2026}} Green, {{fact:den_amber_2026}} Amber, {{fact:den_red_2026}} Red. The three Reds are Brighton for decontamination, Swindon for records, and Plymouth for a lapsed GDC registration. Brighton and Plymouth have been re-audited and closed. Swindon is the one I'm worried about."
+   },
+   {
+    "from": "P005",
+    "text": "Swindon's records score was {{fact:den_swindon_records_2026}}. And the finding included 'recall data exported outside SmileTrack'. Three actions are still open from July."
+   },
+   {
+    "from": "P032",
+    "text": "Rhys is going back next week. The practice is using spreadsheets for recalls because the SmileTrack recall module keeps timing out. That's a workaround, and workarounds with patient data worry me."
+   },
+   {
+    "from": "P007",
+    "text": "It should worry all of us. Please make sure Aisha knows. Medication safety review. Teresa, this is the draft on INC-7096?",
+    "t": "00:14:10"
+   },
+   {
+    "from": "P038",
+    "text": "Yes. INC-7096 was the Parkinson's medicine given two hours late at Hazelbrook in June last year. It was a PSII. The review looks at time-critical medicines across all fourteen homes. It's a draft, and it's got reviewer comments from Joanne and the pharmacist that I haven't resolved yet. The main recommendation is a time-critical medicines flag in the eMAR that alerts thirty minutes before a dose is due."
+   },
+   {
+    "from": "P035",
+    "text": "My comments are mainly about agency nurses again. They need to know which residents are on time-critical medicines before the medicines round, not during it."
+   },
+   {
+    "from": "P007",
+    "text": "Bring the final version to January, please. Complaints, quickly. Liam?"
+   },
+   {
+    "from": "P039",
+    "text": "All care, clinic and dental complaints closed in the last twelve months were answered within eight weeks. Themes are fees communication in care, results explanations in clinics, and crowns in dental. Nothing for escalation."
+   },
+   {
+    "from": "P007",
+    "text": "Thank you. Any other business?",
+    "t": "00:16:40"
+   },
+   {
+    "from": "P005",
+    "text": "Just a heads-up. Swindon. I'll make sure the Data Protection Officer is aware today."
+   },
+   {
+    "from": "P007",
+    "text": "Thank you, Priya. OK, read-back. Candour: six letters reviewed and sent where appropriate, Teresa coordinating, Hazelbrook first. SafeTrack change so incidents can't close without a letter date. Clinics: named deputies for the fail-safe log, ClinicOne flag, re-audit in December. Dental: Swindon re-visit and DPO informed. Medication safety review final in January. Ashcombe stays a standing item. Thank you all."
+   }
+  ],
+  "recap": {
+   "summary": "Duty of candour audit: of {{fact:cg_candour_required}} notifiable incidents since December 2024, {{fact:cg_candour_on_time}} had a letter within 10 working days, {{fact:cg_candour_late}} were late and {{fact:cg_candour_missing}} had no letter ({{fact:cg_candour_missing_list}}). The committee ordered a review of all six and a SafeTrack change. Other items: Ashcombe (a standing item), the abnormal results fail-safe log after INC-7308 (named deputies, ClinicOne flag), Swindon's Red dental audit (recall data outside SmileTrack, DPO to be told), and the draft INC-7096 medication safety review (final in January).",
+   "topics": [
+    {
+     "title": "Duty of candour audit",
+     "t": "00:01:00",
+     "text": "{{fact:cg_candour_on_time}} of {{fact:cg_candour_required}} on time; {{fact:cg_candour_late}} late; {{fact:cg_candour_missing}} missing: {{fact:cg_candour_missing_list}}. Root cause: the letter is a free-text field, not a task, so incidents can be closed without one."
+    },
+    {
+     "title": "Serious incidents",
+     "t": "00:05:40",
+     "text": "{{fact:cg_severe_harm}} severe harm, {{fact:cg_deaths}} deaths (falls), {{fact:cg_psii_count}} PSIIs; {{fact:cg_open_incidents}} incidents open. Themes: agency staff induction, checking procedure skipped, handover."
+    },
+    {
+     "title": "Ashcombe Lodge",
+     "t": "00:07:30",
+     "text": "October QAV {{fact:care_ashcombe_qav_oct_score}}; occupancy {{fact:care_ashcombe_residents}}; admissions paused. INC-7350 candour letter due 12/11. Ashcombe becomes a standing item."
+    },
+    {
+     "title": "Abnormal results fail-safe",
+     "t": "00:09:10",
+     "text": "{{fact:cg_abnormal_results_incidents}} incidents in this category since 12/2024; INC-7308 recurred after procedure v2 during a manager vacancy; three clinics did not complete the log daily in October."
+    },
+    {
+     "title": "Dental audits",
+     "t": "00:12:00",
+     "text": "{{fact:den_audits_2026}} audits in 2026: {{fact:den_green_2026}} Green, {{fact:den_amber_2026}} Amber, {{fact:den_red_2026}} Red (Brighton, Swindon, Plymouth). Swindon records {{fact:den_swindon_records_2026}}, recall data held in spreadsheets outside SmileTrack, 3 actions open."
+    },
+    {
+     "title": "Medication safety review",
+     "t": "00:14:10",
+     "text": "Draft review after INC-7096 (time-critical Parkinson's medicine). Recommendation: an eMAR alert 30 minutes before time-critical doses. Unresolved reviewer comments; final version due in January."
+    }
+   ],
+   "decisions": [
+    "All six incidents with no candour letter to be reviewed and letters sent where still appropriate, Hazelbrook INC-7269 first",
+    "SafeTrack to be changed so notifiable incidents cannot be closed without a candour letter date",
+    "Every clinic to name a deputy for the abnormal results fail-safe log",
+    "Ashcombe Lodge becomes a standing committee item until re-inspection"
+   ],
+   "actions": [
+    {
+     "action": "Coordinate review and letters for the six missing candour cases",
+     "owner": "P038",
+     "due": "2026-11-30"
+    },
+    {
+     "action": "Write the INC-7027 candour letter personally",
+     "owner": "P030",
+     "due": "2026-11-25"
+    },
+    {
+     "action": "SafeTrack change request: candour letter date mandatory before closure",
+     "owner": "P039",
+     "due": "2026-12-04"
+    },
+    {
+     "action": "Named deputies for the fail-safe log; repeat the log audit in December",
+     "owner": "P006",
+     "due": "2026-12-15"
+    },
+    {
+     "action": "Ask ClinicOne about an automatic 48-hour unreviewed-result flag",
+     "owner": "P030",
+     "due": "2026-11-27"
+    },
+    {
+     "action": "Swindon re-visit; make sure the DPO knows about recall data outside SmileTrack",
+     "owner": "P032",
+     "due": "2026-11-20"
+    },
+    {
+     "action": "Final medication safety review (INC-7096) to January committee",
+     "owner": "P038",
+     "due": "2027-01-13"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-dpi-146-incident-call-2026-11-19",
+  "type": "meeting",
+  "title": "DPI-146 incident call - Swindon recall list",
+  "organiser": "P015",
+  "attendees": [
+   "P033",
+   "P005",
+   "P044",
+   "P008",
+   "P032"
+  ],
+  "start": "2026-11-19T08:30",
+  "duration": 45,
+  "location": "Microsoft Teams Meeting",
+  "site": "dental",
+  "library": "Practice Operations",
+  "classification": "Highly Confidential",
+  "tags": [
+   "DPI-146",
+   "data breach",
+   "Swindon",
+   "ICO",
+   "recall list",
+   "external sharing"
+  ],
+  "summary": "Urgent incident call the morning after Tupa Dental Swindon's patient recall list ({{fact:den_dpi146_individuals}} patients, including medical-history flags) was found shared with an 'anyone with the link' link. Agreed: the breach is reportable and will go to the ICO on 20/11, ahead of the 72-hour deadline. Patients will get letters, external sharing is off on all dental OneDrives, and the evidence copy saved in Practice Operations will be found and moved.",
+  "description": "Incident call convened by the DPO under the personal data breach procedure. Do not forward.",
+  "agenda": [
+   "What happened and when",
+   "Containment so far",
+   "Risk assessment and ICO decision",
+   "Telling patients",
+   "Root cause and the July audit finding",
+   "Actions and owners"
+  ],
+  "transcript": [
+   {
+    "from": "P015",
+    "text": "Morning all, thanks for joining at short notice. Simon's here for Risk. I'm going to run this as a formal incident call, so I'll be taking notes for the breach log. Rhys, can you start with what happened?",
+    "t": "00:00:05"
+   },
+   {
+    "from": "P033",
+    "text": "Yes. So, yesterday afternoon, the eighteenth, the coordinator at one of the locum agencies rang Donna, the practice manager at Swindon. She'd been sent a link in the group chat they use to book locum dentists, opened it, and found a spreadsheet of our patients. She did the right thing and called us.",
+    "t": "00:00:40"
+   },
+   {
+    "from": "P015",
+    "text": "What exactly is in the spreadsheet?"
+   },
+   {
+    "from": "P033",
+    "text": "It's the recall list. {{fact:den_dpi146_individuals}} patients. Name, date of birth, mobile number, and the medical-history flags from SmileTrack. So things like 'on anticoagulants', 'pregnant', 'diabetic'."
+   },
+   {
+    "from": "P008",
+    "text": "So that's special-category data. Health data."
+   },
+   {
+    "from": "P033",
+    "text": "Yeah. It was exported from SmileTrack on the second of November, saved on the practice's OneDrive, and shared with an 'anyone with the link' link so the locums could see who needed booking in."
+   },
+   {
+    "from": "P015",
+    "text": "When was the link disabled?"
+   },
+   {
+    "from": "P044",
+    "text": "Sixteen-twenty yesterday. Donna rang Rhys, Rhys rang me, and I killed the link from the admin centre. Then I pulled the access log. The file was opened nine times from four devices we can't identify. Three of the opens were in the first week, so probably locums doing what they were asked to do. But we can't prove that.",
+    "t": "00:02:30"
+   },
+   {
+    "from": "P015",
+    "text": "Four unknown devices and no way to confirm who. Any downloads?"
+   },
+   {
+    "from": "P044",
+    "text": "The log shows two downloads. Both from the same device."
+   },
+   {
+    "from": "P005",
+    "text": "Oh, that's... that's not good."
+   },
+   {
+    "from": "P015",
+    "text": "No. OK. Hassan, what else has been done on containment?"
+   },
+   {
+    "from": "P044",
+    "text": "This morning at seven I turned off external sharing on all the dental practice OneDrives, group-wide. Anyone link creation is disabled for the whole dental tenant area now. I've also searched for other SmileTrack exports in OneDrive. There are a few in other practices, but none shared externally."
+   },
+   {
+    "from": "P008",
+    "text": "Good. Are we confident that's all of it?",
+    "t": "00:04:10"
+   },
+   {
+    "from": "P044",
+    "text": "Confident about OneDrive. Less about what people have saved in SharePoint libraries. That's a bigger search."
+   },
+   {
+    "from": "P015",
+    "text": "Right, risk assessment. For me this is clearly reportable. Special-category data, a large number of people, and it was accessible by people we can't identify with two downloads. Some of these flags, pregnancy for example, could cause real distress if they ended up in the wrong hands. So it's likely to result in a risk to people's rights and freedoms, and I think it's high risk, so we also need to tell the patients."
+   },
+   {
+    "from": "P008",
+    "text": "I agree. When's the seventy-two hours up?"
+   },
+   {
+    "from": "P015",
+    "text": "We became aware at about sixteen hundred on the eighteenth, so the deadline's sixteen hundred on the twenty-first. That's a Saturday, so I want it in by tomorrow, the twentieth. I'll draft it today. Rhys, I need a timeline from you by two o'clock.",
+    "t": "00:05:50"
+   },
+   {
+    "from": "P033",
+    "text": "You'll have it."
+   },
+   {
+    "from": "P005",
+    "text": "Can I ask about the patients? What do we tell them, and how?"
+   },
+   {
+    "from": "P015",
+    "text": "A letter, not a text. Plain English: what happened, what data, what we've done, what they can do, and who to call. And an apology. I'll draft it with your patient comms lead. I'd also like a phone script for the Swindon reception team, because the calls will go there."
+   },
+   {
+    "from": "P032",
+    "text": "Can we also offer to talk to anyone who's worried about a specific flag? Pregnancy, for example, someone might not have told their family. A clinician should take those calls, not reception.",
+    "t": "00:07:30"
+   },
+   {
+    "from": "P015",
+    "text": "Yes. Sian, can the clinical team staff a callback line for that?"
+   },
+   {
+    "from": "P032",
+    "text": "Yes, I'll organise it."
+   },
+   {
+    "from": "P005",
+    "text": "How long will the letters take? It's nearly fifteen hundred letters."
+   },
+   {
+    "from": "P015",
+    "text": "I'd like the first batch out within a week. The rest by early December. We'll track it on the breach log."
+   },
+   {
+    "from": "P008",
+    "text": "Root cause. Rhys, why did the practice export it at all?",
+    "t": "00:08:50"
+   },
+   {
+    "from": "P033",
+    "text": "Because the SmileTrack recall module has been timing out for months, so they've been working off spreadsheets. And... honestly, this was flagged. The July audit at Swindon was Red, and one of the findings was literally 'recall data exported outside SmileTrack'. Three actions are still open from that audit."
+   },
+   {
+    "from": "P005",
+    "text": "Which came up at the Quality and Safety Committee last week. Sian raised it, and I told Aisha that afternoon. But what we knew about was the spreadsheet workaround, not that anything had been shared outside."
+   },
+   {
+    "from": "P015",
+    "text": "So we knew about the workaround but not about the sharing. That needs to be in the report, honestly. The ICO will ask what we knew."
+   },
+   {
+    "from": "P032",
+    "text": "Agreed. We shouldn't hide that."
+   },
+   {
+    "from": "P008",
+    "text": "And the procedure? Is there anything that says don't do this?"
+   },
+   {
+    "from": "P033",
+    "text": "The recall procedure, version one, says to use SmileTrack. But it doesn't say anything about exports or links, because nobody imagined it. I'll write a version two. Explicit ban on 'anyone' links, exports only to the restricted dental operations library, and deleted after use.",
+    "t": "00:10:40"
+   },
+   {
+    "from": "P015",
+    "text": "Please. And one more thing that's bothering me. Rhys, you said yesterday the area manager saved a copy of the export, for evidence?"
+   },
+   {
+    "from": "P033",
+    "text": "Yes, he wanted to keep what was shared, so he saved a copy. I think it's in the Practice Operations library on the Tupa Dental site. I'll need to check."
+   },
+   {
+    "from": "P044",
+    "text": "Practice Operations is open to everyone in the company, I think. That's one of the libraries on my access review list."
+   },
+   {
+    "from": "P015",
+    "text": "Then that copy is now its own oversharing problem. Evidence goes in the restricted breach case folder that I control, and nowhere else. Rhys, please find it and move it. Don't just delete it, because I need it for the ICO."
+   },
+   {
+    "from": "P033",
+    "text": "Understood. I'll find it today and send it to you, then remove the copy.",
+    "t": "00:12:20"
+   },
+   {
+    "from": "P008",
+    "text": "Aisha, will you brief Helena and the Chair?"
+   },
+   {
+    "from": "P015",
+    "text": "Yes, this afternoon, once I've got the timeline. Right, actions. Me: ICO report by the twentieth, patient letter, and exec and Chair briefing. Rhys: timeline by two today, find and move the evidence copy, recall procedure version two. Hassan: the wider SharePoint search for SmileTrack exports. Sian: clinical callback line. Priya: approve the patient letter and own the comms. Simon, anything else?"
+   },
+   {
+    "from": "P008",
+    "text": "Just that this goes on the Risk Committee agenda on the eighth of December, alongside the oversharing deep dive."
+   },
+   {
+    "from": "P015",
+    "text": "Agreed. Thanks, everyone. We'll reconvene on Monday."
+   }
+  ],
+  "recap": {
+   "summary": "The Swindon recall list ({{fact:den_dpi146_individuals}} patients: names, dates of birth, mobile numbers and medical-history flags) was exported from SmileTrack on 02/11 and shared via an 'anyone with the link' link in a locum booking group. It was reported by an agency coordinator on 18/11 and the link was disabled at 16:20 that day. The access log shows 9 opens from 4 unidentified devices and 2 downloads. Judged high risk and reportable: the ICO report goes on 20/11 (the 72-hour deadline is 21/11 at 16:00), and every patient gets a letter. External sharing was turned off on all dental OneDrives at 07:00 on 19/11. The area manager's 'evidence' copy, thought to be in the Practice Operations library, must be found and moved to the DPO's restricted case folder.",
+   "topics": [
+    {
+     "title": "What happened",
+     "t": "00:00:40",
+     "text": "Export on 02/11 to the practice OneDrive, shared by 'anyone' link for locum booking; reported by an agency coordinator on 18/11."
+    },
+    {
+     "title": "Containment",
+     "t": "00:02:30",
+     "text": "Link disabled 18/11 16:20; 9 opens from 4 unknown devices, 2 downloads; external sharing off on all dental OneDrives from 19/11 07:00; wider SharePoint search still needed."
+    },
+    {
+     "title": "ICO decision",
+     "t": "00:04:10",
+     "text": "Special-category data, large number of people, unidentified access: reportable and high risk. ICO report on 20/11, ahead of the 21/11 16:00 deadline."
+    },
+    {
+     "title": "Telling patients",
+     "t": "00:05:50",
+     "text": "Letters (not texts) with an apology; a reception phone script; a clinician callback line for sensitive flags such as pregnancy. First batch within a week, the rest by early December."
+    },
+    {
+     "title": "Root cause",
+     "t": "00:08:50",
+     "text": "Recall module timeouts led to spreadsheet workarounds. The July Red audit (records {{fact:den_swindon_records_2026}}) had already flagged recall data outside SmileTrack, with 3 actions still open. To be disclosed in the ICO report."
+    },
+    {
+     "title": "Evidence copy",
+     "t": "00:10:40",
+     "text": "The area manager saved a copy of the export, probably in Tupa Dental / Practice Operations, which is open to all staff. It must be moved to the DPO's restricted breach case folder, not just deleted."
+    }
+   ],
+   "decisions": [
+    "DPI-146 is reportable to the ICO and high risk; report submitted on 20/11",
+    "Every affected patient will receive a letter, with a clinician callback line for sensitive flags",
+    "External sharing stays disabled on dental OneDrives",
+    "Recall procedure v2 to ban 'anyone' links and uncontrolled exports",
+    "The ICO report will disclose that the July audit flagged the workaround"
+   ],
+   "actions": [
+    {
+     "action": "Submit the ICO personal data breach report",
+     "owner": "P015",
+     "due": "2026-11-20"
+    },
+    {
+     "action": "Incident timeline to the DPO",
+     "owner": "P033",
+     "due": "2026-11-19"
+    },
+    {
+     "action": "Find the evidence copy of the export, send it to the DPO case folder and remove it from Practice Operations",
+     "owner": "P033",
+     "due": "2026-11-20"
+    },
+    {
+     "action": "Search SharePoint libraries for other SmileTrack exports",
+     "owner": "P044",
+     "due": "2026-11-27"
+    },
+    {
+     "action": "Patient letter and phone script approved; comms owned",
+     "owner": "P005",
+     "due": "2026-11-24"
+    },
+    {
+     "action": "Clinical callback line for sensitive flags",
+     "owner": "P032",
+     "due": "2026-11-24"
+    },
+    {
+     "action": "Recall procedure v2 (bans 'anyone' links)",
+     "owner": "P033",
+     "due": "2026-11-27"
+    },
+    {
+     "action": "Brief the Group Chief Executive and the Chair",
+     "owner": "P015",
+     "due": "2026-11-19"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-harbourline-broker-2026-12-02",
+  "type": "meeting",
+  "title": "Harbourline Bank renewal - broker meeting",
+  "organiser": "P027",
+  "attendees": [
+   "P026",
+   "P012",
+   {
+    "name": "Mark Ellison",
+    "email": "mark.ellison@ardenbenefits.co.uk"
+   }
+  ],
+  "start": "2026-12-02T10:00",
+  "duration": 90,
+  "location": "London - Shoe Lane Room 4.2",
+  "site": "sales",
+  "library": "Corporate Accounts",
+  "classification": "Confidential",
+  "tags": [
+   "Harbourline",
+   "renewal",
+   "broker",
+   "Arden Benefits Consulting"
+  ],
+  "summary": "Upcoming broker meeting with Arden Benefits Consulting to present Tupa's 01/01/2027 renewal terms for Harbourline Bank plc (v2: +12.4%, £250 excess, Guided Pathway) and aggregated scheme MI.",
+  "description": "Hi Mark,\n\nThanks for making time to come in. We'll take you through our renewal terms for Harbourline Bank and the scheme MI ahead of the 01/01/2027 renewal. As discussed, the MI is aggregated by specialty with a minimum cohort size of five; we're not able to share member-level data.\n\nLucy",
+  "agenda": [
+   "Scheme experience 2026 (aggregated MI, cohorts of 5 or more)",
+   "Renewal terms: +12.4% with £250 excess and Guided Pathway",
+   "Optional digital-first mental health pathway",
+   "Member communications and the plain-English excess letter",
+   "Timetable to acceptance (by 15/12)",
+   "AOB"
+  ]
+ },
+ {
+  "id": "mtg-copilot-steering-2026-12-03",
+  "type": "meeting",
+  "title": "Copilot pilot steering group",
+  "organiser": "P009",
+  "attendees": [
+   "P044",
+   "P015",
+   "P045",
+   "P042",
+   "P039",
+   "P020",
+   "P041"
+  ],
+  "start": "2026-12-03T11:00",
+  "duration": 60,
+  "location": "Microsoft Teams Meeting",
+  "site": "people",
+  "library": "Copilot Programme",
+  "classification": "Internal",
+  "tags": [
+   "Copilot",
+   "pilot",
+   "access review",
+   "oversharing",
+   "go-live"
+  ],
+  "summary": "Upcoming steering group to decide whether the Copilot pilot can move to phase 2 (250 licences) on 11/01/2027, given the access review findings, the open oversharing items and the Risk Committee's conditions.",
+  "description": "Pre-read: access review findings (20/11), phase 1 pilot feedback (200 users), Copilot DPIA (draft) and the readiness gate checklist. Decision needed: confirm or move the start of phase 2 on 11/01/2027.",
+  "agenda": [
+   "Readiness gates: access review (23 EEEU locations, 9 with special-category data, 6 fixed)",
+   "Oversharing find-and-fix: known items and what the hunt still needs to cover",
+   "DPI-146 lessons for the pilot (evidence copies, external sharing)",
+   "Sensitivity labels: published 16/11, adoption so far",
+   "Phase 1 pilot feedback (200 users, 15/09-31/12/2026) and champions network (38 champions)",
+   "Safe-use e-learning completion",
+   "Go/no-go recommendation for phase 2 (11/01/2027) and the DPO sign-off route",
+   "AOB"
+  ]
+ },
+ {
+  "id": "mtg-risk-committee-2026-12-08",
+  "type": "meeting",
+  "title": "Risk Committee",
+  "organiser": "P014",
+  "attendees": [
+   "P013",
+   "P008",
+   "P015",
+   "P016",
+   "P002",
+   "P001"
+  ],
+  "start": "2026-12-08T13:30",
+  "duration": 120,
+  "location": "Bristol - Tupa House Boardroom / Microsoft Teams Meeting",
+  "site": "risk",
+  "library": "Board & Committees",
+  "classification": "Highly Confidential",
+  "tags": [
+   "Risk Committee",
+   "DPI-146",
+   "oversharing",
+   "pre-authorisation",
+   "Copilot"
+  ],
+  "summary": "Upcoming December Risk Committee. Items: the DPI-146 report, the oversharing deep dive from the access review, the pre-authorisation recovery plan and the complaints root cause pack.",
+  "agenda": [
+   "Minutes and action log (27/10)",
+   "CRO report and top risks",
+   "DPI-146 Swindon recall list: ICO report and patient notification",
+   "Oversharing deep dive (access review findings)",
+   "Copilot pilot: status against the committee's conditions",
+   "Pre-authorisation recovery plan",
+   "Insurance complaints root cause (June–August 8-week dip)",
+   "AOB"
+  ]
+ },
+ {
+  "id": "mtg-ashcombe-reinspection-prep-2026-12-10",
+  "type": "meeting",
+  "title": "Ashcombe Lodge re-inspection preparation",
+  "organiser": "P035",
+  "attendees": [
+   "P004",
+   "P037",
+   "P038",
+   "P036"
+  ],
+  "start": "2026-12-10T10:00",
+  "duration": 90,
+  "location": "Exeter - Ashcombe Lodge / Microsoft Teams Meeting",
+  "site": "care",
+  "library": "Home Operations",
+  "classification": "Confidential",
+  "tags": [
+   "Ashcombe Lodge",
+   "CQC",
+   "re-inspection",
+   "mock inspection"
+  ],
+  "summary": "Upcoming session to plan the January mock inspection and the CQC re-inspection evidence for Ashcombe Lodge, following the 18/11 recovery review.",
+  "description": "Ryan Foster (home manager) will host at the home. Grace Adebayo joins to share how Hazelbrook prepared for its last inspection. Please bring evidence for your open actions.",
+  "agenda": [
+   "Status of the CQC action plan: Safe and Well-led",
+   "Falls post-incident records: weekly spot-check results",
+   "Agency CareLedger logins and induction",
+   "RN recruitment (starter on 07/12) and the Primecare nights-only extension",
+   "INC-7350 after action review findings",
+   "Mock inspection plan: week of 11/01/2027, with Rowan Bank",
+   "Evidence folder for CQC and the admissions-pause decision criteria",
+   "AOB"
+  ]
+ }
+]

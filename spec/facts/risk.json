@@ -1,0 +1,121 @@
+[
+ {
+  "id": "rsk_dp_incidents_2026",
+  "category": "Data protection",
+  "question": "How many data protection incidents were logged in 2026?",
+  "sql": "SELECT COUNT(*) FROM dp_incidents WHERE date_identified >= '2026-01-01'",
+  "format": "int",
+  "sources": [
+   "dp_incidents",
+   "rsk-dp-log"
+  ]
+ },
+ {
+  "id": "rsk_ico_reported_2026",
+  "category": "Data protection",
+  "question": "How many 2026 incidents were reported to the ICO?",
+  "sql": "SELECT COUNT(*) FROM dp_incidents WHERE date_identified >= '2026-01-01' AND ico_reportable=1",
+  "format": "int",
+  "sources": [
+   "dp_incidents",
+   "rsk-board-pack-nov"
+  ]
+ },
+ {
+  "id": "rsk_dpi146_people",
+  "category": "Data protection",
+  "question": "How many patients were affected by DPI-146?",
+  "sql": "SELECT individuals_affected FROM dp_incidents WHERE incident_ref='DPI-146'",
+  "format": "int",
+  "sources": [
+   "rsk-dpi-146-report"
+  ]
+ },
+ {
+  "id": "rsk_dpi146_ico_date",
+  "category": "Data protection",
+  "question": "When was DPI-146 reported to the ICO?",
+  "sql": "SELECT ico_reported_date FROM dp_incidents WHERE incident_ref='DPI-146'",
+  "format": "date",
+  "sources": [
+   "rsk-dpi-146-report"
+  ]
+ },
+ {
+  "id": "rsk_oversharing_incidents",
+  "category": "Data protection",
+  "question": "How many logged incidents were caused by oversharing (permissions or external links)?",
+  "sql": "SELECT COUNT(*) FROM dp_incidents WHERE incident_type LIKE 'Oversharing%'",
+  "format": "int",
+  "sources": [
+   "dp_incidents"
+  ]
+ },
+ {
+  "id": "rsk_special_category_incidents",
+  "category": "Data protection",
+  "question": "How many logged incidents involved special-category data?",
+  "sql": "SELECT COUNT(*) FROM dp_incidents WHERE special_category_data=1",
+  "format": "int",
+  "sources": [
+   "dp_incidents",
+   "rsk-dp-log"
+  ]
+ },
+ {
+  "id": "rsk_breach_deadline",
+  "category": "Data protection",
+  "question": "How long does Tupa have to report a serious personal data breach to the ICO?",
+  "answer": "72 hours from becoming aware",
+  "sources": [
+   "rsk-breach-procedure",
+   "rsk-page-data-protection"
+  ]
+ },
+ {
+  "id": "rsk_risks_outside_appetite",
+  "category": "Risk",
+  "question": "Which principal risks are outside appetite (residual score 15+)?",
+  "answer": "R01 customer harm from slow pre-authorisation (residual 9) and R02 data protection breach (residual 12): both are low-appetite risks where a residual score of 9 or more is outside appetite",
+  "sources": [
+   "rsk-risk-register",
+   "rsk-board-pack-nov"
+  ]
+ },
+ {
+  "id": "rsk_scr_coverage",
+  "category": "Risk",
+  "question": "What was Tupa Insurance's solvency coverage at 31/12/2025?",
+  "answer": "182% of the SCR (appetite: above 150%)",
+  "sources": [
+   "rsk-orsa-summary"
+  ]
+ },
+ {
+  "id": "rsk_oversharing_found",
+  "category": "Data protection",
+  "question": "How many overshared items does the oversharing review tracker list?",
+  "answer": "5 (DPI-144 fixed; Harbourline extract, care absence workbook, Swindon recall export copy and exec pay draft still open)",
+  "sources": [
+   "rsk-oversharing-review"
+  ]
+ },
+ {
+  "id": "rsk_oversharing_not_found",
+  "category": "Data protection",
+  "question": "Which planted overshared items has the review NOT found yet?",
+  "answer": "R3 Ashcombe safeguarding case study (People > Learning & Development), R5 KA-112 shortfall knowledge article with a real member (Claims > Member Services), R6 Pulse November draft naming a colleague's diagnosis (Hub > News), R7 Hazelbrook resident list with DNACPR and DoLS status (Care > Home Operations)",
+  "sources": [
+   "rsk-oversharing-review"
+  ]
+ },
+ {
+  "id": "rsk_smcr_ops",
+  "category": "Regulatory",
+  "question": "Who holds SMF24 (Chief Operations) for Tupa Insurance?",
+  "answer": "{{person:P010}}, Director of Insurance Operations",
+  "sources": [
+   "rsk-smcr-map"
+  ]
+ }
+]

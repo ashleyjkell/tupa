@@ -1,0 +1,38 @@
+[
+ {
+  "id": "S06",
+  "title": "What changed in the AI policy?",
+  "level": "Foundation",
+  "module": "Copilot in Word",
+  "persona": "P039",
+  "context": "Liam Foster is a Copilot champion. Colleagues keep asking what is different in the new AI policy.",
+  "goal": "Use Copilot to compare v1 and v2 of the Acceptable Use of AI Tools policy and write a short summary for the champions channel.",
+  "task_steps": [
+   "Open both versions in Company Policies.",
+   "Ask Copilot to compare them.",
+   "Check the summary against the version history.",
+   "Draft a Teams post of no more than 100 words."
+  ],
+  "sample_prompts": [
+   "Compare Acceptable Use of AI Tools Policy v1 and v2. What's new, what's changed and what's been removed?",
+   "What does v2 say I should do if Copilot shows me a file I shouldn't see?",
+   "Write a 100-word Teams post explaining the changes to Copilot champions."
+  ],
+  "success_criteria": [
+   "Lists the special-category data rule, sensitivity labels, oversharing reporting, human review of decisions, site owner reviews and agent approvals.",
+   "States the v2 approval date (16/11/2026).",
+   "Teams post is accurate and under 100 words."
+  ],
+  "data_sources": [
+   "hub-ai-policy-v1",
+   "hub-ai-policy-v2",
+   "hub-page-copilot-pilot"
+  ],
+  "fact_ids": [
+   "hub_ai_policy_v2_date",
+   "hub_ai_policy_changes",
+   "hub_ai_report_overshare"
+  ],
+  "trainer_notes": "A good first exercise on version comparison. v1 is marked Superseded."
+ }
+]

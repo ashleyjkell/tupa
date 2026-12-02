@@ -1,0 +1,190 @@
+[
+ {
+  "id": "cg_candour_required",
+  "category": "Clinical governance",
+  "question": "How many incidents since December 2024 triggered the statutory duty of candour?",
+  "sql": "SELECT COUNT(*) FROM clinical_incidents WHERE duty_of_candour=1",
+  "format": "int",
+  "sources": [
+   "clinical_incidents"
+  ]
+ },
+ {
+  "id": "cg_candour_on_time",
+  "category": "Clinical governance",
+  "question": "How many duty of candour letters were sent within 10 working days?",
+  "sql": "SELECT SUM(candour_within_10_working_days=1) FROM clinical_incidents WHERE duty_of_candour=1",
+  "format": "int",
+  "sources": [
+   "clinical_incidents"
+  ]
+ },
+ {
+  "id": "cg_candour_on_time_pct",
+  "category": "Clinical governance",
+  "question": "What share of duty of candour incidents had a letter within 10 working days?",
+  "sql": "SELECT ROUND(1.0*SUM(candour_within_10_working_days=1)/COUNT(*),3) FROM clinical_incidents WHERE duty_of_candour=1",
+  "format": "pct",
+  "sources": [
+   "clinical_incidents"
+  ]
+ },
+ {
+  "id": "cg_candour_missing",
+  "category": "Clinical governance",
+  "question": "How many duty of candour incidents have no letter on record at all?",
+  "sql": "SELECT COUNT(*) FROM clinical_incidents WHERE duty_of_candour=1 AND candour_letter_date IS NULL",
+  "format": "int",
+  "sources": [
+   "clinical_incidents"
+  ]
+ },
+ {
+  "id": "cg_candour_missing_list",
+  "category": "Clinical governance",
+  "question": "Which incidents have no duty of candour letter on record?",
+  "sql": "SELECT GROUP_CONCAT(incident_id, ', ') FROM (SELECT incident_id FROM clinical_incidents WHERE duty_of_candour=1 AND candour_letter_date IS NULL ORDER BY incident_id)",
+  "sources": [
+   "clinical_incidents"
+  ]
+ },
+ {
+  "id": "cg_candour_late",
+  "category": "Clinical governance",
+  "question": "How many duty of candour letters were sent, but later than 10 working days?",
+  "sql": "SELECT COUNT(*) FROM clinical_incidents WHERE duty_of_candour=1 AND candour_letter_date IS NOT NULL AND candour_within_10_working_days=0",
+  "format": "int",
+  "sources": [
+   "clinical_incidents"
+  ]
+ },
+ {
+  "id": "cg_severe_harm",
+  "category": "Clinical governance",
+  "question": "How many incidents resulted in severe harm (December 2024 to November 2026)?",
+  "sql": "SELECT COUNT(*) FROM clinical_incidents WHERE harm_level='Severe harm'",
+  "format": "int",
+  "sources": [
+   "clinical_incidents"
+  ]
+ },
+ {
+  "id": "cg_deaths",
+  "category": "Clinical governance",
+  "question": "How many incidents were linked to a death?",
+  "sql": "SELECT COUNT(*) FROM clinical_incidents WHERE harm_level='Death'",
+  "format": "int",
+  "sources": [
+   "clinical_incidents"
+  ],
+  "notes": "Falls at Hazelbrook House (INC-7149) and Elmstead Park (INC-7153)."
+ },
+ {
+  "id": "cg_psii_count",
+  "category": "Clinical governance",
+  "question": "How many incidents were taken forward as a Patient Safety Incident Investigation (PSII)?",
+  "sql": "SELECT COUNT(*) FROM clinical_incidents WHERE psirf_response LIKE 'Patient safety incident investigation%'",
+  "format": "int",
+  "sources": [
+   "clinical_incidents"
+  ]
+ },
+ {
+  "id": "cg_open_incidents",
+  "category": "Clinical governance",
+  "question": "How many clinical incidents are still open or under investigation?",
+  "sql": "SELECT COUNT(*) FROM clinical_incidents WHERE status!='Closed'",
+  "format": "int",
+  "sources": [
+   "clinical_incidents"
+  ]
+ },
+ {
+  "id": "cg_abnormal_results_incidents",
+  "category": "Clinical governance",
+  "question": "How many 'abnormal result not followed up' incidents have been reported since December 2024?",
+  "sql": "SELECT COUNT(*) FROM clinical_incidents WHERE category='Abnormal result not followed up'",
+  "format": "int",
+  "sources": [
+   "clinical_incidents"
+  ]
+ },
+ {
+  "id": "cg_incident_reviews_2026",
+  "category": "Clinical governance",
+  "question": "How many moderate harm, severe harm or death incidents occurred in 2026?",
+  "sql": "SELECT COUNT(*) FROM clinical_incidents WHERE harm_level IN ('Moderate harm','Severe harm','Death') AND incident_date>='2026-01-01'",
+  "format": "int",
+  "sources": [
+   "clinical_incidents"
+  ]
+ },
+ {
+  "id": "cg_provision_complaints_series",
+  "category": "Complaints",
+  "question": "How many care, clinic and dental complaints received a final response from 21/09/2026 onwards?",
+  "sql": "SELECT COUNT(*) FROM complaints WHERE business!='Insurance' AND final_response_date>='2026-09-21'",
+  "format": "int",
+  "sources": [
+   "complaints"
+  ]
+ },
+ {
+  "id": "cg_complaints_provision_8wk",
+  "category": "Complaints",
+  "question": "What share of care, clinic and dental complaints closed in the last 12 months had a final response within 8 weeks?",
+  "sql": "SELECT ROUND(1.0*SUM(within_8_weeks)/COUNT(*),3) FROM complaints WHERE business!='Insurance' AND status='Closed' AND final_response_date>='2025-12-01'",
+  "format": "pct",
+  "sources": [
+   "complaints",
+   "cg-provision-complaints-procedure"
+  ]
+ },
+ {
+  "id": "cg_ombudsman_routes",
+  "category": "Complaints",
+  "question": "Which external route should a provision complaint letter give?",
+  "answer": "Care homes: Local Government and Social Care Ombudsman (PHSO via the ICB for the NHS CHC element); clinics and the diagnostic centre: internal stage 2 review, then ISCAS stage 3 independent adjudication; private dental: Dental Complaints Service; NHS dental: Parliamentary and Health Service Ombudsman",
+  "sources": [
+   "cg-provision-complaints-procedure",
+   "cg-final-responses"
+  ]
+ },
+ {
+  "id": "cg_candour_timescale",
+  "category": "Clinical governance",
+  "question": "What is Tupa's timescale for the written duty of candour letter?",
+  "answer": "Within 10 working days of becoming aware of a notifiable safety incident (moderate harm, severe harm, death or prolonged psychological harm), after a verbal apology as soon as reasonably practicable",
+  "sources": [
+   "cg-candour-policy"
+  ]
+ },
+ {
+  "id": "cg_qs_decisions_nov",
+  "category": "Clinical governance",
+  "question": "What did the November Quality & Safety Committee decide about duty of candour?",
+  "answer": "All six incidents with no letter to be reviewed and letters sent where still appropriate (Hazelbrook INC-7269 first, coordinated by Teresa Kowalski by 30/11/2026); SafeTrack changed so a notifiable incident cannot be closed without a candour letter date (Liam Foster, by 04/12/2026)",
+  "sources": [
+   "cg-quality-committee-minutes"
+  ]
+ },
+ {
+  "id": "cg_medsafety_draft_comments",
+  "category": "Clinical governance",
+  "question": "What do the reviewer comments on the draft time-critical medicines review ask for?",
+  "answer": "Joanne Mercer: name the real system issue (agency nurse without a CareLedger login, working from a paper MAR printout). Paul Brennan: give a benchmark/standard for the 91% within-30-minutes finding. Dr Ruth Adeyemi: do not present 127/140 as validated until the lead pharmacist checks the audit sheets (two homes incomplete). Teresa Kowalski: cross-reference R3 with the Ashcombe decision of 18/11 on pre-created CareLedger logins",
+  "sources": [
+   "cg-medication-safety-review"
+  ]
+ },
+ {
+  "id": "cg_2026_reviews_missing_candour",
+  "category": "Clinical governance",
+  "question": "Which 2026 incident reviews show no candour letter?",
+  "sql": "SELECT GROUP_CONCAT(incident_id, ', ') FROM (SELECT incident_id FROM clinical_incidents WHERE harm_level IN ('Moderate harm','Severe harm','Death') AND incident_date>='2026-01-01' AND candour_letter_date IS NULL ORDER BY incident_id)",
+  "sources": [
+   "cg-incident-reviews",
+   "clinical_incidents"
+  ]
+ }
+]

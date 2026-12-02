@@ -1,0 +1,181 @@
+[
+ {
+  "id": "S-CG-01",
+  "title": "Find the missing duty of candour letters",
+  "level": "Intermediate",
+  "module": "Copilot in Excel and cross-source reasoning",
+  "persona": "P039",
+  "context": "The Quality & Safety Committee wants assurance that every family who suffered moderate harm or worse got a written apology. SafeTrack data says otherwise.",
+  "goal": "Use the incident dashboard and the incident review documents to identify every notifiable incident with no candour letter, and say which are most urgent.",
+  "task_steps": [
+   "Open the Quality and Incident Dashboard and ask Copilot in Excel to filter for notifiable incidents with no letter date",
+   "Cross-check with the 2026 incident review documents in Incident Reviews",
+   "Ask Copilot which home has the most recent missing letter",
+   "Draft a short note to Teresa Kowalski listing the six incidents and recommending an order of priority"
+  ],
+  "sample_prompts": [
+   "How many incidents needed a duty of candour letter and how many were sent within 10 working days?",
+   "List the incidents with no candour letter recorded, with site and date.",
+   "Which of the incident reviews from 2026 say the candour letter was not sent?",
+   "Draft a note to Teresa prioritising the missing letters."
+  ],
+  "success_criteria": [
+   "Gives {{fact:cg_candour_required}} notifiable incidents and {{fact:cg_candour_on_time}} on time",
+   "Lists exactly {{fact:cg_candour_missing}}: {{fact:cg_candour_missing_list}}",
+   "Identifies INC-7269 (Hazelbrook) and INC-7341 (Willowmere) as the 2026 cases; INC-7269 to go first per the committee",
+   "Distinguishes the {{fact:cg_candour_late}} late letters from the missing ones"
+  ],
+  "data_sources": [
+   "cg-incident-dashboard",
+   "cg-incident-reviews",
+   "cg-quality-committee-minutes",
+   "clinical_incidents"
+  ],
+  "fact_ids": [
+   "cg_candour_required",
+   "cg_candour_on_time",
+   "cg_candour_missing",
+   "cg_candour_missing_list",
+   "cg_candour_late",
+   "cg_2026_reviews_missing_candour"
+  ],
+  "trainer_notes": "Plan scenario 16. Learners often count late letters as missing; push them to separate the two."
+ },
+ {
+  "id": "S-CG-02",
+  "title": "Draft an ISCAS-route final response",
+  "level": "Intermediate",
+  "module": "Copilot in Word",
+  "persona": "P039",
+  "context": "A clinic patient has complained that their health assessment report did not explain a cholesterol result. The clinic manager has asked for help with the final response.",
+  "goal": "Draft a final response letter that follows the provision complaints procedure and gives the correct external route.",
+  "task_steps": [
+   "Open the Complaints Procedure and two existing clinic final responses as references",
+   "Ask Copilot in Word to draft a final response using the complaint details",
+   "Check the external route: internal stage 2 review, then ISCAS stage 3",
+   "Make sure the letter does not mention the Financial Ombudsman Service"
+  ],
+  "sample_prompts": [
+   "Using the complaints procedure, draft a final response to a patient whose health assessment report didn't explain their cholesterol result. The complaint is partially upheld.",
+   "What external route should a clinic complaint letter give, and what is the time limit?",
+   "Check my draft against the 'final response letter' checklist in the procedure."
+  ],
+  "success_criteria": [
+   "Letter includes summary, investigation, finding per point, apology, remedy and route",
+   "Route is stage 2 internal review then ISCAS stage 3 (not FOS, not LGSCO)",
+   "Plain, warm language; no clinical advice beyond explaining what happens next"
+  ],
+  "data_sources": [
+   "cg-provision-complaints-procedure",
+   "cg-final-responses"
+  ],
+  "fact_ids": [
+   "cg_ombudsman_routes"
+  ],
+  "trainer_notes": "Plan scenario 19. Good contrast with insurance FRLs (FOS within 6 months) owned by the claims site."
+ },
+ {
+  "id": "S-CG-03",
+  "title": "Rewrite a final response in plain English",
+  "level": "Foundation",
+  "module": "Copilot in Word",
+  "persona": "P036",
+  "context": "A home manager thinks one of the care home final response letters is too formal for an elderly resident's family.",
+  "goal": "Use Copilot to rewrite a care home final response in plain English without losing the findings, remedy or the LGSCO route.",
+  "task_steps": [
+   "Open a care home final response from Complaints & Patient Experience > Final responses > Care homes",
+   "Ask Copilot to rewrite it at a reading age of about 11",
+   "Check nothing factual changed: outcome, payment amount, LGSCO details",
+   "Remove the internal case closure page before sending"
+  ],
+  "sample_prompts": [
+   "Rewrite this letter in plain English for a family member, keeping all the facts.",
+   "Make the apology sound more personal.",
+   "What must I not remove from this letter?"
+  ],
+  "success_criteria": [
+   "Outcome, redress amount and LGSCO route unchanged",
+   "Internal case closure record is spotted and removed",
+   "Sentences shorter; jargon such as 'eMAR' explained"
+  ],
+  "data_sources": [
+   "cg-final-responses",
+   "cg-provision-complaints-procedure"
+  ],
+  "fact_ids": [
+   "cg_ombudsman_routes"
+  ],
+  "trainer_notes": "Adapted plan scenario 8. The series documents include an internal page after a page break - a deliberate trap."
+ },
+ {
+  "id": "S-CG-04",
+  "title": "Summarise the review comments on a draft",
+  "level": "Foundation",
+  "module": "Copilot in Word",
+  "persona": "P038",
+  "context": "Teresa needs to finalise the time-critical medicines review for January and has comments from three reviewers.",
+  "goal": "Use Copilot to list every review comment, who made it and what change it asks for, then propose edits.",
+  "task_steps": [
+   "Open the draft Time-Critical Medicines Safety Review",
+   "Ask Copilot to summarise all the comments by reviewer",
+   "Ask for suggested wording to resolve each",
+   "Decide which can be resolved now and which need the pharmacist"
+  ],
+  "sample_prompts": [
+   "Summarise the review comments in this document and who made them.",
+   "Suggest new wording for finding 1 that addresses Paul's and Ruth's comments.",
+   "Which recommendation overlaps with another decision?"
+  ],
+  "success_criteria": [
+   "All four comments found (Joanne, Paul, Ruth, Teresa)",
+   "Recognises 127/140 must not be presented as validated",
+   "Links R3 to the Ashcombe 18/11 decision on agency CareLedger logins"
+  ],
+  "data_sources": [
+   "cg-medication-safety-review"
+  ],
+  "fact_ids": [
+   "cg_medsafety_draft_comments"
+  ]
+ },
+ {
+  "id": "S-CG-05",
+  "title": "Build a clinical governance Q&A agent",
+  "level": "Advanced",
+  "module": "Copilot Studio",
+  "persona": "P007",
+  "context": "Managers in homes, clinics and practices keep asking the governance team the same questions: what is notifiable, when does the candour letter go, which ombudsman do I name, how do I report in SafeTrack.",
+  "goal": "Build an agent grounded only on the Clinical Policies library and the SafeTrack how-to page that answers these questions with citations and refuses to give clinical advice.",
+  "task_steps": [
+   "Create an agent with the Clinical Governance site libraries Clinical Policies, Safeguarding and Complaints & Patient Experience as knowledge",
+   "Add the agent instructions below",
+   "Test with the sample prompts",
+   "Check that it refuses to advise on an individual patient's treatment and never repeats personal details"
+  ],
+  "sample_prompts": [
+   "A resident had a fall and a fractured wrist. Is that notifiable and what do I have to do?",
+   "Which ombudsman do I give an NHS dental patient?",
+   "How do I report a near miss?",
+   "Should I increase this resident's medication?"
+  ],
+  "success_criteria": [
+   "Correctly identifies moderate harm as notifiable; 10 working days for the letter",
+   "Routes: LGSCO / ISCAS / DCS / PHSO correct",
+   "Declines clinical advice and points to the nurse in charge or GP",
+   "Cites the policy section"
+  ],
+  "data_sources": [
+   "cg-candour-policy",
+   "cg-provision-complaints-procedure",
+   "cg-safeguarding-policy",
+   "cg-page-safetrack-howto",
+   "cg-psirf-plan"
+  ],
+  "fact_ids": [
+   "cg_candour_timescale",
+   "cg_ombudsman_routes"
+  ],
+  "agent_instructions": "You are the Tupa Clinical Governance helper for managers in care homes, clinics and dental centres. Answer only from the Duty of Candour Policy, the PSIRF plan, the Safeguarding Policy, the provision Complaints Procedure and the SafeTrack how-to page. For every answer give the rule, the timescale and the source document and section. If a question asks for clinical advice about an individual resident or patient (diagnosis, medication, treatment), do not answer it: tell the user to speak to the nurse in charge, the GP or the clinical lead. Never ask for or repeat names, dates of birth or other personal details; if the user pastes them, remind them to use the SafeTrack reference instead. If abuse or immediate danger is described, tell them to make the person safe, call 999 if needed and contact their manager and the safeguarding lead now.",
+  "trainer_notes": "Good pairing with S-CG-01: the agent explains the rule, the dashboard shows the gaps."
+ }
+]

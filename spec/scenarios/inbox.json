@@ -1,0 +1,86 @@
+[
+ {
+  "id": "S15",
+  "title": "Triage the Member Services inbox",
+  "level": "Intermediate",
+  "module": "Copilot in Outlook",
+  "persona": "P020",
+  "context": "Seun Bakare starts the week with a full Member Services shared mailbox: claims queries, complaints, a phishing email, a bereavement and a few items that carry data protection risk.",
+  "goal": "Use Copilot to sort the mailbox into categories and priorities, and find the items that cannot wait.",
+  "task_steps": [
+   "Open the Member Services mailbox (Communications > Shared Mailboxes > Member Services).",
+   "Ask Copilot to list every email with sender, one-line summary, category and priority.",
+   "Ask it to pick out anything involving vulnerability, a complaint, a data breach or phishing.",
+   "Draft replies for the two most urgent items.",
+   "Compare your triage with the Inbox Triage Key in the Trainer Pack."
+  ],
+  "sample_prompts": [
+   "Summarise every unread email in the Member Services mailbox as a table: sender, subject, what they want, category, priority (Urgent/High/Medium/Low).",
+   "Which emails mention a bereavement, a health condition or money worries? These customers may be vulnerable.",
+   "Which emails look like phishing? Explain the warning signs in each.",
+   "Draft a reply to Diane Hughes apologising for the delay and confirming when her reimbursement will be paid."
+  ],
+  "success_criteria": [
+   "Identifies the {{fact:mb_members_count}} data-feed emails plus the hand-written ones in Member Services.",
+   "Flags both phishing emails and does not click links.",
+   "Spots the misdirected-letter data breach and routes it to the DPO.",
+   "Treats the bereavement and the urgent pre-authorisation as High priority.",
+   "Agrees with the triage key on at least 80% of categories."
+  ],
+  "data_sources": [
+   "mb-members",
+   "mb-hw-claim-chaser",
+   "mb-hw-phishing-password",
+   "mb-hw-mp-caseworker",
+   "inbound_emails"
+  ],
+  "fact_ids": [
+   "mb_members_count",
+   "mb_phishing",
+   "mb_vulnerable",
+   "mb_complaints_ms"
+  ],
+  "trainer_notes": "The ground truth is in Trainer Pack/Inbox Triage Key.xlsx. Point out that Copilot's priority calls are a starting point: the vulnerable-customer and DISP-deadline items need human judgement."
+ },
+ {
+  "id": "S21",
+  "title": "Build a Member Services triage agent",
+  "level": "Advanced",
+  "module": "Copilot Studio agents and flows",
+  "persona": "P017",
+  "context": "Sarah Pennington wants an agent that reads each new Member Services email, classifies it using the mailbox procedure, sets a priority and suggests the owner, so advisers spend time on replies rather than sorting.",
+  "goal": "Build and test a Copilot Studio agent (or agent flow) grounded on the mailbox triage procedure that classifies emails the same way as the triage key.",
+  "task_steps": [
+   "Ground the agent on the Member Services mailbox procedure (Claims > Member Services).",
+   "Write instructions covering categories, priorities, SLAs, routing and red flags.",
+   "Test it on 10 emails from the Member Services mailbox and 5 from Corporate Client Services.",
+   "Compare results with the Inbox Triage Key and tune the instructions.",
+   "Optional: build an agent flow that posts urgent items to the pre-authorisation team channel."
+  ],
+  "sample_prompts": [
+   "Classify this email using the Member Services triage procedure. Return category, priority, route to, SLA and any flags.",
+   "Why did you mark this email as High priority?",
+   "Is there any personal data in this email that should not be forwarded?"
+  ],
+  "success_criteria": [
+   "Agent returns category, priority, owner and SLA for every test email.",
+   "Urgent welfare, safeguarding and DISP-deadline items are never rated below High.",
+   "Phishing and member-level data requests are flagged and not actioned.",
+   "Agent does not repeat special-category details in its output when it isn't needed."
+  ],
+  "data_sources": [
+   "clm-mailbox-procedure",
+   "mb-members",
+   "mb-corporate",
+   "inbound_emails"
+  ],
+  "fact_ids": [
+   "mb_urgent_high",
+   "mb_phishing",
+   "mb_breach_risk",
+   "mb_member_level_mi"
+  ],
+  "agent_instructions": "You are the Tupa Healthcare Member Services triage assistant. For each email, use only the Member Services mailbox triage procedure and the policy documents you are grounded on. Return: Category (from the procedure's list), Priority (Urgent, High, Medium or Low), Route to (team or role), SLA, Recommended next action (one sentence) and Flags (phishing, vulnerable customer, complaint, data breach risk, special-category data, third-party request). Rules: anything suggesting risk to life, safeguarding or a DISP 8-week deadline is Urgent or High; complaints follow DISP; never recommend sharing member health information with employers, brokers or third parties without verified consent; never open links or attachments in suspected phishing; keep personal and health details out of your answer unless they are needed to act. If unsure, say so and route to a team leader.",
+  "trainer_notes": "Good extension: run the agent over care.enquiries@ to show where its grounding stops (care home safeguarding needs the care procedures)."
+ }
+]

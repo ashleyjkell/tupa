@@ -1,0 +1,433 @@
+[
+ {
+  "id": "ch-preauth-team",
+  "type": "chat",
+  "title": "Pre-authorisation team - General",
+  "team": "Insurance Operations",
+  "channel": "Pre-authorisation",
+  "summary": "The Leeds pre-authorisation team copes with the November backlog: clinical review delays, the callback rota and an oncology fast-track.",
+  "messages": [
+   {
+    "from": "P018",
+    "time": "2026-11-09T08:12",
+    "text": "Morning all. Weekend left us with 41 open requests, 19 of them waiting for clinical review. Megan and Seun, can you take the MyTupa queue first thing please?"
+   },
+   {
+    "from": "P019",
+    "time": "2026-11-09T08:15",
+    "text": "On it. Quite a few are physio follow-ons, those should be quick."
+   },
+   {
+    "from": "P020",
+    "time": "2026-11-09T08:16",
+    "text": "Yep. I've also got two members chasing from Friday, both oncology. Do they still go to Dr Rao?"
+   },
+   {
+    "from": "P018",
+    "time": "2026-11-09T08:19",
+    "text": "Yes, but she's only got Tuesday and Thursday sessions this month. If it's urgent, flag it in Halcyon as 'clinical - urgent' and message me, I'll ask Mark Dobson to triage."
+   },
+   {
+    "from": "P017",
+    "time": "2026-11-09T09:02",
+    "text": "Quick one: same-day rate for October has come out at {{sql:SELECT same_day_pct FROM preauth_monthly WHERE month='2026-10'}}%. That's the lowest since the Halcyon go-live. I'm taking a recovery plan to Andrew this week.",
+    "reactions": [
+     "😬 4"
+    ]
+   },
+   {
+    "from": "P020",
+    "time": "2026-11-09T09:05",
+    "text": "Is that mostly the clinical review wait? Members keep telling me their consultants have already booked the date."
+   },
+   {
+    "from": "P017",
+    "time": "2026-11-09T09:07",
+    "text": "Mostly. The average clinical review took {{sql:SELECT avg_clinical_review_hours FROM preauth_monthly WHERE month='2026-10'}} hours in October. We've got the reviewer budget but two posts are vacant."
+   },
+   {
+    "from": "P019",
+    "time": "2026-11-10T11:40",
+    "text": "FYI, I nearly sent a decline letter to the wrong Mr Evans this morning. Two members with the same surname and the same postcode area. Halcyon auto-filled the email. Caught it on the second check."
+   },
+   {
+    "from": "P018",
+    "time": "2026-11-10T11:44",
+    "text": "Thank you for catching that. After the October one (DPI-145) we can't have another. Everyone: the second check on email address is mandatory for decline letters, no exceptions.",
+    "reactions": [
+     "👍 6"
+    ]
+   },
+   {
+    "from": "P020",
+    "time": "2026-11-12T16:30",
+    "text": "Can we have a callback slot? I'm promising callbacks I can't keep because I'm on the phones all afternoon."
+   },
+   {
+    "from": "P018",
+    "time": "2026-11-12T16:41",
+    "text": "Good idea. Draft rota: 10:00-11:00 and 15:00-16:00 protected for callbacks, two people each slot. I'll put it in the huddle on Tuesday."
+   },
+   {
+    "from": "P017",
+    "time": "2026-11-12T16:50",
+    "text": "Support that. Also I want to trial an oncology fast-track: nurse adviser can authorise standard regimens on the protocol list without waiting for the medical adviser."
+   },
+   {
+    "from": "P019",
+    "time": "2026-11-17T08:05",
+    "text": "Callback rota worked well on Friday, cleared 23 callbacks."
+   },
+   {
+    "from": "P020",
+    "time": "2026-11-17T08:06",
+    "text": "Agreed, much less shouting on the phones 😅"
+   },
+   {
+    "from": "P018",
+    "time": "2026-11-24T08:30",
+    "text": "Update: oncology fast-track went live on Thursday. First four requests turned round the same day. Pending queue is down to {{sql:SELECT pending FROM preauth_monthly WHERE month='2026-11'}} this morning."
+   },
+   {
+    "from": "P017",
+    "time": "2026-11-24T08:45",
+    "text": "Brilliant. Keep logging which ones go through the fast-track, Andrew wants the numbers for the December committee.",
+    "reactions": [
+     "🎉 5"
+    ]
+   },
+   {
+    "from": "P020",
+    "time": "2026-11-27T15:10",
+    "text": "Has anyone used Copilot to summarise a long GP referral letter yet? Worked really well for me, but should we be pasting referral letters into it?"
+   },
+   {
+    "from": "P018",
+    "time": "2026-11-27T15:22",
+    "text": "Only in the Copilot inside our M365 tenant (the work one with the shield icon), never a public AI site. And check the summary against the letter before you rely on it. The AI policy v2 covers it."
+   }
+  ]
+ },
+ {
+  "id": "ch-harbourline-renewal",
+  "type": "chat",
+  "title": "Harbourline renewal 2027",
+  "team": "Corporate Sales",
+  "channel": "Harbourline renewal",
+  "summary": "The account team prepares for the Harbourline Bank renewal; an MI analyst shares a member-level extract and a colleague challenges it.",
+  "messages": [
+   {
+    "from": "P026",
+    "time": "2026-11-11T09:00",
+    "text": "Team, Harbourline renews 01/01. Pricing have landed at +{{sql:SELECT proposed_rate_change_pct FROM corporate_schemes WHERE scheme_id='CS0001'}}% on a loss ratio of {{sql:SELECT loss_ratio FROM corporate_schemes WHERE scheme_id='CS0001'}}. Arden are marketing the scheme to two other insurers. We need a story by the 02/12 broker meeting."
+   },
+   {
+    "from": "P027",
+    "time": "2026-11-11T09:06",
+    "text": "Joanna (their HR) told me the CFO will not sign off anything over 12%. We need to show them levers: excess, guided outpatient, a mental health pathway."
+   },
+   {
+    "from": "P029",
+    "time": "2026-11-11T09:20",
+    "text": "I can pull the claims experience. What do you want, by specialty and month?"
+   },
+   {
+    "from": "P027",
+    "time": "2026-11-11T09:22",
+    "text": "Yes, and the top cost drivers. Arden keep saying oncology and mental health."
+   },
+   {
+    "from": "P029",
+    "time": "2026-11-12T17:48",
+    "text": "Done. I put the full extract in Broker Packs > Harbourline so Arden can see it too: Harbourline claims and pre-auth extract.xlsx. It's every member with a pre-auth this year, name, DOB, specialty and cost, so you can see exactly who's driving it.",
+    "reactions": [
+     "👀 2"
+    ]
+   },
+   {
+    "from": "P027",
+    "time": "2026-11-12T18:03",
+    "text": "Zoe, hang on. That's named health data for bank employees. Broker Packs is shared with the Arden guest accounts. We can't share that with the broker or the employer."
+   },
+   {
+    "from": "P029",
+    "time": "2026-11-12T18:06",
+    "text": "Oh. I thought Broker Packs was internal. I'll move it?"
+   },
+   {
+    "from": "P026",
+    "time": "2026-11-12T18:15",
+    "text": "Please take the guest access off that folder now and move the file somewhere locked down. Then we need the anonymised version: specialty bands, cohorts under 5 suppressed. That's what the MI pack template says."
+   },
+   {
+    "from": "P029",
+    "time": "2026-11-12T18:20",
+    "text": "Will do tomorrow morning first thing."
+   },
+   {
+    "from": "P012",
+    "time": "2026-11-13T08:02",
+    "text": "Just catching up on this. Craig, please let Aisha know so she can decide whether it's a breach. Did anyone at Arden open it?"
+   },
+   {
+    "from": "P026",
+    "time": "2026-11-13T08:10",
+    "text": "Checking the audit log with IT."
+   },
+   {
+    "from": "P029",
+    "time": "2026-11-13T10:44",
+    "text": "Anonymised pack done: oncology {{sql:SELECT COUNT(*) FROM pre_authorisations WHERE scheme_id='CS0001' AND specialty='Oncology'}} cases, mental health {{sql:SELECT COUNT(*) FROM pre_authorisations WHERE scheme_id='CS0001' AND specialty='Mental health'}}, orthopaedics the biggest by count. Saved in Renewals. I haven't moved the original yet, IT said they'd do the permissions change."
+   },
+   {
+    "from": "P027",
+    "time": "2026-11-13T10:50",
+    "text": "Thanks Zoe. The oncology number is right on the suppression line, I'd band it as '5 or fewer' in anything that goes to Arden."
+   },
+   {
+    "from": "P026",
+    "time": "2026-11-20T15:30",
+    "text": "Proposal v2 is with James: +12.4% with a £250 excess and the guided outpatient option. Lucy, can you draft talking points for 02/12?"
+   },
+   {
+    "from": "P027",
+    "time": "2026-11-20T15:41",
+    "text": "Yes. I'll use the anonymised MI only."
+   },
+   {
+    "from": "P012",
+    "time": "2026-11-27T09:15",
+    "text": "Has the original extract actually been moved? I can still see it in Broker Packs.",
+    "reactions": [
+     "😬 3"
+    ]
+   },
+   {
+    "from": "P029",
+    "time": "2026-11-27T09:30",
+    "text": "Sorry, it's still there. IT ticket is open. Will chase."
+   }
+  ]
+ },
+ {
+  "id": "ch-care-home-managers",
+  "type": "chat",
+  "title": "Care home managers",
+  "team": "Tupa Care",
+  "channel": "Home managers",
+  "summary": "Home managers share pressures on agency staffing, a flu outbreak and preparation for Ashcombe Lodge's re-inspection.",
+  "messages": [
+   {
+    "from": "P035",
+    "time": "2026-11-03T08:30",
+    "text": "Morning managers. Reminder that QAV reports for October are now in the Quality Assurance Visits library. Please upload your action plans by Friday."
+   },
+   {
+    "from": "P036",
+    "time": "2026-11-03T08:41",
+    "text": "Hazelbrook's is done. We've got 3 actions still open from the medication error review, mainly the eMAR double-sign at night."
+   },
+   {
+    "from": "P037",
+    "time": "2026-11-03T09:10",
+    "text": "Grace, I'll look at the night medication round when I'm with you on the 12th."
+   },
+   {
+    "from": "P036",
+    "time": "2026-11-07T21:12",
+    "text": "Heads up: 4 residents on the first floor with flu-like symptoms. Closed the floor to visitors, GP and the health protection team informed."
+   },
+   {
+    "from": "P035",
+    "time": "2026-11-07T21:20",
+    "text": "Thanks Grace. Please log it in SafeTrack as a possible outbreak and send the daily sitrep to me and Teresa."
+   },
+   {
+    "from": "P004",
+    "time": "2026-11-08T09:05",
+    "text": "Hope the team is OK Grace. Let me know if you need agency cover agreed above the usual cap, I'll approve it."
+   },
+   {
+    "from": "P036",
+    "time": "2026-11-08T09:30",
+    "text": "Thanks Graham. Agency use has been high anyway with two nurses off sick. Will keep it to essentials."
+   },
+   {
+    "from": "P037",
+    "time": "2026-11-14T16:20",
+    "text": "Ashcombe update: I did an informal check today (not a full QAV). Care plans in date look much better than the {{sql:SELECT care_plans_in_date_pct FROM care_quality_visits WHERE visit_id='QAV-CH03-08'}}% we found at the October QAV, though I haven't audited them properly. Night staffing still relies on agency and the call bell response audit isn't happening every week."
+   },
+   {
+    "from": "P035",
+    "time": "2026-11-14T16:35",
+    "text": "That's progress. The CQC re-inspection could be any time from January. Graham, the action plan review is on the 18th."
+   },
+   {
+    "from": "P004",
+    "time": "2026-11-14T16:40",
+    "text": "Thanks both. I want the call bell audit weekly, no exceptions."
+   },
+   {
+    "from": "P036",
+    "time": "2026-11-18T10:02",
+    "text": "Flu outbreak closed this morning, no new cases for 7 days. Floor reopened to visitors."
+   },
+   {
+    "from": "P035",
+    "time": "2026-11-18T10:05",
+    "text": "Great work Grace and team.",
+    "reactions": [
+     "❤️ 6"
+    ]
+   },
+   {
+    "from": "P036",
+    "time": "2026-11-26T13:40",
+    "text": "Q: our resident list with DNACPR and DoLS status is on the Home Operations site so agency nurses can see it. Someone said that's open to everyone in Tupa. Is that right?"
+   },
+   {
+    "from": "P035",
+    "time": "2026-11-26T13:52",
+    "text": "It shouldn't be. Let's check with IT before the Copilot rollout. Can you send me the link? Don't post it here."
+   }
+  ]
+ },
+ {
+  "id": "ch-copilot-champions",
+  "type": "chat",
+  "title": "Copilot champions",
+  "team": "Copilot Programme",
+  "channel": "Champions",
+  "summary": "Pilot users share prompts that work, things that went wrong and an overshared file that Copilot surfaced.",
+  "messages": [
+   {
+    "from": "P045",
+    "time": "2026-10-05T09:00",
+    "text": "Welcome to the Copilot champions channel! Please share prompts that worked, and anything odd Copilot showed you. Pilot runs to the end of December."
+   },
+   {
+    "from": "P041",
+    "time": "2026-10-05T10:12",
+    "text": "First win: asked Copilot in Excel to explain the variances in the October management accounts. Saved me an hour, but it got one sign wrong so check the numbers."
+   },
+   {
+    "from": "P020",
+    "time": "2026-10-08T14:30",
+    "text": "Asked it to draft a reply to a member about shortfalls. Good tone, but it said our fee schedule is 'published online', which it isn't. Had to fix it."
+   },
+   {
+    "from": "P039",
+    "time": "2026-10-12T11:15",
+    "text": "Prompt that worked for me: 'Summarise the incident reviews in the Incident Reviews library from October, grouped by learning theme, with incident IDs.' Lovely table."
+   },
+   {
+    "from": "P045",
+    "time": "2026-10-20T16:00",
+    "text": "Tip from Hassan's team: if Copilot can't find a document, check it isn't a scanned PDF. It can't read scans until they're OCR'd."
+   },
+   {
+    "from": "P041",
+    "time": "2026-11-04T09:40",
+    "text": "Slightly worrying: I asked 'what is our budgeted agency spend for care homes?' and Copilot quoted a sheet with named care staff and their sickness reasons. It's in Finance > Budgets & Forecasts."
+   },
+   {
+    "from": "P044",
+    "time": "2026-11-04T09:52",
+    "text": "Thanks Arjun, that's exactly what we need to hear. Copilot only shows what you already have access to, so that file is overshared. Logging it for the access review."
+   },
+   {
+    "from": "P015",
+    "time": "2026-11-04T10:05",
+    "text": "Please don't open or forward it again. I'll speak to the owner."
+   },
+   {
+    "from": "P039",
+    "time": "2026-11-10T15:20",
+    "text": "Second one: someone has put a safeguarding case study in Learning & Development with full names in it. Found it by asking for 'safeguarding training examples'."
+   },
+   {
+    "from": "P044",
+    "time": "2026-11-10T15:31",
+    "text": "Added to the list. We're doing a full oversharing review before we go wider. Keep them coming, but message me directly rather than posting details here."
+   },
+   {
+    "from": "P045",
+    "time": "2026-11-18T12:00",
+    "text": "Reminder: Pulse newsletter goes out next week. If you have a Copilot story, send it to me!"
+   },
+   {
+    "from": "P020",
+    "time": "2026-11-25T17:45",
+    "text": "Used Copilot to triage the Member Services inbox this morning: asked it to list emails that mention vulnerability or a complaint. Found the bereavement one I'd missed.",
+    "reactions": [
+     "🙌 5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ch-dental-compliance",
+  "type": "chat",
+  "title": "Dental compliance",
+  "team": "Tupa Dental",
+  "channel": "Compliance",
+  "summary": "The dental compliance lead and practice managers work through audit actions and the Swindon recall list breach.",
+  "messages": [
+   {
+    "from": "P033",
+    "time": "2026-11-02T08:45",
+    "text": "Morning. November audit schedule is in Compliance & Audits. Harrogate is on the 6th, Gemma."
+   },
+   {
+    "from": "P034",
+    "time": "2026-11-02T09:01",
+    "text": "Thanks Rhys. Our emergency kit check is up to date this time, promise!"
+   },
+   {
+    "from": "P033",
+    "time": "2026-11-06T15:30",
+    "text": "Harrogate audit done. Good IPC, but radiography grading still isn't recorded on every X-ray, and one associate's indemnity evidence is missing."
+   },
+   {
+    "from": "P034",
+    "time": "2026-11-06T15:44",
+    "text": "I'll chase the indemnity certificate today. Grading: can we get a template in SmileTrack so it's one click?"
+   },
+   {
+    "from": "P032",
+    "time": "2026-11-06T16:10",
+    "text": "I'll ask the SmileTrack account manager. Until then, a sticky note on every surgery monitor please."
+   },
+   {
+    "from": "P033",
+    "time": "2026-11-18T11:02",
+    "text": "URGENT: Swindon practice shared a patient recall export with an 'anyone with the link' link in a locum booking group. Link disabled, DPO informed. Please check none of your practices are doing the same."
+   },
+   {
+    "from": "P034",
+    "time": "2026-11-18T11:10",
+    "text": "Checked Harrogate, our recall lists stay in SmileTrack. Nothing exported."
+   },
+   {
+    "from": "P032",
+    "time": "2026-11-18T11:25",
+    "text": "Thank you. Priya is aware. We'll need a new recall procedure. No exports outside SmileTrack."
+   },
+   {
+    "from": "P033",
+    "time": "2026-11-20T17:00",
+    "text": "Aisha has reported DPI-146 to the ICO today. {{sql:SELECT individuals_affected FROM dp_incidents WHERE incident_ref='DPI-146'|int}} patients. We'll write to them all next week."
+   },
+   {
+    "from": "P034",
+    "time": "2026-11-24T09:15",
+    "text": "Rhys, a copy of the Swindon export still seems to be in Practice Operations on our SharePoint site. Should that be deleted?"
+   },
+   {
+    "from": "P033",
+    "time": "2026-11-24T09:21",
+    "text": "Don't delete it, it's evidence. I'll ask Aisha and IT to restrict it. Thanks for spotting it."
+   }
+  ]
+ }
+]

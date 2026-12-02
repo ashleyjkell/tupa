@@ -1,0 +1,1258 @@
+{
+  "fictional_name": "Tupa Healthcare",
+  "legal_name": "Tupa Healthcare Group Ltd",
+  "pack_name": "Tupa Healthcare Training Pack",
+  "slug": "tupa",
+  "domain": "tupahealthcare.co.uk",
+  "site_prefix": "TPH",
+  "as_of": "2026-11-30",
+  "sector": "Health insurance and healthcare provision",
+  "tagline": "Healthier lives, together.",
+  "description": "Tupa Healthcare is a UK health insurance and healthcare group with no shareholders: profits are reinvested in care. Tupa Insurance covers about 520,000 people through corporate schemes, SME and individual policies, and the group runs 44 dental centres, 14 care homes, 11 health clinics and a diagnostic centre.",
+  "founded": "1953",
+  "company_number": "Tupa Healthcare Group Ltd 00714382 · Tupa Insurance Ltd 03318206 (authorised by the PRA, regulated by the FCA and PRA, FRN 207391)",
+  "financial_year_end": "31 December",
+  "headcount": 3040,
+  "revenue_label": "£586m revenue (2025)",
+  "hq": {
+    "line1": "Tupa House, 21 Portwall Lane",
+    "city": "Bristol",
+    "postcode": "BS1 6NB"
+  },
+  "offices": [
+    {
+      "name": "Leeds operations centre (Tupa Insurance)",
+      "address": "Aire Point, 3 Whitehall Riverside, Leeds LS1 4BN"
+    },
+    {
+      "name": "London office (corporate sales & pricing)",
+      "address": "4th Floor, 40 Shoe Lane, London EC4A 3BB"
+    },
+    {
+      "name": "Tupa Diagnostic Centre Manchester",
+      "address": "Unit 2, Spinningfields Yard, Manchester M3 3EB"
+    }
+  ],
+  "values": [
+    "Care first",
+    "Do the right thing",
+    "Better together",
+    "Own it"
+  ],
+  "kpis": [
+    {
+      "label": "Insured lives",
+      "value": "{{fact:insured_lives}}"
+    },
+    {
+      "label": "Care home occupancy",
+      "value": "{{fact:care_occupancy_pct}}"
+    },
+    {
+      "label": "Pre-authorisations decided same day (Nov 2026)",
+      "value": "{{fact:preauth_same_day_nov}}"
+    },
+    {
+      "label": "Complaints resolved within 8 weeks (12 months)",
+      "value": "{{fact:complaints_8wk_12m}}"
+    }
+  ],
+  "quick_links": [
+    {
+      "label": "Expenses policy"
+    },
+    {
+      "label": "Claims decision letter template"
+    },
+    {
+      "label": "Complaints handling procedure"
+    },
+    {
+      "label": "AI and Copilot use policy"
+    },
+    {
+      "label": "Data protection policy"
+    },
+    {
+      "label": "Safeguarding policy"
+    },
+    {
+      "label": "Brand guidelines"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1953",
+      "event": "Founded in Bristol as a not-for-profit provident association by a group of regional hospital contributory schemes."
+    },
+    {
+      "date": "1989",
+      "event": "First care homes opened in the South West."
+    },
+    {
+      "date": "2004",
+      "event": "Leeds operations centre opens; claims and member services move north."
+    },
+    {
+      "date": "2012",
+      "event": "First Tupa health clinics open in London and Manchester."
+    },
+    {
+      "date": "2016",
+      "event": "Acquires Brightsmile Dental, a 31-practice dental group, renamed Tupa Dental in 2018."
+    },
+    {
+      "date": "2021",
+      "event": "MyTupa app launches with Tupa Virtual GP and digital pre-authorisation."
+    },
+    {
+      "date": "Jul 2023",
+      "event": "FCA Consumer Duty comes into force; first fair value assessments across all insurance products."
+    },
+    {
+      "date": "Jan 2025",
+      "event": "Halcyon Policy & Claims replaces the legacy insurance platform."
+    },
+    {
+      "date": "Jan 2026",
+      "event": "'Healthier Together 2028' strategy launched."
+    },
+    {
+      "date": "May 2026",
+      "event": "Tupa Diagnostic Centre Manchester opens its second MRI scanner."
+    },
+    {
+      "date": "Jun 2026",
+      "event": "CQC rates Ashcombe Lodge (Exeter) 'Requires improvement', with well-led the weakest key question."
+    },
+    {
+      "date": "Sep 2026",
+      "event": "Microsoft 365 Copilot pilot starts in Insurance Operations, Sales and Clinical Governance."
+    },
+    {
+      "date": "Oct 2026",
+      "event": "January 2027 corporate renewal season opens, with medical inflation running at about 9%."
+    },
+    {
+      "date": "Nov 2026",
+      "event": "ICO-reportable data breach: a dental centre's patient recall list shared by an 'anyone with the link' file."
+    }
+  ],
+  "systems": [
+    {
+      "name": "Halcyon Policy & Claims",
+      "purpose": "Core insurance platform: policies, members, underwriting, pre-authorisations, claims and payments (since January 2025)."
+    },
+    {
+      "name": "ProviderLink",
+      "purpose": "Portal where hospitals, consultants and diagnostic centres request pre-authorisation and submit invoices."
+    },
+    {
+      "name": "MyTupa",
+      "purpose": "Member app and portal: digital pre-authorisation, claims tracking, Tupa Virtual GP and the Nurse Line."
+    },
+    {
+      "name": "BrokerDesk",
+      "purpose": "Broker quoting and scheme administration portal for SME and corporate business."
+    },
+    {
+      "name": "RateWise",
+      "purpose": "Pricing and renewal rating models used by the actuarial team."
+    },
+    {
+      "name": "CareLedger",
+      "purpose": "Care home resident management: e-care plans, eMAR (medicines), fees and occupancy."
+    },
+    {
+      "name": "SmileTrack",
+      "purpose": "Dental practice management: appointments, patient records, recalls, NHS claims (UDAs) and treatment plans."
+    },
+    {
+      "name": "ClinicOne",
+      "purpose": "Health clinic booking and electronic patient record, including health assessment reports and results."
+    },
+    {
+      "name": "SafeTrack",
+      "purpose": "Incident, risk, complaints and safeguarding management for care, dental and clinics."
+    },
+    {
+      "name": "PeopleFirst",
+      "purpose": "HR, payroll, absence, training records and right-to-work / sponsorship checks."
+    },
+    {
+      "name": "Northstar Finance",
+      "purpose": "ERP: general ledger, purchase ledger, budgets and supplier payments."
+    },
+    {
+      "name": "Outlay",
+      "purpose": "Expense claims app with receipt capture and manager approval."
+    },
+    {
+      "name": "Microsoft 365",
+      "purpose": "Outlook, Teams, SharePoint, OneDrive, Power BI, Power Automate and Copilot."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "PMI",
+      "definition": "Private medical insurance: pays for eligible private treatment of acute conditions that arise after cover starts."
+    },
+    {
+      "term": "Pre-authorisation",
+      "definition": "Checking and confirming that a treatment is covered before it happens. Tupa gives an authorisation number that the provider quotes on its invoice."
+    },
+    {
+      "term": "Moratorium underwriting",
+      "definition": "No medical questionnaire at joining; conditions the member had symptoms, treatment or advice for in the 5 years before joining are excluded until they have had 2 continuous years without symptoms, treatment or advice."
+    },
+    {
+      "term": "FMU",
+      "definition": "Full medical underwriting: the member declares their medical history at joining and specific exclusions are written into the policy."
+    },
+    {
+      "term": "CPME",
+      "definition": "Continued personal medical exclusions: a switcher keeps the exclusions from their previous insurer's policy."
+    },
+    {
+      "term": "MHD",
+      "definition": "Medical history disregarded: pre-existing conditions are covered. Usually only for larger corporate schemes."
+    },
+    {
+      "term": "Excess",
+      "definition": "The amount a member pays towards a claim each policy year before Tupa pays."
+    },
+    {
+      "term": "Shortfall",
+      "definition": "The difference between a consultant's fee and Tupa's fee schedule, which the member pays if they use a consultant outside the fee schedule."
+    },
+    {
+      "term": "Guided Pathway",
+      "definition": "A lower-premium option where Tupa chooses the consultant and hospital from a shortlist after a GP referral."
+    },
+    {
+      "term": "Health trust (ASO)",
+      "definition": "Administrative services only: a large employer funds its own claims and Tupa administers them for a fee."
+    },
+    {
+      "term": "Loss ratio",
+      "definition": "Claims paid divided by premium. Above 100% the scheme costs more than it brings in."
+    },
+    {
+      "term": "IPT",
+      "definition": "Insurance Premium Tax, 12% on PMI premiums."
+    },
+    {
+      "term": "Consumer Duty",
+      "definition": "FCA rule (from July 2023) that firms must deliver good outcomes for retail customers: products & services, price & value, consumer understanding and consumer support."
+    },
+    {
+      "term": "FOS",
+      "definition": "Financial Ombudsman Service. Members can refer a complaint within 6 months of Tupa's final response, or after 8 weeks if there is no final response."
+    },
+    {
+      "term": "SRC",
+      "definition": "Summary resolution communication: a complaint resolved to the member's satisfaction within 3 business days."
+    },
+    {
+      "term": "Fair value assessment",
+      "definition": "Annual Consumer Duty review that each product's price is reasonable for the benefits members receive."
+    },
+    {
+      "term": "QAV",
+      "definition": "Quality Assurance Visit: Tupa's internal unannounced care home inspection, rated against the five CQC key questions."
+    },
+    {
+      "term": "CQC key questions",
+      "definition": "Is the service safe, effective, caring, responsive and well-led?"
+    },
+    {
+      "term": "PSIRF",
+      "definition": "Patient Safety Incident Response Framework: proportionate, learning-focused responses to incidents (after action reviews, PSIIs)."
+    },
+    {
+      "term": "PSII",
+      "definition": "Patient safety incident investigation: the most in-depth PSIRF response, for incidents with significant learning potential."
+    },
+    {
+      "term": "Duty of candour",
+      "definition": "Legal duty (Regulation 20) to tell a person, apologise and write to them after a notifiable safety incident (moderate harm or worse)."
+    },
+    {
+      "term": "DoLS",
+      "definition": "Deprivation of Liberty Safeguards: legal authorisation needed when a resident who lacks capacity is under continuous supervision and not free to leave."
+    },
+    {
+      "term": "CHC / FNC",
+      "definition": "NHS Continuing Healthcare (fully NHS-funded care) / Funded Nursing Care contribution for residents who need nursing."
+    },
+    {
+      "term": "HTM 01-05",
+      "definition": "Department of Health guidance on decontamination in primary care dental practices."
+    },
+    {
+      "term": "IR(ME)R",
+      "definition": "Ionising Radiation (Medical Exposure) Regulations 2017: rules for safe use of X-rays on patients."
+    },
+    {
+      "term": "UDA",
+      "definition": "Unit of dental activity: how NHS dental contracts in England are measured and paid."
+    },
+    {
+      "term": "DNA",
+      "definition": "Did not attend: a booked appointment the patient missed."
+    },
+    {
+      "term": "Special-category data",
+      "definition": "UK GDPR term for sensitive data including health. Needs a specific lawful condition and extra protection."
+    },
+    {
+      "term": "Nurse Line",
+      "definition": "Tupa's 24/7 nurse-led health helpline, included with all Tupa Insurance policies."
+    }
+  ],
+  "brand": {
+    "primary": "#1F6F5C",
+    "secondary": "#5F8F86",
+    "accent": "#E8734A",
+    "dark": "#123B33",
+    "light": "#EEF5F2",
+    "logo_shape": "leaf",
+    "logo_text": "tupa",
+    "monogram": "T",
+    "font_heading": "Segoe UI Semibold",
+    "font_body": "Segoe UI"
+  },
+  "mailboxes": [
+    {
+      "address": "memberservices@tupahealthcare.co.uk",
+      "name": "Member Services",
+      "owner": "claims",
+      "description": "Members' emails about claims, pre-authorisations, excesses, payments and policy questions; provider invoice queries; MyTupa notifications."
+    },
+    {
+      "address": "corporate.clientservices@tupahealthcare.co.uk",
+      "name": "Corporate Client Services",
+      "owner": "sales",
+      "description": "HR and reward managers at corporate clients and their brokers: joiners and leavers, scheme changes, invoices, renewal queries and MI requests."
+    },
+    {
+      "address": "care.enquiries@tupahealthcare.co.uk",
+      "name": "Care Home Enquiries",
+      "owner": "care",
+      "description": "Families, local authority commissioners, hospital discharge teams and residents' representatives: admissions, fees, visiting and concerns."
+    }
+  ],
+  "departments": [
+    {
+      "id": "hub",
+      "name": "Tupa Hub",
+      "hub": true,
+      "head": "P001",
+      "description": "The group intranet: news, CEO updates, group policies, templates, brand and everything for new starters.",
+      "libraries": [
+        {
+          "name": "News"
+        },
+        {
+          "name": "Company Policies"
+        },
+        {
+          "name": "Templates"
+        },
+        {
+          "name": "Brand & Comms"
+        },
+        {
+          "name": "New Starters"
+        },
+        {
+          "name": "Leadership Updates"
+        }
+      ]
+    },
+    {
+      "id": "claims",
+      "name": "Insurance Operations & Claims",
+      "site_alias": "InsuranceOps",
+      "head": "P010",
+      "description": "The Leeds operations centre: member services, specialist pre-authorisation, claims assessment, decision letters and customer relations (complaints).",
+      "libraries": [
+        {
+          "name": "Claims Procedures",
+          "description": "How we assess claims and apply benefits, excesses and fee schedules"
+        },
+        {
+          "name": "Pre-authorisation",
+          "description": "Eligibility guidance, clinical review criteria and pre-authorisation decision letters"
+        },
+        {
+          "name": "Claim Decisions",
+          "description": "Decline and part-payment letters issued to members"
+        },
+        {
+          "name": "Customer Relations",
+          "description": "Complaints procedures, final responses, FOS cases and root-cause analysis"
+        },
+        {
+          "name": "Member Services",
+          "description": "Call guides, mailbox procedures, scripts and knowledge articles"
+        },
+        {
+          "name": "Operations MI",
+          "description": "Weekly and monthly operations dashboards"
+        }
+      ]
+    },
+    {
+      "id": "underwriting",
+      "name": "Underwriting, Pricing & Networks",
+      "site_alias": "Underwriting",
+      "head": "P011",
+      "description": "Underwriting rules, pricing and actuarial, product governance and fair value, and the hospital and provider network.",
+      "libraries": [
+        {
+          "name": "Underwriting Guidelines",
+          "description": "Moratorium, FMU, CPME and MHD rules and the referral desk"
+        },
+        {
+          "name": "Pricing & Actuarial",
+          "description": "Rating models, medical inflation assumptions and renewal rating"
+        },
+        {
+          "name": "Product Governance",
+          "description": "Product approval, policy wordings, benefit tables and Consumer Duty fair value assessments"
+        },
+        {
+          "name": "Provider Network",
+          "description": "Network strategy, tariffs and provider quality"
+        },
+        {
+          "name": "Provider Agreements",
+          "description": "Agreement summaries for hospitals, diagnostic centres and therapy networks"
+        }
+      ]
+    },
+    {
+      "id": "sales",
+      "name": "Corporate & Individual Sales",
+      "site_alias": "Sales",
+      "head": "P012",
+      "description": "Corporate and SME schemes, account management, renewals, broker relationships and individual sales.",
+      "libraries": [
+        {
+          "name": "Corporate Accounts",
+          "description": "Account plans and correspondence for named corporate schemes"
+        },
+        {
+          "name": "Renewals",
+          "description": "Renewal summaries, terms and negotiation notes"
+        },
+        {
+          "name": "Broker Packs",
+          "description": "Material shared with brokers and intermediaries - must not contain member-level data"
+        },
+        {
+          "name": "Proposals & Tenders",
+          "description": "New business proposals and tender responses"
+        },
+        {
+          "name": "Individual Sales",
+          "description": "Direct-to-consumer sales scripts and campaigns"
+        }
+      ]
+    },
+    {
+      "id": "clinics",
+      "name": "Clinics & Diagnostics",
+      "site_alias": "Clinics",
+      "head": "P006",
+      "description": "Eleven health clinics and the Manchester diagnostic centre: health assessments, private GP, physiotherapy, mental health and imaging.",
+      "libraries": [
+        {
+          "name": "Clinic Operations",
+          "description": "Booking, rota and operating procedures"
+        },
+        {
+          "name": "Clinical Protocols",
+          "description": "Health assessment and GP protocols, results management"
+        },
+        {
+          "name": "Performance",
+          "description": "Monthly clinic performance reports"
+        },
+        {
+          "name": "Diagnostics",
+          "description": "Imaging pathways, IR(ME)R procedures and referral criteria"
+        },
+        {
+          "name": "Corporate Health Days",
+          "description": "On-site health assessment events for corporate clients"
+        }
+      ]
+    },
+    {
+      "id": "dental",
+      "name": "Tupa Dental",
+      "site_alias": "Dental",
+      "head": "P005",
+      "description": "Forty-four dental centres: practice operations, compliance audits, clinical standards, NHS contracts and patient communications.",
+      "libraries": [
+        {
+          "name": "Practice Operations",
+          "description": "Practice manual, rotas, recalls and patient journey"
+        },
+        {
+          "name": "Compliance & Audits",
+          "description": "Annual practice compliance audits and action plans"
+        },
+        {
+          "name": "Clinical Standards",
+          "description": "Infection control, radiography and clinical policies"
+        },
+        {
+          "name": "NHS Contracts",
+          "description": "UDA delivery, contract variations and commissioner correspondence"
+        },
+        {
+          "name": "Patient Communications",
+          "description": "Letters, price lists and recall templates"
+        }
+      ]
+    },
+    {
+      "id": "care",
+      "name": "Tupa Care Homes",
+      "site_alias": "CareHomes",
+      "head": "P004",
+      "description": "Fourteen care homes in England: home operations, Quality Assurance Visits, admissions and fees, care standards and workforce.",
+      "libraries": [
+        {
+          "name": "Home Operations",
+          "description": "Operating manual, home profiles and daily routines"
+        },
+        {
+          "name": "Quality Assurance Visits",
+          "description": "Internal QAV reports against the five CQC key questions"
+        },
+        {
+          "name": "Admissions & Fees",
+          "description": "Admission procedures, fee schedules and resident contracts"
+        },
+        {
+          "name": "Care Standards",
+          "description": "Falls, pressure care, medicines, nutrition and DoLS standards"
+        },
+        {
+          "name": "Workforce",
+          "description": "Staffing models, agency use and sponsored worker compliance"
+        }
+      ]
+    },
+    {
+      "id": "clinical",
+      "name": "Clinical Governance",
+      "site_alias": "ClinicalGov",
+      "head": "P007",
+      "description": "Patient safety (PSIRF), incident reviews, duty of candour, safeguarding, clinical policies, clinical audit and complaints for the care, dental and clinic businesses.",
+      "libraries": [
+        {
+          "name": "Incident Reviews",
+          "description": "Incident reviews, after action reviews and PSIIs"
+        },
+        {
+          "name": "Safeguarding",
+          "description": "Safeguarding policy, referrals and training"
+        },
+        {
+          "name": "Clinical Policies",
+          "description": "Group clinical policies and the Caldicott framework"
+        },
+        {
+          "name": "Clinical Audit",
+          "description": "Audit programme and results"
+        },
+        {
+          "name": "Complaints & Patient Experience",
+          "description": "Provision complaints, final responses and feedback"
+        }
+      ]
+    },
+    {
+      "id": "risk",
+      "name": "Risk, Compliance & Data Protection",
+      "site_alias": "Risk",
+      "head": "P008",
+      "description": "Board and committee papers, the risk framework, FCA and PRA compliance, Consumer Duty, data protection and group policies. Board material is restricted.",
+      "libraries": [
+        {
+          "name": "Board & Committees",
+          "description": "Board and committee packs and minutes (restricted)"
+        },
+        {
+          "name": "Risk Management",
+          "description": "Risk appetite, risk register and ORSA"
+        },
+        {
+          "name": "Regulatory",
+          "description": "FCA, PRA, CQC and ICO correspondence and returns"
+        },
+        {
+          "name": "Consumer Duty",
+          "description": "Outcome monitoring, vulnerable customers and the annual board report"
+        },
+        {
+          "name": "Data Protection",
+          "description": "ROPA, DPIAs, breach log and SAR procedures"
+        },
+        {
+          "name": "Group Policies",
+          "description": "Policy framework and approved group policies"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "Finance & Procurement",
+      "site_alias": "Finance",
+      "head": "P002",
+      "description": "Management accounts, budgets and forecasts, procurement and suppliers, audit and the claims cost reconciliation.",
+      "libraries": [
+        {
+          "name": "Management Accounts"
+        },
+        {
+          "name": "Budgets & Forecasts"
+        },
+        {
+          "name": "Procurement & Suppliers"
+        },
+        {
+          "name": "Audit"
+        },
+        {
+          "name": "Claims Cost Reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "name": "People & Technology",
+      "site_alias": "People",
+      "head": "P009",
+      "description": "HR policies, recruitment, learning, payroll and expenses, IT and information security, and the Copilot programme.",
+      "libraries": [
+        {
+          "name": "HR Policies",
+          "description": "Employee handbook and people policies"
+        },
+        {
+          "name": "Recruitment",
+          "description": "Job descriptions, adverts and sponsor-licence records"
+        },
+        {
+          "name": "Learning & Development",
+          "description": "Training materials and mandatory training compliance"
+        },
+        {
+          "name": "Expenses",
+          "description": "Expenses policy, claims and receipts"
+        },
+        {
+          "name": "IT & Security",
+          "description": "IT policies, security standards and service desk"
+        },
+        {
+          "name": "Copilot Programme",
+          "description": "Copilot pilot plan, champions, prompt library and AI use policy"
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "P001",
+      "name": "Helena Marsh",
+      "title": "Group Chief Executive",
+      "department": "hub",
+      "manager": null,
+      "email": "helena.marsh@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0101",
+      "location": "Bristol",
+      "start_date": "2019-04-01",
+      "bio": "Joined from a large NHS foundation trust where she was chief operating officer. Leads the group across insurance, care, dental and clinics, and owns the 'Healthier Together 2028' strategy.",
+      "persona_notes": "Composed, purpose-led and a little impatient with slides that hide the point. Asks 'what does this mean for a member, a resident or a patient?' Wants one-page summaries before every board, and is the executive sponsor of the Copilot pilot."
+    },
+    {
+      "id": "P002",
+      "name": "Daniel Okonjo",
+      "title": "Chief Financial Officer",
+      "department": "finance",
+      "manager": "P001",
+      "email": "daniel.okonjo@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0102",
+      "location": "Bristol",
+      "start_date": "2020-09-14",
+      "bio": "Chartered accountant (ACA) with a background in general insurance finance and Solvency UK reporting. Responsible for finance, procurement, treasury and investor-style reporting to the board.",
+      "persona_notes": "Precise and sceptical; wants every number reconciled to the ledger or to Halcyon. Worried about claims inflation outrunning premium increases and about care-home agency costs. Will ask 'which version of the forecast is this?'"
+    },
+    {
+      "id": "P003",
+      "name": "Fiona Strachan",
+      "title": "Managing Director, Tupa Insurance",
+      "department": "underwriting",
+      "manager": "P001",
+      "email": "fiona.strachan@tupahealthcare.co.uk",
+      "phone": "+44 113 496 0103",
+      "location": "Leeds",
+      "start_date": "2021-02-01",
+      "bio": "Runs the insurance business: underwriting, pricing, provider network, claims, member services and corporate sales. Holds the SMF for the insurer's conduct (Consumer Duty champion on the board).",
+      "persona_notes": "Commercial and data-driven. Under pressure on corporate retention during a high-inflation renewal season and on pre-authorisation turnaround. Wants Copilot to 'get my team out of their inboxes'."
+    },
+    {
+      "id": "P004",
+      "name": "Graham Tully",
+      "title": "Managing Director, Tupa Care",
+      "department": "care",
+      "manager": "P001",
+      "email": "graham.tully@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0104",
+      "location": "Bristol",
+      "start_date": "2018-06-04",
+      "bio": "Former registered nurse who moved into care operations. Leads the 14 Tupa care homes and the care quality team.",
+      "persona_notes": "Warm, protective of home managers, cautious about anything that adds admin. Knows Ashcombe Lodge is the problem home after its 'Requires improvement' rating. Prefers a phone call to a long email."
+    },
+    {
+      "id": "P005",
+      "name": "Priya Venkatesan",
+      "title": "Managing Director, Tupa Dental",
+      "department": "dental",
+      "manager": "P001",
+      "email": "priya.venkatesan@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0105",
+      "location": "Bristol",
+      "start_date": "2022-01-10",
+      "bio": "Dentist by background who moved into management. Leading the turnaround of 44 dental centres: better margins, associate recruitment and a cleaner NHS/private mix.",
+      "persona_notes": "Fast-paced, numbers-focused, frustrated by inconsistent practice compliance. Still smarting from the November recall-list data breach and wants it never to happen again."
+    },
+    {
+      "id": "P006",
+      "name": "Marcus Bell",
+      "title": "Managing Director, Tupa Clinics & Diagnostics",
+      "department": "clinics",
+      "manager": "P001",
+      "email": "marcus.bell@tupahealthcare.co.uk",
+      "phone": "+44 20 7946 0106",
+      "location": "London",
+      "start_date": "2023-03-06",
+      "bio": "Joined from a high-street optometry chain. Runs 11 health clinics and the Manchester diagnostic centre, and the corporate health assessment contracts.",
+      "persona_notes": "Growth-minded and customer-obsessed. Wants corporate clients to book health assessments through the clinics. Pain point: missed appointments (DNAs) and GP vacancies."
+    },
+    {
+      "id": "P007",
+      "name": "Dr Ruth Adeyemi",
+      "title": "Group Medical Director",
+      "department": "clinical",
+      "manager": "P001",
+      "email": "ruth.adeyemi@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0107",
+      "location": "Bristol",
+      "start_date": "2020-01-13",
+      "bio": "Consultant physician (FRCP) and Caldicott Guardian. Leads clinical governance, patient safety, safeguarding and the clinical review of insurance policy decisions.",
+      "persona_notes": "Thoughtful, exacting, insists on learning over blame (PSIRF). Very alert to special-category data and to AI being used for clinical decisions. Asks 'who is the accountable clinician?'"
+    },
+    {
+      "id": "P008",
+      "name": "Simon Hale",
+      "title": "Chief Risk Officer",
+      "department": "risk",
+      "manager": "P001",
+      "email": "simon.hale@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0108",
+      "location": "Bristol",
+      "start_date": "2019-11-04",
+      "bio": "Former FCA supervisor. Owns the risk framework, compliance, data protection and the regulatory relationships with the FCA, PRA, CQC and ICO.",
+      "persona_notes": "Calm, methodical and a little dry. Wants evidence of controls, not assurances. Worried about the Copilot pilot surfacing overshared files and about Consumer Duty outcomes for vulnerable members."
+    },
+    {
+      "id": "P009",
+      "name": "Claire Donnelly",
+      "title": "Chief People & Technology Officer",
+      "department": "people",
+      "manager": "P001",
+      "email": "claire.donnelly@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0109",
+      "location": "Bristol",
+      "start_date": "2021-07-19",
+      "bio": "HR leader who added technology to her remit in 2024. Owns HR, payroll, recruitment, IT, information security, internal comms and the Copilot programme.",
+      "persona_notes": "Enthusiastic about AI but realistic about change fatigue in care and dental. Asks for 'one thing we can stop doing'. Champions the Copilot champions network."
+    },
+    {
+      "id": "P010",
+      "name": "Andrew Kirkby",
+      "title": "Director of Insurance Operations",
+      "department": "claims",
+      "manager": "P003",
+      "email": "andrew.kirkby@tupahealthcare.co.uk",
+      "phone": "+44 113 496 0110",
+      "location": "Leeds",
+      "start_date": "2017-05-22",
+      "bio": "Runs the Leeds operations centre: member services, specialist pre-authorisation, claims assessment and customer relations (complaints).",
+      "persona_notes": "Operational, loyal to his teams, measured on turnaround and complaints. Lives in the weekly ops dashboard. Wants a daily summary of what's late and why."
+    },
+    {
+      "id": "P011",
+      "name": "Nadia Farooq",
+      "title": "Director of Underwriting, Pricing & Networks",
+      "department": "underwriting",
+      "manager": "P003",
+      "email": "nadia.farooq@tupahealthcare.co.uk",
+      "phone": "+44 113 496 0111",
+      "location": "Leeds",
+      "start_date": "2019-02-25",
+      "bio": "Fellow of the Institute and Faculty of Actuaries. Responsible for underwriting rules, pricing, product governance and the hospital and provider network.",
+      "persona_notes": "Analytical, direct, allergic to vague claims MI. Negotiating hard with hospital groups on 2027 tariffs. Wants Copilot to summarise long provider contracts and fair value assessments."
+    },
+    {
+      "id": "P012",
+      "name": "James Whitfield",
+      "title": "Commercial Director",
+      "department": "sales",
+      "manager": "P003",
+      "email": "james.whitfield@tupahealthcare.co.uk",
+      "phone": "+44 20 7946 0112",
+      "location": "London",
+      "start_date": "2020-04-20",
+      "bio": "Leads corporate, SME and individual sales and account management, and the broker relationships.",
+      "persona_notes": "Charming, competitive and target-driven. Worried about losing large schemes at the January renewal. Sometimes asks for client data in ways that make the DPO nervous."
+    },
+    {
+      "id": "P013",
+      "name": "Eleanor Ashworth",
+      "title": "Chair of the Board",
+      "department": "risk",
+      "manager": null,
+      "email": "eleanor.ashworth@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0113",
+      "location": "Board member (non-executive)",
+      "start_date": "2022-05-01",
+      "bio": "Independent non-executive chair; former chief executive of a mutual insurer. Chairs the board and the Nominations Committee.",
+      "persona_notes": "Board perspective: wants assurance with evidence. Reads every paper and asks where the member and resident voice is. Notices when numbers differ between papers."
+    },
+    {
+      "id": "P014",
+      "name": "Tom Hadley",
+      "title": "Company Secretary & Head of Governance",
+      "department": "risk",
+      "manager": "P001",
+      "email": "tom.hadley@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0114",
+      "location": "Bristol",
+      "start_date": "2016-10-03",
+      "bio": "Runs the board and committee cycle, the SMCR responsibilities map, regulatory returns calendar and the group policy framework.",
+      "persona_notes": "Organised, deadline-driven, quietly despairs at late papers. Has to turn messy reports into consistent cover sheets. Keeper of the board action log."
+    },
+    {
+      "id": "P015",
+      "name": "Aisha Rahman",
+      "title": "Data Protection Officer",
+      "department": "risk",
+      "manager": "P008",
+      "email": "aisha.rahman@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0115",
+      "location": "Bristol",
+      "start_date": "2021-03-15",
+      "bio": "Leads data protection across the group: the ROPA, DPIAs, subject access requests, breach assessment and ICO reporting.",
+      "persona_notes": "Principled and practical. Has been asking for a SharePoint permissions clean-up before Copilot goes wide. Will spot health data in the wrong place instantly."
+    },
+    {
+      "id": "P016",
+      "name": "Kevin Doyle",
+      "title": "Head of Compliance",
+      "department": "risk",
+      "manager": "P008",
+      "email": "kevin.doyle@tupahealthcare.co.uk",
+      "phone": "+44 113 496 0116",
+      "location": "Leeds",
+      "start_date": "2018-08-13",
+      "bio": "Leads FCA conduct compliance for Tupa Insurance: Consumer Duty monitoring, complaints (DISP) oversight, financial promotions and broker oversight.",
+      "persona_notes": "Thorough, rule-quoting, fair. Wants every decline letter to explain the reason plainly and every final response to include FOS rights correctly."
+    },
+    {
+      "id": "P017",
+      "name": "Sarah Pennington",
+      "title": "Head of Claims & Pre-authorisation",
+      "department": "claims",
+      "manager": "P010",
+      "email": "sarah.pennington@tupahealthcare.co.uk",
+      "phone": "+44 113 496 0117",
+      "location": "Leeds",
+      "start_date": "2016-01-11",
+      "bio": "Runs claims assessment, the specialist pre-authorisation team and counter-fraud referrals.",
+      "persona_notes": "Experienced and unflappable; knows every benefit table. Concerned that decline letters are inconsistent and that the clinical review queue is growing."
+    },
+    {
+      "id": "P018",
+      "name": "Lewis Grant",
+      "title": "Pre-authorisation Team Leader",
+      "department": "claims",
+      "manager": "P017",
+      "email": "lewis.grant@tupahealthcare.co.uk",
+      "phone": "+44 113 496 0118",
+      "location": "Leeds",
+      "start_date": "2019-09-02",
+      "bio": "Leads the specialist pre-authorisation advisers handling oncology, mental health and high-cost diagnostics requests.",
+      "persona_notes": "Busy, practical, measured on same-day decisions. Wants a quick way to check eligibility questions against the policy wording."
+    },
+    {
+      "id": "P019",
+      "name": "Megan Clarke",
+      "title": "Claims Assessor",
+      "department": "claims",
+      "manager": "P017",
+      "email": "megan.clarke@tupahealthcare.co.uk",
+      "phone": "+44 113 496 0119",
+      "location": "Leeds",
+      "start_date": "2023-04-17",
+      "bio": "Assesses provider and member claims against benefits, fee schedules and authorisations.",
+      "persona_notes": "Learner persona. Accurate but slow with letters. Wants help drafting clear decline and part-payment letters and finding the right policy clause."
+    },
+    {
+      "id": "P020",
+      "name": "Seun Bakare",
+      "title": "Member Services Adviser",
+      "department": "claims",
+      "manager": "P018",
+      "email": "seun.bakare@tupahealthcare.co.uk",
+      "phone": "+44 113 496 0120",
+      "location": "Leeds",
+      "start_date": "2025-02-03",
+      "bio": "Answers calls, webchat and the Member Services mailbox: claims queries, pre-authorisation requests, policy questions.",
+      "persona_notes": "Learner persona. Ten months in. The shared mailbox is his biggest headache: urgent items and vulnerable members get buried. Wants triage help."
+    },
+    {
+      "id": "P021",
+      "name": "Rachel Hume",
+      "title": "Customer Relations Manager",
+      "department": "claims",
+      "manager": "P010",
+      "email": "rachel.hume@tupahealthcare.co.uk",
+      "phone": "+44 113 496 0121",
+      "location": "Leeds",
+      "start_date": "2018-03-26",
+      "bio": "Manages the complaints team for Tupa Insurance, root-cause analysis, FOS cases and complaints MI.",
+      "persona_notes": "Methodical, empathetic, a stickler for DISP timescales. Knows that renewal-price complaints are rising. Wants final responses that are kind and correct."
+    },
+    {
+      "id": "P022",
+      "name": "Ben Carter",
+      "title": "Complaints Handler",
+      "department": "claims",
+      "manager": "P021",
+      "email": "ben.carter@tupahealthcare.co.uk",
+      "phone": "+44 113 496 0122",
+      "location": "Leeds",
+      "start_date": "2024-06-10",
+      "bio": "Investigates insurance complaints and writes summary resolution communications and final responses.",
+      "persona_notes": "Learner persona. Writes well but struggles to pull claim history, call notes and letters into one timeline quickly."
+    },
+    {
+      "id": "P023",
+      "name": "Victoria Lam",
+      "title": "Head of Pricing & Actuarial",
+      "department": "underwriting",
+      "manager": "P011",
+      "email": "victoria.lam@tupahealthcare.co.uk",
+      "phone": "+44 20 7946 0123",
+      "location": "London",
+      "start_date": "2020-11-02",
+      "bio": "Leads pricing models, medical inflation assumptions, corporate renewal rating and the fair value assessments.",
+      "persona_notes": "Quantitative, careful, hates spreadsheets with hard-coded numbers. Wants Copilot to explain rating factors in plain English for account managers."
+    },
+    {
+      "id": "P024",
+      "name": "Owen Jenkins",
+      "title": "Provider Network Manager",
+      "department": "underwriting",
+      "manager": "P011",
+      "email": "owen.jenkins@tupahealthcare.co.uk",
+      "phone": "+44 113 496 0124",
+      "location": "Leeds",
+      "start_date": "2017-07-31",
+      "bio": "Manages agreements and tariffs with hospitals, diagnostic centres, therapy and mental health networks.",
+      "persona_notes": "Negotiator, relationship-driven, buried in contract PDFs. Wants renewal dates and tariff changes summarised across 40+ agreements."
+    },
+    {
+      "id": "P025",
+      "name": "Hannah Mistry",
+      "title": "Underwriting Manager",
+      "department": "underwriting",
+      "manager": "P011",
+      "email": "hannah.mistry@tupahealthcare.co.uk",
+      "phone": "+44 113 496 0125",
+      "location": "Leeds",
+      "start_date": "2019-01-14",
+      "bio": "Owns underwriting guidelines (moratorium, FMU, CPME, MHD) and the underwriting referral desk.",
+      "persona_notes": "Precise, rules-first. Fields endless 'is this pre-existing?' questions from claims and sales."
+    },
+    {
+      "id": "P026",
+      "name": "Craig Robertson",
+      "title": "Head of Corporate Account Management",
+      "department": "sales",
+      "manager": "P012",
+      "email": "craig.robertson@tupahealthcare.co.uk",
+      "phone": "+44 20 7946 0126",
+      "location": "London",
+      "start_date": "2018-02-05",
+      "bio": "Leads the account managers for large corporate and mid-market schemes, and the corporate client services team.",
+      "persona_notes": "Relationship-focused, renewal-season stressed. Wants renewal packs that tell a clear story and an early warning list of at-risk schemes."
+    },
+    {
+      "id": "P027",
+      "name": "Lucy Fenwick",
+      "title": "Senior Account Manager",
+      "department": "sales",
+      "manager": "P026",
+      "email": "lucy.fenwick@tupahealthcare.co.uk",
+      "phone": "+44 20 7946 0127",
+      "location": "London",
+      "start_date": "2021-09-20",
+      "bio": "Manages a portfolio of large corporate schemes, including Harbourline Bank and Calderbrook Engineering.",
+      "persona_notes": "Learner persona. Lives in Outlook and PowerPoint; needs renewal summaries and client emails drafted fast without sharing anything she shouldn't."
+    },
+    {
+      "id": "P028",
+      "name": "Imran Sheikh",
+      "title": "Corporate Client Services Team Leader",
+      "department": "sales",
+      "manager": "P026",
+      "email": "imran.sheikh@tupahealthcare.co.uk",
+      "phone": "+44 113 496 0128",
+      "location": "Leeds",
+      "start_date": "2020-05-11",
+      "bio": "Leads the team that works the Corporate Client Services mailbox: joiners and leavers, scheme changes, invoices and HR queries.",
+      "persona_notes": "Process-minded. HR managers keep asking for individual employees' claims details, which the team must refuse. Wants consistent replies."
+    },
+    {
+      "id": "P029",
+      "name": "Zoe Barker",
+      "title": "Sales MI Analyst",
+      "department": "sales",
+      "manager": "P026",
+      "email": "zoe.barker@tupahealthcare.co.uk",
+      "phone": "+44 20 7946 0129",
+      "location": "London",
+      "start_date": "2022-08-01",
+      "bio": "Builds claims MI and renewal analysis packs for account managers and brokers.",
+      "persona_notes": "Quick with Excel and Power BI, under deadline pressure. Built a 'quick' member-level extract for a renewal and saved it in the wrong library."
+    },
+    {
+      "id": "P030",
+      "name": "Dr Joseph Mensah",
+      "title": "Clinical Lead, Health Clinics",
+      "department": "clinics",
+      "manager": "P006",
+      "email": "joseph.mensah@tupahealthcare.co.uk",
+      "phone": "+44 20 7946 0130",
+      "location": "London",
+      "start_date": "2019-10-07",
+      "bio": "GP and clinical lead for the health clinics: assessment protocols, GP quality, results management and referrals.",
+      "persona_notes": "Calm, evidence-based. Wants assessment reports to follow NICE guidance and abnormal results to be followed up within 48 hours."
+    },
+    {
+      "id": "P031",
+      "name": "Natalie Ford",
+      "title": "Clinic Manager, Manchester",
+      "department": "clinics",
+      "manager": "P006",
+      "email": "natalie.ford@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0131",
+      "location": "Manchester",
+      "start_date": "2020-02-17",
+      "bio": "Manages the Manchester health clinic and the co-located diagnostic centre: rotas, bookings, corporate days and budget.",
+      "persona_notes": "Learner persona. Organised, juggling DNAs, a radiographer vacancy and corporate health-day requests. Wants monthly reports written for her."
+    },
+    {
+      "id": "P032",
+      "name": "Dr Sian Llewellyn",
+      "title": "Clinical Director, Tupa Dental",
+      "department": "dental",
+      "manager": "P005",
+      "email": "sian.llewellyn@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0132",
+      "location": "Bristol",
+      "start_date": "2018-04-09",
+      "bio": "Dentist and clinical director: clinical standards, associate quality, radiography and infection control policy.",
+      "persona_notes": "Clinical, careful, a bit wary of AI. Wants audit findings themed across practices so she can target training."
+    },
+    {
+      "id": "P033",
+      "name": "Rhys Morgan",
+      "title": "Dental Compliance Lead",
+      "department": "dental",
+      "manager": "P032",
+      "email": "rhys.morgan@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0133",
+      "location": "Cardiff",
+      "start_date": "2021-06-14",
+      "bio": "Carries out the annual practice compliance audits (HTM 01-05, IR(ME)R, records, medical emergencies) and tracks actions.",
+      "persona_notes": "Methodical, travels constantly. Writes audit reports in hotel rooms. Wants actions chased automatically."
+    },
+    {
+      "id": "P034",
+      "name": "Gemma Watts",
+      "title": "Practice Manager, Tupa Dental Harrogate",
+      "department": "dental",
+      "manager": "P005",
+      "email": "gemma.watts@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0134",
+      "location": "Harrogate",
+      "start_date": "2017-03-20",
+      "bio": "Runs a six-surgery mixed NHS/private practice: rotas, UDA delivery, patient recalls and complaints.",
+      "persona_notes": "Learner persona. Practical, overloaded, not a natural writer. Wants help with patient letters, recall campaigns and audit actions."
+    },
+    {
+      "id": "P035",
+      "name": "Joanne Mercer",
+      "title": "Director of Care Quality",
+      "department": "care",
+      "manager": "P004",
+      "email": "joanne.mercer@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0135",
+      "location": "Bristol",
+      "start_date": "2019-05-13",
+      "bio": "Registered nurse; leads the care quality team, the internal Quality Assurance Visit programme and CQC readiness.",
+      "persona_notes": "Tenacious, evidence-led. Wants QAV findings compared across homes and over time, and action plans that actually close."
+    },
+    {
+      "id": "P036",
+      "name": "Grace Adebayo",
+      "title": "Home Manager, Hazelbrook House",
+      "department": "care",
+      "manager": "P004",
+      "email": "grace.adebayo@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0136",
+      "location": "Bath",
+      "start_date": "2020-08-03",
+      "bio": "Registered manager (RN) of a 64-bed nursing and dementia home in Bath.",
+      "persona_notes": "Learner persona. Compassionate, stretched, writes reports late at night. Wants help with resident and family letters, rotas and QAV action plans."
+    },
+    {
+      "id": "P037",
+      "name": "Paul Brennan",
+      "title": "Care Quality Inspector",
+      "department": "care",
+      "manager": "P035",
+      "email": "paul.brennan@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0137",
+      "location": "Taunton",
+      "start_date": "2022-04-25",
+      "bio": "Carries out unannounced Quality Assurance Visits against the five CQC key questions and writes the visit reports.",
+      "persona_notes": "Former CQC inspector. Fair, blunt, observant. Wants his visit notes turned into consistent reports."
+    },
+    {
+      "id": "P038",
+      "name": "Teresa Kowalski",
+      "title": "Head of Patient Safety & Safeguarding",
+      "department": "clinical",
+      "manager": "P007",
+      "email": "teresa.kowalski@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0138",
+      "location": "Bristol",
+      "start_date": "2019-12-02",
+      "bio": "Leads incident management under PSIRF, duty of candour oversight, safeguarding and the learning from incidents programme.",
+      "persona_notes": "Calm under pressure. Worried that duty of candour letters are sometimes late. Wants themes from incident reviews pulled together for the quality committee."
+    },
+    {
+      "id": "P039",
+      "name": "Liam Foster",
+      "title": "Clinical Governance Analyst",
+      "department": "clinical",
+      "manager": "P038",
+      "email": "liam.foster@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0139",
+      "location": "Bristol",
+      "start_date": "2023-09-11",
+      "bio": "Runs SafeTrack reports, the quality dashboard and complaints MI for the provision businesses.",
+      "persona_notes": "Learner persona. Data-savvy, new to healthcare. Wants to build a quality dashboard and check Copilot's numbers against SafeTrack."
+    },
+    {
+      "id": "P040",
+      "name": "Rebecca Sutton",
+      "title": "Financial Controller",
+      "department": "finance",
+      "manager": "P002",
+      "email": "rebecca.sutton@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0140",
+      "location": "Bristol",
+      "start_date": "2017-02-13",
+      "bio": "Runs month-end, management accounts, the audit and the purchase ledger.",
+      "persona_notes": "Detail-oriented, dry humour. Wants variance commentary drafted from the numbers. Hates late accruals from care homes."
+    },
+    {
+      "id": "P041",
+      "name": "Arjun Patel",
+      "title": "Management Accountant",
+      "department": "finance",
+      "manager": "P040",
+      "email": "arjun.patel@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0141",
+      "location": "Bristol",
+      "start_date": "2024-01-08",
+      "bio": "Prepares business-unit management accounts, the care-home cost analysis and the claims cost reconciliation.",
+      "persona_notes": "Learner persona. Strong in Excel, new to healthcare. Asks 'why do we count it like that?'"
+    },
+    {
+      "id": "P042",
+      "name": "Stuart Reid",
+      "title": "Head of People Operations",
+      "department": "people",
+      "manager": "P009",
+      "email": "stuart.reid@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0142",
+      "location": "Bristol",
+      "start_date": "2018-10-22",
+      "bio": "Leads HR operations, payroll, expenses, recruitment and sponsor-licence compliance for overseas care workers.",
+      "persona_notes": "Pragmatic, people-first. Worried about care staff turnover and agency spend. Gets the same handbook questions every week."
+    },
+    {
+      "id": "P043",
+      "name": "Ellie Turner",
+      "title": "People & Payroll Adviser",
+      "department": "people",
+      "manager": "P042",
+      "email": "ellie.turner@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0143",
+      "location": "Bristol",
+      "start_date": "2023-05-30",
+      "bio": "Checks and processes expense claims and payroll changes, and answers employee policy questions.",
+      "persona_notes": "Learner persona. Checks receipts against the expenses policy by hand. Wants an agent to flag the claims that break the rules."
+    },
+    {
+      "id": "P044",
+      "name": "Hassan Ali",
+      "title": "Head of IT & Information Security",
+      "department": "people",
+      "manager": "P009",
+      "email": "hassan.ali@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0144",
+      "location": "Bristol",
+      "start_date": "2017-09-04",
+      "bio": "Runs IT, information security and the Microsoft 365 tenant, including the Copilot pilot set-up and SharePoint permissions.",
+      "persona_notes": "Cautious; keeps saying 'Copilot only shows you what you can already see'. Wants oversharing fixed before wider roll-out."
+    },
+    {
+      "id": "P045",
+      "name": "Chloe Bennett",
+      "title": "Internal Communications Manager",
+      "department": "hub",
+      "manager": "P009",
+      "email": "chloe.bennett@tupahealthcare.co.uk",
+      "phone": "+44 117 496 0145",
+      "location": "Bristol",
+      "start_date": "2021-11-15",
+      "bio": "Runs the intranet, CEO updates, the colleague newsletter 'Pulse' and campaign comms.",
+      "persona_notes": "Creative, deadline-driven, brand guardian. Wants plain-English rewrites and quick drafts of news posts."
+    }
+  ]
+}

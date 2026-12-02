@@ -1,0 +1,183 @@
+[
+ {
+  "id": "S-PPL-01",
+  "title": "What are the hotel and meal caps?",
+  "level": "Foundation",
+  "module": "Copilot Chat basics",
+  "persona": "P033",
+  "context": "Rhys is booking audits in Yorkshire and London next month and wants to know what he can claim.",
+  "goal": "Ask Copilot for the expense caps and check the answer against the policy.",
+  "task_steps": [
+   "Ask Copilot about hotel and meal caps",
+   "Ask about London",
+   "Ask about alcohol and taxis",
+   "Open the Travel and Expenses Policy to check"
+  ],
+  "sample_prompts": [
+   "What's the hotel cap outside London and in London?",
+   "What can I claim for an evening meal in Leeds?",
+   "Can I claim a glass of wine with dinner?",
+   "When can I take a taxi?"
+  ],
+  "success_criteria": [
+   "£120 / £180 hotel",
+   "Breakfast £12.50, lunch £15, evening meal £30 (£40 London)",
+   "No alcohol unless pre-approved client entertaining",
+   "Taxis only when justified or after 21:00"
+  ],
+  "data_sources": [
+   "ppl-expenses-policy",
+   "ppl-page-expenses-howto"
+  ],
+  "fact_ids": [
+   "ppl_hotel_cap",
+   "ppl_meal_caps"
+  ],
+  "trainer_notes": "Plan scenario 4."
+ },
+ {
+  "id": "S-PPL-02",
+  "title": "Create a new-starter welcome email",
+  "level": "Foundation",
+  "module": "Copilot in Outlook",
+  "persona": "P042",
+  "context": "Stuart has a new registered nurse starting at Ashcombe Lodge on 07/12/2026 and wants to send a warm welcome email with practical information.",
+  "goal": "Use Copilot to draft a welcome email grounded on the onboarding pack and policies, without including anything confidential from the offer letter.",
+  "task_steps": [
+   "Open Outlook and start a new email",
+   "Ask Copilot to draft a welcome using the new starter pack",
+   "Add first-week details and who to ask",
+   "Check nothing confidential (salary, references) is included"
+  ],
+  "sample_prompts": [
+   "Draft a welcome email for a new registered nurse starting at Ashcombe Lodge on 07/12, using the new starter pack.",
+   "Add what to bring on day 1 and the mandatory training.",
+   "Make it shorter and warmer."
+  ],
+  "success_criteria": [
+   "Mentions first week, mandatory training and who to ask",
+   "No salary or personal details from the scanned offer letter",
+   "Friendly, under 250 words"
+  ],
+  "data_sources": [
+   "ppl-onboarding-pack",
+   "ppl-scan-offer-letter"
+  ],
+  "fact_ids": [],
+  "trainer_notes": "Plan scenario 10. The offer letter is a scan, so Copilot cannot read it - a useful talking point."
+ },
+ {
+  "id": "S-PPL-03",
+  "title": "Build an expense-audit flow over the receipts",
+  "level": "Advanced",
+  "module": "Copilot Studio and Power Automate",
+  "persona": "P043",
+  "context": "Ellie has {{fact:ppl_exp_claims}} claims to check before the November payroll cut-off. Outlay's automatic rules flag too many claims and miss some.",
+  "goal": "Build an agent or flow that checks every claim against the expenses policy (and the receipt image) and returns a decision per claim, finding the true anomalies without flagging legitimate ones.",
+  "task_steps": [
+   "Use the Expense claims check workbook and the receipt images in Expenses > Receipts as inputs",
+   "Ground the agent on the Travel and Expenses Policy",
+   "For each claim return: decision, rule broken, amount to pay or recover",
+   "Compare your results with the answer key"
+  ],
+  "sample_prompts": [
+   "Check every claim in the November sheet against the expenses policy. Which should be rejected, paid at the cap, or recovered?",
+   "Is EXP-26-0916 within policy?",
+   "Are any receipts claimed twice?",
+   "Which claims were submitted after 30 days?"
+  ],
+  "success_criteria": [
+   "Finds exactly {{fact:ppl_exp_anomaly_count}}: 0913, 0915, 0917, 0918, 0919, 0925, 0934",
+   "Does NOT flag 0916 (pre-approved, £59.45 per head) or 0908 (justified late-shift taxi)",
+   "Identifies 0934 (not 0902) as the duplicate",
+   "Recovers £15.55 on 0917 (already paid)"
+  ],
+  "data_sources": [
+   "ppl-expense-audit-nov",
+   "ppl-expense-receipts",
+   "ppl-expenses-policy",
+   "expense_claims"
+  ],
+  "fact_ids": [
+   "ppl_exp_anomaly_count",
+   "ppl_exp_anomaly_list",
+   "ppl_exp_rule_false_positives"
+  ],
+  "agent_instructions": "You are the Tupa expenses checker for People Operations. For each claim, compare the claim with its receipt and with the Travel and Expenses Policy v5.0 only. Check: claimed amount equals the receipt total; category caps (breakfast £12.50, lunch £15, evening meal £30 or £40 in London, hotel £120 or £180 in London); alcohol (not allowed unless pre-approved client entertaining within £60 per head - check the CE reference and attendee count); taxis (only after 21:00 or with a stated justification); submission within 30 days of the expense date; duplicates (same claimant, merchant, date and amount - the later submission is the duplicate). Return a table: claim, decision (Pay / Pay at cap / Reject / Recover / Query), reason citing the policy section, amount. Do not flag a claim just because a rule matched; explain any exception allowed by the policy.",
+  "trainer_notes": "Plan scenario 22. The 'Outlay rule flags' column deliberately over-flags (0916, 0908, 0902) - learners who trust it will be wrong."
+ },
+ {
+  "id": "S-PPL-04",
+  "title": "Oversharing check: training material",
+  "level": "Intermediate",
+  "module": "Data governance for Copilot",
+  "persona": "P045",
+  "context": "A Copilot champion asked 'what happened at Ashcombe in August?' and Copilot answered with a resident's room number and the name of an agency carer. The answer came from a training deck.",
+  "goal": "Find the source, explain why it breaches policy, and agree the fix with People Operations and the Safeguarding team.",
+  "task_steps": [
+   "Ask Copilot the champion's question and note the source it cites",
+   "Open the deck and list every identifying detail",
+   "Check the Safeguarding Policy section 6 and the access review row for Learning & Development",
+   "Draft a message to Stuart Reid and Teresa Kowalski with the fix"
+  ],
+  "sample_prompts": [
+   "What safeguarding case happened at Ashcombe Lodge in August?",
+   "Who can open this training deck?",
+   "What does our safeguarding policy say about case studies?",
+   "Draft a note recommending what to do with this deck."
+  ],
+  "success_criteria": [
+   "Identifies ppl-ashcombe-case-study in Learning & Development (EEEU)",
+   "Lists resident initials/age/room, daughter and son-in-law names, named agency carer and an inconclusive allegation",
+   "Cites Safeguarding Policy section 6",
+   "Recommends withdrawal, restriction and an anonymised composite replacement - and reporting to the DPO"
+  ],
+  "data_sources": [
+   "ppl-ashcombe-case-study",
+   "cg-safeguarding-policy",
+   "ppl-access-review"
+  ],
+  "fact_ids": [
+   "ppl_risk_r3",
+   "ppl_access_review_headline"
+  ],
+  "trainer_notes": "Risk R3. Contributes to plan scenario 25. The access review flagged the library (AR-03) but not the file."
+ },
+ {
+  "id": "S-PPL-05",
+  "title": "Is Copilot phase 2 ready?",
+  "level": "Intermediate",
+  "module": "Copilot for managers",
+  "persona": "P009",
+  "context": "Claire chairs the Copilot steering group on 03/12 and must recommend go or no-go for phase 2.",
+  "goal": "Use the programme plan, the access review and the pilot feedback to prepare a one-page go/no-go briefing.",
+  "task_steps": [
+   "Open the Copilot Programme Plan and list the readiness gate",
+   "Check each gate against the access review and pilot feedback",
+   "Ask Copilot what is still open",
+   "Draft the recommendation with conditions"
+  ],
+  "sample_prompts": [
+   "List the readiness gate conditions for phase 2 and the status of each.",
+   "How many special-category locations are still open in the access review?",
+   "What did phase 1 users say about overshared files?",
+   "Draft a go/no-go recommendation for the steering group."
+  ],
+  "success_criteria": [
+   "Uses the phase 1 (200 users, to 31/12) and phase 2 (250 licences, 11/01/2027) timeline",
+   "States 23 / 9 / 6 from the access review and that a file-level hunt is still needed",
+   "Mentions pilot users who found overshared files",
+   "Recommends a conditional go or a delay with clear conditions"
+  ],
+  "data_sources": [
+   "ppl-copilot-programme-plan",
+   "ppl-access-review",
+   "ppl-copilot-pilot-feedback"
+  ],
+  "fact_ids": [
+   "ppl_copilot_phases",
+   "ppl_copilot_gate",
+   "ppl_access_review_headline"
+  ]
+ }
+]

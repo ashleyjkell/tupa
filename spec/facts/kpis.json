@@ -1,0 +1,14 @@
+[
+ {"id": "insured_lives", "category": "Insurance", "question": "How many lives does Tupa Insurance cover across all products?",
+  "sql": "SELECT SUM(lives_in_force) FROM products", "format": "int", "sources": ["products", "corporate_schemes"],
+  "notes": "Corporate Care and Health Trust lives are the sum of the corporate schemes table."},
+ {"id": "care_occupancy_pct", "category": "Care homes", "question": "What is current occupancy across the 14 care homes?",
+  "sql": "SELECT ROUND(1.0 * SUM(current_residents) / SUM(beds), 3) FROM sites WHERE business = 'Care home'", "format": "pct",
+  "sources": ["sites", "residents"], "notes": "Current residents / registered beds at 30/11/2026."},
+ {"id": "preauth_same_day_nov", "category": "Insurance operations", "question": "What percentage of specialist pre-authorisations decided in November 2026 were decided on the day of the request?",
+  "sql": "SELECT ROUND(1.0 * SUM(decided_same_day) / COUNT(*), 3) FROM pre_authorisations WHERE request_date LIKE '2026-11%' AND decision NOT LIKE 'Pending%'",
+  "format": "pct", "sources": ["pre_authorisations", "preauth_monthly"]},
+ {"id": "complaints_8wk_12m", "category": "Complaints", "question": "What share of complaints closed in the last 12 months received a final response within 8 weeks?",
+  "sql": "SELECT ROUND(1.0 * SUM(within_8_weeks) / COUNT(*), 3) FROM complaints WHERE status = 'Closed' AND final_response_date >= '2025-12-01'",
+  "format": "pct", "sources": ["complaints", "complaints_monthly"]}
+]
